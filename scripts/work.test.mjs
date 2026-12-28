@@ -51,5 +51,5 @@ test('в задании — сам текст: первая непереведё
   assert.equal(task(repo({ ...TEXT, 'works/a-b/ru/001.md': 'т' }), 'a-b'), 'Книга a-b Часть 2 из 3\nвторая');
   assert.equal(task(repo(TEXT), 'a-b', '3'), 'Книга a-b Часть 3 из 3\nтретья');
   for (const n of ['0', '4', 'x']) assert.throws(() => task(repo(TEXT), 'a-b', n));
-  assert.equal(task(repo({}), 'a-b'), 'Книга a-b всё сочинение\n- https://x.org/1 — скан'); assert.throws(() => task(repo({}), 'нет'));
+  assert.match(task(repo({}), 'a-b'), /всё сочинение\nСамого текста здесь пока нет[^]*SCAN\.md[^]*- https:\/\/x\.org\/1 — скан$/); assert.throws(() => task(repo({}), 'нет'));
 });

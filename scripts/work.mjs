@@ -6,6 +6,7 @@ import { existsSync, lstatSync, readFileSync, readdirSync, writeFileSync } from 
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+export const REPO = 'https://github.com/sankarshanservant-hub/vaishnava-translations';
 export const STATUSES = ['draft', 'review', 'checked'];
 const MAX = 1024 * 1024, MAX_PART = 128 * 1024, CTRL = /[\u0000-\u0008\u000B\u000C\u000E-\u001F]/;
 
@@ -29,8 +30,8 @@ export function task(root, id, part) {
   const n = part ? Number(part) : parts.findIndex((_, i) => !done.includes(i + 1)) + 1 || 1;
   if (parts.length && !(Number.isInteger(n) && n >= 1 && n <= parts.length)) throw new Error(`Частей ${parts.length}, а просите «${part}»`);
   const src = existsSync(join(at, 'source.json')) ? JSON.parse(read(join(at, 'source.json'))) : null;
-  const text = parts.length ? read(join(at, 'original', parts[n - 1])).trim() : (w.originals || []).map((o) => `- ${o.url}${o.where ? ` — ${o.where}` : ''}`).join('\n') || 'Текста пока нет: попроси его у человека.';
-  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть ${n} из ${parts.length}` : 'всё сочинение', source: src?.url || 'по ссылкам ниже', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'даст человек', text };
+  const text = parts.length ? read(join(at, 'original', parts[n - 1])).trim() : `Самого текста здесь пока нет. Путь 1: сделай его из снимков (SCAN.md), первые 10–20 страниц текста автора. Путь 2: попроси у человека текст или снимки страниц.${w.originals?.length ? ' Где издание:' : ''}\n` + (w.originals || []).map((o) => `- ${o.url}${o.where ? ` — ${o.where}` : ''}`).join('\n');
+  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть ${n} из ${parts.length}` : 'всё сочинение', repo: REPO, source: src?.url || 'по ссылкам в конце задания', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'его ещё нет, есть снимки страниц', text };
   return read(join(root, 'TASK.md')).replace(/\{\{(\w+)\}\}/g, (_, k) => v[k] ?? '');
 }
 
