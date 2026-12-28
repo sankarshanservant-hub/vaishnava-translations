@@ -26,12 +26,13 @@ export function ranges(ns) {
 
 export function task(root, id, part) {
   const w = loadCatalog(root).get(id); if (!w) throw new Error(`Нет сочинения «${id}» в catalog.json`);
+  if (w.done) throw new Error(`«${w.title}» переводить не нужно: ${/^http/.test(w.done) ? `перевод уже есть, ${w.done}` : w.done}. Возьми другое сочинение`);
   const at = join(root, 'works', id), parts = files(join(at, 'original')), done = doneParts(files(join(at, 'ru')));
   const n = part ? Number(part) : parts.findIndex((_, i) => !done.includes(i + 1)) + 1 || 1;
   if (parts.length && !(Number.isInteger(n) && n >= 1 && n <= parts.length)) throw new Error(`Частей ${parts.length}, а просите «${part}»`);
   const src = existsSync(join(at, 'source.json')) ? JSON.parse(read(join(at, 'source.json'))) : null;
   const text = parts.length ? read(join(at, 'original', parts[n - 1])).trim() : `Самого текста здесь пока нет. Путь 1: сделай его из снимков (SCAN.md), первые 10–20 страниц текста автора. Путь 2: попроси у человека текст или снимки страниц.${w.originals?.length ? ' Где издание:' : ''}\n` + (w.originals || []).map((o) => `- ${o.url}${o.where ? ` — ${o.where}` : ''}`).join('\n');
-  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть ${n} из ${parts.length}` : 'всё сочинение', repo: REPO, source: src?.url || 'по ссылкам в конце задания', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'его ещё нет, есть снимки страниц', text };
+  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть: ${n} из ${parts.length}` : 'Часть: всё сочинение', n: String(n), file: three(n), repo: REPO, source: src?.url || 'по ссылкам в конце задания', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'его ещё нет, есть снимки страниц', text };
   return read(join(root, 'TASK.md')).replace(/\{\{(\w+)\}\}/g, (_, k) => v[k] ?? '');
 }
 
@@ -50,8 +51,11 @@ export function checkText(text) {
   return bad;
 }
 
+/** Чего нет в шапке перевода. Не ошибка: перевод из чата кураторы кладут со своей шапкой. */
+export const headLack = (text) => ['Сочинение', 'Чем переведено', 'Сверено со снимками'].filter((k) => !new RegExp(`^(?:- )?${k}:`, 'm').test(text.slice(0, 3000)));
+
 export function scan(root) {
-  const cat = loadCatalog(root), dir = join(root, 'works'), errors = [], works = {}, texts = {};
+  const cat = loadCatalog(root), dir = join(root, 'works'), errors = [], notes = [], works = {}, texts = {};
   for (const id of files(dir)) {
     if (id === 'README.md') continue;
     const at = join(dir, id), e = (file, text) => errors.push(`works/${id}${file ? '/' + file : ''}: ${text}`);
@@ -85,7 +89,7 @@ export function scan(root) {
       const p = join(at, 'ru', f), st = lstatSync(p);
       if (!st.isFile() || !/^\d{2,3}(-[a-z0-9-]+)?\.md$/.test(f)) { e(`ru/${f}`, 'имя файла — 001.md, 002.md или 001-nachalo.md'); continue; }
       if (st.size > MAX) { e(`ru/${f}`, 'больше 1 МБ, разделите на части'); continue; }
-      names.push(f); for (const b of checkText(read(p))) e(`ru/${f}`, b);
+      const t = read(p), lack = headLack(t); names.push(f); for (const b of checkText(t)) e(`ru/${f}`, b); if (lack.length) notes.push(`works/${id}/ru/${f}: в шапке нет «${lack.join('», «')}»`);
     }
     const done = doneParts(names), total = of || meta.parts || 0, s = STATUSES.includes(meta.status) ? meta.status : 'draft';
     if (of && done.some((n) => n > of)) e('ru', `в оригинале ${of} частей, а в переводе есть ${done.at(-1)}-я`);
@@ -93,7 +97,7 @@ export function scan(root) {
     if (s === 'checked' && total && done.length < total) e('work.json', `checked, но готово ${done.length} из ${total}`);
     works[id] = { s, n: done.length, ...(total ? { of: total } : {}), d: ranges(done) };
   }
-  return { errors, works, texts };
+  return { errors, notes, works, texts };
 }
 export const statusText = ({ works, texts }) => `{"works":${JSON.stringify(works)},\n"texts":${JSON.stringify(texts)}}\n`;
 
@@ -103,6 +107,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   else if (cmd === 'check' || cmd === 'status') {
     const r = scan(root);
     for (const e of r.errors) console.error('✗ ' + e);
+    for (const n of r.notes) console.warn('! ' + n);
     if (r.errors.length) process.exit(1);
     if (cmd === 'status') writeFileSync(join(root, 'status.json'), statusText(r));
     console.log(`✓ сочинений с текстом: ${Object.keys(r.texts).length}, с переводом: ${Object.keys(r.works).length}`);

@@ -15,7 +15,7 @@ function repo(files) {
 test('страницы, буквы, адрес книги', () => {
   assert.deepEqual(range('10-25'), [10, 25]); assert.deepEqual(range('7'), [7, 7]);
   for (const x of ['', '5-3', '1-99', '0', 'a', '-1']) assert.throws(() => range(x));
-  assert.equal(ocrLang('санскрит'), 'san'); assert.equal(ocrLang('санскрит', 'শ্রী'.repeat(100)), 'ben'); assert.equal(ocrLang('бенгальский, санскрит'), 'ben'); assert.equal(ocrLang('санскрит (бенгальским письмом)'), 'ben'); assert.equal(ocrLang('браджбхаша', 'श्री'.repeat(100)), 'hin');
+  assert.equal(ocrLang('санскрит'), 'san'); assert.equal(ocrLang('санскрит', 'শ্রী'.repeat(100)), 'ben'); assert.equal(ocrLang('бенгальский, санскрит'), 'ben+eng'); assert.equal(ocrLang('санскрит (бенгальским письмом)'), 'ben'); assert.equal(ocrLang('браджбхаша', 'श्री'.repeat(100)), 'hin');
   assert.equal(archiveId(U + '/page/n5'), 'kniga-1935'); assert.equal(archiveId('https://evil.org/?https://archive.org/details/x'), '');
   assert.equal(pickUrl({ originals: [{ url: 'https://x.org/1' }, { url: U }] }), U); assert.equal(pickUrl({}, { kind: 'typed', url: U }), ''); assert.equal(pickUrl({}, { kind: 'ocr', url: U }), U);
   assert.deepEqual(partPages(1, 10, 200), [1, 22]); assert.deepEqual(partPages(10, 10, 200), [179, 200]);
@@ -36,7 +36,7 @@ test('сохраняем только сверенные страницы; сл�
   writeFileSync(join(root, '.scan/a-b/p0012.ok.txt'), 'вторая'); writeFileSync(join(root, '.scan/a-b/p0014.ok.txt'), 'т');
   assert.throws(() => save(root, 'a-b', { pages: '14' }), /с 12-й/); assert.deepEqual(save(root, 'a-b', { pages: '12' }), { from: 2, to: 2 });
   const s = JSON.parse(readFileSync(join(root, 'works/a-b/source.json'), 'utf8')); assert.equal(s.url, U); assert.equal(s.pages, '10-12'); assert.equal(s.portions, 2);
-  assert.deepEqual(scan(root), { errors: [], works: {}, texts: { 'a-b': [2, 1] } });
+  assert.deepEqual(scan(root), { errors: [], notes: [], works: {}, texts: { 'a-b': [2, 1] } });
 });
 test('готовый оригинал не перезаписываем', () => {
   assert.throws(() => save(repo({ 'works/a-b/source.json': `{"url":"${U}","kind":"typed"}`, 'works/a-b/original/001.txt': 'т', '.scan/a-b/p0001.ok.txt': 'т' }), 'a-b', { pages: '1', edition: '1935' }), /целиком/);

@@ -6,7 +6,7 @@
 //   node scripts/scan.mjs save <id> --pages 10-25 --edition "Калькутта, 1935"  — сверенные страницы (p0010.ok.txt) → original/001.txt …
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, statSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadCatalog } from './work.mjs';
 
@@ -32,8 +32,8 @@ export function range(s) {
 /** Какими буквами набрано: по готовому тексту, а без него — по языку сочинения. */
 export function ocrLang(lang, text = '') {
   const n = (r) => (text.match(r) || []).length, b = n(/[\u0980-\u09FF]/g), d = n(/[\u0900-\u097F]/g);
-  if (b + d > 200) return b > d ? 'ben' : /хинди|брадж/.test(lang) ? 'hin' : 'san';
-  for (const [r, l] of [[/^бенгал|бенгальск\S* письм/, 'ben'], [/^санскрит|^маниправ/, 'san'], [/^англ/, 'eng'], [/^ория/, 'ori'], [/^брадж|^врадж|^хинди/, 'hin'], [/^ассам/, 'asm'], [/^тамил/, 'tam'], [/^телугу/, 'tel'], [/^урду/, 'urd']]) if (r.test(lang)) return l;
+  if (b + d > 200) return b > d ? (/^бенгал/.test(lang) ? 'ben+eng' : 'ben') : /хинди|брадж/.test(lang) ? 'hin' : 'san';
+  for (const [r, l] of [[/^бенгал/, 'ben+eng'], [/бенгальск\S* письм/, 'ben'], [/^санскрит|^маниправ/, 'san'], [/^англ/, 'eng'], [/^ория/, 'ori'], [/^брадж|^врадж|^хинди/, 'hin'], [/^ассам/, 'asm'], [/^тамил/, 'tam'], [/^телугу/, 'tel'], [/^урду/, 'urd']]) if (r.test(lang)) return l;
   return 'san';
 }
 /** Части около 8000 знаков, рвём на пустой строке. Так же нарезаны все остальные оригиналы. */
@@ -62,8 +62,11 @@ export function mayKeep(url, edition) {
   return y >= OLD ? `Издание ${y} года: наборный текст и примечания могут быть под защитой. Оригинал не клади, переводи только текст самого автора и напиши об этом в pull request` : '';
 }
 
+// установщик на Windows кладёт tesseract в Program Files, а в PATH не добавляет
+const WIN = join(process.env.ProgramFiles || 'C:\\Program Files', 'Tesseract-OCR', 'tesseract.exe');
+const tesseract = () => (process.platform === 'win32' && existsSync(WIN) ? WIN : 'tesseract');
 const has = (cmd, arg) => { const r = spawnSync(cmd, [arg], { stdio: 'ignore' }); return !r.error; };
-export const missing = () => [['pdftoppm', '-v'], ['pdfinfo', '-v'], ['tesseract', '--version']].filter(([c, a]) => !has(c, a)).map(([c]) => c);
+export const missing = () => [['pdftoppm', '-v'], ['pdfinfo', '-v'], ['tesseract', '--version']].filter(([c, a]) => !has(c === 'tesseract' ? tesseract() : c, a)).map(([c]) => c);
 async function get(url, max = 64 << 20) {
   const r = await fetch(url, { headers: { 'User-Agent': 'vaishnava-translations' }, signal: AbortSignal.timeout(15 * 60e3) })
     .catch((e) => stop(`Не достучался до ${new URL(url).host} (${e.cause?.code || e.name}). Нет сети или этой программе туда нельзя: попроси человека скачать PDF и передай --file книга.pdf`));
@@ -107,11 +110,11 @@ async function pages(root, id, o) {
     // у archive.org снимки считаются с нуля: страница 1 — это n0
     if (item) img = await once(`${base}.jpg`, `https://archive.org/download/${item}/page/n${n - 1}_w2000.jpg`);
     else if (!existsSync(img)) execFileSync('pdftoppm', ['-r', '300', '-f', String(n), '-l', String(n), '-gray', '-png', '-singlefile', pdf, base], { stdio: ['ignore', 'ignore', 'pipe'] });
-    if (!existsSync(`${base}.txt`)) execFileSync('tesseract', [img, base, '-l', lang, '--tessdata-dir', tess, '--psm', '3'], { stdio: ['ignore', 'ignore', 'pipe'] });
+    if (!existsSync(`${base}.txt`)) execFileSync(tesseract(), [relative(root, img), relative(root, base), '-l', lang, '--tessdata-dir', relative(root, tess), '--psm', '3'], { cwd: root, stdio: ['ignore', 'ignore', 'pipe'] });
     console.log(`${n}: ${img}  ·  ${statSync(`${base}.txt`).size > 20 ? `${base}.txt` : 'текста не нашлось, смотри снимок'}`);
   }
   console.log(`\nЯзык распознавания: ${lang}. Буквы на снимке другие — удали .txt и повтори с --lang (бенгальское письмо — ben, деванагари — san).`);
-  console.log(orig.length ? `Теперь открой каждый снимок и сверь с ним original/${o.part ? three(o.part) : 'NNN'}.txt. Ошибки букв исправь прямо в файле, границы частей не двигай.`
+  console.log(orig.length ? `Теперь открой каждый снимок и сверь с ним original/${o.part ? three(o.part) : 'NNN'}.txt. Исправь буквы и допиши пропавшие строки прямо в файле, границы частей не двигай.`
     : `Теперь открой каждый снимок, сверь с ним распознанный текст строка за строкой и запиши чистый в .scan/${id}/${p4(a)}.ok.txt и так далее. Потом: node scripts/scan.mjs save ${id} --pages ${a}-${b} --edition "город, год"`);
 }
 

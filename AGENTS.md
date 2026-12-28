@@ -14,11 +14,12 @@
 
 ## Порядок
 
-1. **Не занято ли.** Посмотри, нет ли открытого pull request на ту же часть: `gh pr list --repo sankarshanservant-hub/vaishnava-translations --search "<id>"`.
-   Нет `gh` — открой <https://github.com/sankarshanservant-hub/vaishnava-translations/pulls>. Занято — возьми следующую часть.
+1. **Не занято ли.** У сочинения в `catalog.json` есть поле `done` — перевод уже есть, возьми другое. Посмотри, нет ли открытого pull request на ту же часть: `gh pr list --repo sankarshanservant-hub/vaishnava-translations --search "<id>"`.
+   Нет `gh` — открой <https://github.com/sankarshanservant-hub/vaishnava-translations/pulls>. Занято — возьми следующую часть; часть всего одна — скажи
+   человеку и остановись.
 2. **Задание.** `node scripts/work.mjs task <id>` — первая непереведённая часть, `… task <id> 5` — пятая. Слова — в [GLOSSARY.md](GLOSSARY.md).
-3. **Оригинал.** В `source.json` стоит `"kind": "typed"` — текст набран, переходи к переводу. `"ocr"` — сверь часть со снимками по SCAN.md и исправь
-   буквы. Папки `original` нет — сделай её из снимков по SCAN.md, первые 10–20 страниц текста автора.
+3. **Оригинал.** В `source.json` стоит `"kind": "typed"` — текст набран, переходи к переводу. `"ocr"` — сверь часть со снимками по SCAN.md: исправь
+   буквы и допиши пропавшие строки. Папки `original` нет — сделай её из снимков по SCAN.md, первые 10–20 страниц текста автора.
 4. **Перевод.** `original/005.txt` → `ru/005.md`. Как оформить — в [CONTRIBUTING.md](CONTRIBUTING.md). Сохраняй каждую часть сразу.
 5. **Проверка вторым взглядом.** Прочитай оригинал и перевод рядом с начала, будто переводил не ты: все ли стихи и строки на месте, кто что говорит,
    не потеряно ли отрицание, верны ли имена и номера. Можешь поручить это отдельному помощнику, который твоего перевода не видел, — поручи.
@@ -32,7 +33,10 @@
 Имя учётной записи человека будет видно всем: скажи ему и дождись «да».
 
 ```
-gh auth status || gh auth login          вход делает человек; нет gh — https://cli.github.com
+gh auth status || gh auth login --web -h github.com -p https     код в браузере вводит человек; нет gh — https://cli.github.com
+gh auth setup-git
+git config user.name "<логин>"
+git config user.email "<логин>@users.noreply.github.com"         почта в коммите видна всем: свою не ставь
 gh repo fork --remote                    своя копия; твой origin теперь она
 git switch -c <id>-005
 git add works/<id>
@@ -41,7 +45,7 @@ git push -u origin <id>-005
 gh pr create --repo sankarshanservant-hub/vaishnava-translations --title "<Название>: часть 5" --body-file <файл>
 ```
 
-В описании напиши: сочинение и часть; какое издание; сверял ли со снимками и какие страницы; какой моделью переводил; где сомневаешься.
+В описании напиши: сочинение и часть; какое издание (не указано — так и напиши); сверял ли со снимками и какие страницы; какой моделью переводил; где сомневаешься.
 
 GitHub подключён к тебе напрямую, без `gh`, — сделай то же своими средствами. Учётной записи нет или человек не хочет её показывать — отдай ему файл
 `ru/005.md` и ссылку `https://harekrishna.info/library/translations/?w=<id>`, там кнопка «Прислать перевод». Исправленный оригинал без GitHub отправить

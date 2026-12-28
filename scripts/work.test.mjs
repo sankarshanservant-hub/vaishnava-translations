@@ -11,11 +11,12 @@ function repo(files) {
   for (const [p, t] of Object.entries(all)) { mkdirSync(dirname(join(root, p)), { recursive: true }); writeFileSync(join(root, p), t); }
   return root;
 }
+const bare = (root) => { const { notes, ...r } = scan(root); return r; };
 test('черновик без work.json — уже черновик', () => {
-  assert.deepEqual(scan(repo({ 'works/a-b/ru/01.md': '**1.** Стих.' })), { errors: [], works: { 'a-b': { s: 'draft', n: 1, d: '1' } }, texts: {} });
+  assert.deepEqual(bare(repo({ 'works/a-b/ru/01.md': '**1.** Стих.' })), { errors: [], works: { 'a-b': { s: 'draft', n: 1, d: '1' } }, texts: {} });
 });
 test('состояние и число частей — из work.json', () => {
-  assert.deepEqual(scan(repo({ 'works/a-b/ru/01.md': 'т', 'works/a-b/work.json': '{"status":"review","parts":3}' })).works, { 'a-b': { s: 'review', n: 1, of: 3, d: '1' } });
+  assert.deepEqual(bare(repo({ 'works/a-b/ru/01.md': 'т', 'works/a-b/work.json': '{"status":"review","parts":3}' })).works, { 'a-b': { s: 'review', n: 1, of: 3, d: '1' } });
 });
 test('«сверено» — только когда всё на месте', () => {
   assert.match(scan(repo({ 'works/a-b/ru/01.md': 'т', 'works/a-b/work.json': '{"status":"checked","parts":3}' })).errors[0], /1 из 3/);
@@ -35,8 +36,8 @@ test('HTML, опасные ссылки и сноски без пары', () => 
 const SRC = '{"url":"https://x.org/1","kind":"ocr"}';
 const TEXT = { 'works/a-b/source.json': SRC, 'works/a-b/original/001.txt': 'первая', 'works/a-b/original/002.txt': 'вторая', 'works/a-b/original/003.txt': 'третья' };
 test('оригинал лежит частями; перевод части 2 — ru/002.md; сводка знает, что готово', () => {
-  assert.deepEqual(scan(repo(TEXT)), { errors: [], works: {}, texts: { 'a-b': [3, 1] } });
-  const r = scan(repo({ ...TEXT, 'works/a-b/ru/002.md': 'т', 'works/a-b/ru/003-1.md': 'т', 'works/a-b/ru/003-2.md': 'т', 'works/a-b/en/001.txt': 'text' }));
+  assert.deepEqual(bare(repo(TEXT)), { errors: [], works: {}, texts: { 'a-b': [3, 1] } });
+  const r = bare(repo({ ...TEXT, 'works/a-b/ru/002.md': 'т', 'works/a-b/ru/003-1.md': 'т', 'works/a-b/ru/003-2.md': 'т', 'works/a-b/en/001.txt': 'text' }));
   assert.deepEqual(r, { errors: [], works: { 'a-b': { s: 'draft', n: 2, of: 3, d: '2-3' } }, texts: { 'a-b': [3, 1, 1] } });
   assert.deepEqual(JSON.parse(statusText(r)), { works: r.works, texts: r.texts });
   assert.deepEqual(doneParts(['001.md', '02.md', '010-a.md', 'x.md']), [1, 2, 10]); assert.equal(ranges([1, 2, 3, 7, 9, 10]), '1-3,7,9-10');
@@ -48,8 +49,16 @@ test('оригинал без источника, с пропуском, пус�
   assert.match(errs({ ...TEXT, 'works/a-b/ru/004.md': 'т' }), /4-я/);
 });
 test('в задании — сам текст: первая непереведённая часть или та, что просят', () => {
-  assert.equal(task(repo({ ...TEXT, 'works/a-b/ru/001.md': 'т' }), 'a-b'), 'Книга a-b Часть 2 из 3\nвторая');
-  assert.equal(task(repo(TEXT), 'a-b', '3'), 'Книга a-b Часть 3 из 3\nтретья');
+  assert.equal(task(repo({ ...TEXT, 'works/a-b/ru/001.md': 'т' }), 'a-b'), 'Книга a-b Часть: 2 из 3\nвторая');
+  assert.equal(task(repo(TEXT), 'a-b', '3'), 'Книга a-b Часть: 3 из 3\nтретья');
   for (const n of ['0', '4', 'x']) assert.throws(() => task(repo(TEXT), 'a-b', n));
   assert.match(task(repo({}), 'a-b'), /всё сочинение\nСамого текста здесь пока нет[^]*SCAN\.md[^]*- https:\/\/x\.org\/1 — скан$/); assert.throws(() => task(repo({}), 'нет'));
+});
+test('переведённое не берём, а начатое проверку проходит', () => {
+  const root = repo({ ...TEXT, 'works/a-b/ru/001.md': 'т', 'catalog.json': JSON.stringify({ works: [{ id: 'a-b', title: 'Книга', author: 'А', lang: 'санскрит', done: 'https://x.org/ru' }] }) });
+  assert.throws(() => task(root, 'a-b'), /уже есть, https:\/\/x\.org\/ru/); assert.deepEqual(scan(root).errors, []);
+});
+test('шапка перевода: чего нет — подсказка, а не ошибка', () => {
+  assert.deepEqual(scan(repo({ 'works/a-b/ru/01.md': '- Сочинение: a-b\n- Чем переведено: x\n- Сверено со снимками: нет\n\nТекст.' })).notes, []);
+  const r = scan(repo({ 'works/a-b/ru/01.md': 'Текст.' })); assert.deepEqual(r.errors, []); assert.match(r.notes[0], /Сверено со снимками/);
 });
