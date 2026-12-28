@@ -1,5 +1,5 @@
 // Тексты и переводы: задание для нейросети, проверка файлов, сводка для портала. Без зависимостей.
-//   node scripts/work.mjs task <id> [часть]  — напечатать задание вместе с текстом части (без номера — первая непереведённая)
+//   node scripts/work.mjs task <id> [часть]  — напечатать задание вместе с текстом части (без номера — первая непереведённая; у журнала можно "№ 7")
 //   node scripts/work.mjs check              — проверить все файлы в works/
 //   node scripts/work.mjs status             — собрать status.json (в main это делает GitHub Actions)
 import { existsSync, lstatSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -24,15 +24,23 @@ export function ranges(ns) {
   return out.map(([a, b]) => (a === b ? `${a}` : `${a}-${b}`)).join(',');
 }
 
+/** Журнал: номер, в котором лежит часть n, — из issues в source.json. */
+export function issueAt(is, n, of) {
+  const k = (is || []).findLastIndex(([, a]) => a <= n); return k < 0 ? null : { name: is[k][0], a: is[k][1], b: (is[k + 1]?.[1] ?? of + 1) - 1 };
+}
+const ofIssue = (is, n, of) => { const x = issueAt(is, n, of); return x ? ` (журнал, ${x.name}: части ${x.a}–${x.b})` : ''; };
+
 export function task(root, id, part) {
   const w = loadCatalog(root).get(id); if (!w) throw new Error(`Нет сочинения «${id}» в catalog.json`);
   if (w.done) throw new Error(`«${w.title}» переводить не нужно: ${/^http/.test(w.done) ? `перевод уже есть, ${w.done}` : w.done}. Возьми другое сочинение`);
   const at = join(root, 'works', id), parts = files(join(at, 'original')), done = doneParts(files(join(at, 'ru')));
-  const n = part ? Number(part) : parts.findIndex((_, i) => !done.includes(i + 1)) + 1 || 1;
-  if (parts.length && !(Number.isInteger(n) && n >= 1 && n <= parts.length)) throw new Error(`Частей ${parts.length}, а просите «${part}»`);
   const src = existsSync(join(at, 'source.json')) ? JSON.parse(read(join(at, 'source.json'))) : null;
+  // номер журнала: «№ 7» — первая непереведённая часть этого номера
+  const is = (src?.issues || []).find(([name]) => name === part), iss = is && issueAt(src.issues, is[1], parts.length);
+  const n = iss ? Array.from({ length: iss.b - iss.a + 1 }, (_, i) => iss.a + i).find((i) => !done.includes(i)) || iss.a : part ? Number(part) : parts.findIndex((_, i) => !done.includes(i + 1)) + 1 || 1;
+  if (parts.length && !(Number.isInteger(n) && n >= 1 && n <= parts.length)) throw new Error(`Частей ${parts.length}, а просите «${part}»`);
   const text = parts.length ? read(join(at, 'original', parts[n - 1])).trim() : `Самого текста здесь пока нет. Путь 1: сделай его из снимков (SCAN.md), первые 10–20 страниц текста автора. Путь 2: попроси у человека текст или снимки страниц.${w.originals?.length ? ' Где издание:' : ''}\n` + (w.originals || []).map((o) => `- ${o.url}${o.where ? ` — ${o.where}` : ''}`).join('\n');
-  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть: ${n} из ${parts.length}` : 'Часть: всё сочинение', n: String(n), file: three(n), repo: REPO, source: src?.url || 'по ссылкам в конце задания', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'его ещё нет, есть снимки страниц', text };
+  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть: ${n} из ${parts.length}${ofIssue(src?.issues, n, parts.length)}` : 'Часть: всё сочинение', n: String(n), file: three(n), repo: REPO, source: src?.url || 'по ссылкам в конце задания', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'его ещё нет, есть снимки страниц', text };
   return read(join(root, 'TASK.md')).replace(/\{\{(\w+)\}\}/g, (_, k) => v[k] ?? '');
 }
 
@@ -72,6 +80,8 @@ export function scan(root) {
       } else if (f === 'source.json') {
         src = json(f);
         if (!/^https?:\/\//.test(src.url || '')) e(f, 'url — откуда взят текст');
+        const is = src.issues, last = files(join(at, 'original')).length;
+        if (is !== undefined && !(Array.isArray(is) && is.length && is[0]?.[1] === 1 && is.every((x, i) => Array.isArray(x) && typeof x[0] === 'string' && x[0].length <= 80 && Number.isInteger(x[1]) && x[1] <= last && (!i || x[1] > is[i - 1][1])))) e(f, 'issues — номера журнала по порядку: [["№ 1", 1], ["№ 2", 9]], второе число — первая часть номера');
         if (!['typed', 'ocr'].includes(src.kind)) e(f, 'kind — typed (набран) или ocr (распознан со снимков)');
       } else if (!['ru', 'original', 'en'].includes(f)) e(f, 'здесь ждём папки original, en, ru и файлы source.json, work.json');
     }

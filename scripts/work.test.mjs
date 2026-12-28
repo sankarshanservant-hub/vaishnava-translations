@@ -52,6 +52,9 @@ test('в задании — сам текст: первая непереведё
   assert.equal(task(repo({ ...TEXT, 'works/a-b/ru/001.md': 'т' }), 'a-b'), 'Книга a-b Часть: 2 из 3\nвторая');
   assert.equal(task(repo(TEXT), 'a-b', '3'), 'Книга a-b Часть: 3 из 3\nтретья');
   for (const n of ['0', '4', 'x']) assert.throws(() => task(repo(TEXT), 'a-b', n));
+  const mag = { ...TEXT, 'works/a-b/source.json': '{"url":"https://x.org/1","kind":"ocr","issues":[["№ 1",1],["№ 2–3",2]]}' };   // журнал: можно попросить номер
+  assert.equal(task(repo(mag), 'a-b', '№ 2–3'), 'Книга a-b Часть: 2 из 3 (журнал, № 2–3: части 2–3)\nвторая'); assert.equal(task(repo({ ...mag, 'works/a-b/ru/002.md': 'т' }), 'a-b', '№ 2–3'), 'Книга a-b Часть: 3 из 3 (журнал, № 2–3: части 2–3)\nтретья');
+  assert.deepEqual(scan(repo(mag)).errors, []); assert.match(scan(repo({ ...mag, 'works/a-b/source.json': '{"url":"https://x.org/1","kind":"ocr","issues":[["№ 1",2]]}' })).errors.join(), /issues/);
   assert.match(task(repo({}), 'a-b'), /всё сочинение\nСамого текста здесь пока нет[^]*SCAN\.md[^]*- https:\/\/x\.org\/1 — скан$/); assert.throws(() => task(repo({}), 'нет'));
 });
 test('переведённое не берём, а начатое проверку проходит', () => {

@@ -1,16 +1,58 @@
 {
- "url": "https://archive.org/details/euBu_the-harmonist-or-sri-sjjanatoshani-no.-3-june-1929-to-may-1930-bhakti-siddhanta-sarasvati-goswa",
+ "url": "https://archive.org/details/GlfJ_the-harmonist-or-sri-sjjanatoshani-no.-1-june-1927-to-may-1928-bhakti-siddhanta-sarasvati-goswa",
  "where": "archive.org",
- "edition": "1929",
+ "edition": "1927–1928",
  "kind": "ocr",
- "portions": 167,
- "chars": 1280034,
- "en": {
-  "url": "https://archive.org/details/GlfJ_the-harmonist-or-sri-sjjanatoshani-no.-1-june-1927-to-may-1928-bhakti-siddhanta-sarasvati-goswa",
-  "who": "авторы журнала",
-  "year": "1927–1936",
-  "kind": "ocr",
-  "portions": 39,
-  "chars": 1152607
- }
+ "portions": 154,
+ "chars": 1152607,
+ "issues": [
+  [
+   "№ за июнь 1927",
+   1
+  ],
+  [
+   "№ за июль 1927",
+   20
+  ],
+  [
+   "№ за август 1927",
+   34
+  ],
+  [
+   "№ за сентябрь 1927",
+   46
+  ],
+  [
+   "№ за октябрь 1927",
+   59
+  ],
+  [
+   "№ за ноябрь 1927",
+   70
+  ],
+  [
+   "№ за декабрь 1927",
+   83
+  ],
+  [
+   "№ за январь 1928",
+   95
+  ],
+  [
+   "№ за февраль 1928",
+   107
+  ],
+  [
+   "№ за март 1928",
+   118
+  ],
+  [
+   "№ за апрель 1928",
+   130
+  ],
+  [
+   "№ за май 1928",
+   142
+  ]
+ ]
 }
