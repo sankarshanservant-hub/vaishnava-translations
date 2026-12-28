@@ -12,7 +12,7 @@ Srila Narahari Chakravarti Thakur (Ghanashyama Das). Complete Bengali text, 15 t
 - **Source.** The text was typed in Roman letters by [Gaudiya Grantha Mandira](https://grantha.jiva.org/index.php?show=entry&e_no=838)
   ([part 2](https://grantha.jiva.org/index.php?show=entry&e_no=839)), which names the 1913 Murshidabad edition (ed. Rasabihari Sankhyatirtha) as its source. Our thanks to them.
 - **Bengali script** was produced from the Roman text by a program, so modern spelling is used (ধর্ম, not ধর্ম্ম) and hyphens between words remain.
-- **Taranga 8, verses 360–556** are missing in the typed text. In the Bengali files they are supplied by raw OCR of the 1913 edition, marked in place. Expect many errors there.
+- **Taranga 8, verses 360–556, and taranga 12, verses 2847–2890,** are missing in the typed text. In the Bengali files they are supplied by raw OCR of the 1913 edition, marked in place. Expect many errors there.
 - Later editors' subheadings and summary were removed. A few verses are missing or misnumbered in the typed text. It has not been proofread: check quotations against a scan.
 
 ## По-русски
@@ -20,7 +20,7 @@ Srila Narahari Chakravarti Thakur (Ghanashyama Das). Complete Bengali text, 15 t
 - **Источник.** Текст набран латиницей в [Gaudiya Grantha Mandira](https://grantha.jiva.org/index.php?show=entry&e_no=838)
   ([вторая часть](https://grantha.jiva.org/index.php?show=entry&e_no=839)); источником там названо муршидабадское издание 1913 года под редакцией Расабихари Санкхьятиртхи. Спасибо им.
 - **Бенгальское письмо** получено из латиницы программой. Поэтому орфография современная (ধর্ম, а не ধর্ম্ম), а между словами остались дефисы.
-- **Стихов 360–556 восьмой таранги** в наборе нет. В бенгальских файлах их заменяет машинное распознавание издания 1913 года, место отмечено. Ошибок там много.
+- **Стихов 360–556 восьмой таранги и 2847–2890 двенадцатой** в наборе нет. В бенгальских файлах их заменяет машинное распознавание издания 1913 года, места отмечены. Ошибок там много.
 - Подзаголовки и пересказ поздних редакторов убраны. Отдельные стихи в наборе пропущены или пронумерованы со сбоем. Текст не вычитан: цитаты сверяйте со сканом.
 
 ## Scans / Сканы
