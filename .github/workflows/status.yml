@@ -1,0 +1,31 @@
+# После слияния: собрать status.json. По нему портал сам отмечает, что переведено.
+name: Сводка
+on:
+  push:
+    branches: [main]
+    paths: ['works/**', 'catalog.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: status
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # записать один файл status.json
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - run: node scripts/work.mjs status
+      - run: |
+          git diff --quiet -- status.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Сводка переводов" -- status.json
+          git pull --rebase origin main
+          git push origin HEAD:main
