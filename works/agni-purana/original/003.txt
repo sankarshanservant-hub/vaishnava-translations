@@ -1,0 +1,307 @@
+  318 vāgīśvarīpūjā 161
+  319 maṇḍalāni 162
+  320 aghorāstrādiśāntikalpaḥ 167
+  321 pāśupataśāntiḥ 169
+  322 ṣaḍaṅgānyadhorāstrāṇi 171
+  323 rudraśāntiḥ 174
+  324 aṃśakādiḥ 177
+  325 gauryādipūjā 180
+  326 devālayamāhātmyaṃ 182
+  327-328-329 chandaḥsāraḥ 184
+  330 chandojātinirūpanaṃ 188
+  331 viṣamakathanaṃ 190
+  332 ardhasamanirūpaṇaṃ 191
+  333 samavṛttanirūpaṇaṃ 192
+  334 prastāranirūpaṇaṃ 195
+  335 śikṣānirūpaṇaṃ 196
+  336 kāvyādilakṣaṇaṃ 199
+  337 nāṭakanirūpaṇaṃ 203
+  338 śṛṅgārādirasanirūpaṇaṃ 205
+  339 rītinirūpaṇaṃ 211
+  340 nṛtyādāvaṅgakarmanirūpaṇaṃ 212
+  341 abhinayādinirūpaṇaṃ 214
+  342 śabdālaṅkārāḥ 218
+  343 arthālaṅkārāḥ 224
+  344 śabdārthālaṅkārāḥ 227
+  345 kāvyaguṇavivekaḥ 229
+  346 kāvyadoṣavivekaḥ 233
+  347 ekākṣarābhidhānaṃ 236
+  348 vyākaraṇaṃ 239
+  349 sandhisiddharūpaṃ 240
+  350 puṃliṅgaśabdasiddharūpaṃ 241
+  351 strīliṅgaśabdasiddharūpaṃ 248
+  352 napuṃsakaśabdasiddharūpaṃ 250
+  353 kārakaṃ 251
+  354 samāsaḥ 253
+  355 taddhitaṃ 255
+  356 unādisiddharūpaṃ 258
+  357 tiṅvibhaktisiddharūpaṃ 260
+  358 kṛtsiddharūpaṃ 263
+  359 svargapātālādivargāḥ 264
+  360 avyayavargāḥ 272
+  361 nānārthavargāḥ 276
+  362 bhūmivanauṣadhyādivargāḥ 280
+  363 nṛvargāḥ 287
+  364 brahmavargāḥ 290
+  365 kṣatrabiṭhśūdravargāḥ 291
+  366 sāmānyanāmaliṅgāni 296
+  367 nityanaimittikaprākṛtapralayāḥ 299
+  368 ātyantikalayagarbhotpattyādayaḥ 301
+  369 śarīrāvayavāḥ 306
+  370 narakanirūpanaṃ 310
+  371 yamaniyamāḥ 314
+  372 āsanaprāṇāyāmapratyāhārāḥ 318
+  373 dhyānaṃ 320
+  374 dhāraṇā 324
+  375 samādhiḥ 326
+  376 brahmajñānaṃ 329
+  377 samādhiḥ 333
+  378 brahmajñānaṃ 338
+  379 advaitabrahmajñānaṃ 339
+  380 gītāsāraḥ 345
+  381 yamagītā 351
+  382 āgneyapurāṇamāhātmyaṃ 355
+
+  oṃ namo bhagavate vāsudevāya |
+
+  agnipurāṇam |
+
+  % chapter {1}
+
+  :ś atha prathamo 'dhyāyaḥ
+
+  granthaprastāvanā
+  śriyaṃ(1) sarasvatīṃ gaurīṃ gaṇeśaṃ skandamīśvaram /AP_1.001ab/
+
+  brahmāṇaṃ vahnimindrādīn vāsudevaṃ namāmyaham //AP_1.001cd/
+
+  naimiṣe harimījānā ṛṣayaḥ śaunakādayaḥ /AP_1.002ab/
+
+  tīrthayātrāprasaṅgena svāgataṃ sūtamabruvan //AP_1.002cd/
+
+  ṛṣaya ūcuḥ
+
+  sūta tvaṃ pūjito 'smābhiḥ sārātsāraṃ vadasva naḥ /AP_1.003ab/
+
+  yena vijñānamātreṇa(2) sarvajñatvaṃ prajāyate //AP_1.003cd/
+
+  sūta uvāca
+
+  sārātsāro hi bhagavān viṣṇuḥ sargādikṛdvibhuḥ /AP_1.004ab/
+
+  brahmāhamasmi taṃ jñātvā sarvajñatvaṃ prajāyate //AP_1.004cd/
+
+  dve brahmaṇī veditavye śabdabrahma paraṃ ca yat(3) /AP_1.005ab/
+
+  dve vidye veditavye hi iti cātharvaṇī śrutiḥ //AP_1.005cd/
+
+  ahaṃ śukaś ca pailādyā gatvā vadarikāśramam /AP_1.006ab/
+
+  vyāsaṃ natvā pṛṣṭavantaḥ so 'smān sāramathābravīt //AP_1.006cd/
+
+  vyāsa uvāca
+
+  śukādyaiḥ śṛṇu sūta tvaṃ vaśiṣṭho māṃ yathābravīt(5) /AP_1.007ab/
+
+  brahmasāraṃ hi pṛcchantaṃ munibhiś ca parātparam //AP_1.007cd/
+
+  :n
+
+  1 lakṣmīmiti gha, cihnitapustakapāṭhaḥ
+
+  2 vijñātamātreṇa iti gha, cihnitapustakapāṭhaḥ
+
+  3 aparañca parañca yaditi kha, cihnitapustakapāṭhaḥ
+
+  4 yadabravīditi kha, gha, cihnitapustakadvayapāṭhaḥ
+  :p 1
+
+  vasiṣṭha uvāca
+
+  dvaividhyaṃ brahma(1) vakṣyāmi śṛṇu vyāsākhilānugam(2) /AP_1.008ab/
+
+  yathāgnirmāṃ purā prāha munibhirdaivataiḥ saha //AP_1.008cd/
+
+  purāṇaṃ paramāgneyaṃ brahmavidyākṣaraṃ param /AP_1.009ab/
+
+  ṛgvedādyaparaṃ brahma sarvadevasukhāvaham(3) //AP_1.009cd/
+
+  agninoktaṃ purāṇam yad āgneyaṃ brahmasammitam(4) /AP_1.010ab/
+
+  bhuktimuktipradaṃ divyaṃ(5) paṭhatāṃ śṛṇvatāṃ nṛṇām //AP_1.010cd/
+
+  kālāgnirūpiṇam viṣṇuṃ jyotirbrahma parātparam /AP_1.011ab/
+
+  munibhiḥ pṛṣṭavān devaṃ pūjitaṃ jñānakarmabhiḥ //AP_1.011cd/
+
+  vasiṣṭha uvāca
+
+  saṃsārasāgarottāra- nāvaṃ brahmeśvaraṃ vada /AP_1.012ab/
+
+  vidyāsāraṃ yadviditvā(6) sarvajño jāyate naraḥ //AP_1.012cd/
+
+  agnir uvāca
+
+  viṣṇuḥ kālāgnirudro 'haṃ(7) vidyāsāraṃ vadāmi te /AP_1.013ab/
+
+  vidyāsāraṃ purāṇaṃ(8) yat sarvaṃ sarvasya kāraṇaṃ //AP_1.013cd/
+
+  sargasya pratisargasya vaṃśamanvantarasya ca /AP_1.014ab/
+
+  vaṃśānucaritādeś ca, matsyakūrmādirūpadhṛk //AP_1.014cd/
+
+  dve vidye bhagavān viṣṇuḥ parā caivāparā ca ha /AP_1.015ab/
+
+  ṛgyajuḥsāmātharvākhyā vedāṅgāni ca ṣaḍ dvija(9) //AP_1.015cd/
+
+  :n
+
+  1 dve vidye brahma iti gha, cihnitapustakapāṭhaḥ
+
+  2 akhilātmagamiti kha, cihnitapustakapāṭhaḥ
+
+  3 sarvavedamukham paramiti kha, cihnitapustakapāṭhaḥ
+
+  4 vedasammitamiti kha, gha, cihnitapustakadvayapāṭhaḥ
+
+  5 puṇyamiti kha, cihnitapustakapāṭhaḥ
+
+  6 yad gaditvā iti ga, cihnitapustakapāṭhaḥ
+
+  7 jñānasandīpanādeva iti ga, cihnitapustakapāṭhaḥ
+
+  8 brahmāgneyaṃ purāṇamiti ga, gha, cihnitapustakadvayapāṭhaḥ
+
+  9 yad dvija iti kha, cihnitapustakapāṭhaḥ
+  :p 2
+
+  śikṣā kalpo vyākaraṇaṃ niruktaṃ jyotiṣāṅgatiḥ /AP_1.016ab/
+
+  chando 'bhidhānaṃ mīmāṃsā dharmaśāstraṃ purāṇakam //AP_1.016cd/
+
+  nyāyavaidyakagāndharvaṃ dhanurvedo 'rthaśāstrakam /AP_1.017ab/
+
+  apareyaṃ parā vidyā yayā brahmābhigamyate(1) //AP_1.017cd/
+
+  yattadadṛśyamagrāhyam agotracaraṇam dhruvam(2) /AP_1.018ab/
+
+  viṣṇunoktaṃ yathā mahyaṃ devebhyo brahmaṇā purā /AP_1.018cd/
+
+  tathā te kathayiṣyāmi hetuṃ matsyādirūpiṇam //AP_1.018ef/
+
+  :e ity ādimahāpurāṇe āgneye praśno nāma prathamodhyāyaḥ ||
+
+  % chapter {2}
+
+  :ś atha dvitīyo 'dhyāyaḥ
+
+  matsyāvatāravarṇanaṃ
+
+  vaśiṣṭha uvāca
+
+  matsyādirūpiṇaṃ viṣṇuṃ brūhi sargādikāraṇam /AP_2.001ab/
+
+  purāṇaṃ brahma cāgneyaṃ yathā viṣṇoḥ purā śrutam //AP_2.001cd/
+
+  agnir uvāca
+
+  matsyāvatāraṃ vakṣye 'haṃ vasiṣṭha śṛṇu vai hareḥ /AP_2.002ab/
+
+  avatārakriyā duṣṭa- naṣṭyai satpālanāya hi //AP_2.002cd/
+
+  āsīdatītakalpānte brāhmo naimittiko layaḥ /AP_2.003ab/
+
+  samudropaplutāstatra lokā bhūrādikā mune //AP_2.003cd/
+
+  manurvaivasvatastepe tapo vai bhuktimuktaye /AP_2.004ab/
+
+  ekadā kṛtamālāyāṃ kurvato jalatarpaṇaṃ //AP_2.004cd/
+
+  tasyāñjalyudake matsyaḥ svalpa eko 'bhyapadyata /AP_2.005ab/
+
+  kṣeptukāmaṃ jale prāha na māṃ kṣipa narottama(3) //AP_2.005cd/
+
+  :n
+
+  1 brahmāvagamyate iti kha, ga, gha, cihnitapustakatrayapāṭhaḥ
+
+  2 agotracaraṇaṃ paramiti ga, cihnitapustakapāṭhaḥ
+
+  3 na māṃ kṣipa nṛpottama iti kha, ga, gha,
+  cihnitapustakatrayapāṭhaḥ
+  :p 3
+
+  p>grāhādibhyo bhayaṃ me 'dya(1) tac chrutvā kalaśe 'kṣipat /AP_2.006ab/
+
+  sa tu vṛddhaḥ punarmatsyaḥ prāha taṃ dehi me vṛhat //AP_2.006cd/
+
+  sthānametadvacaḥ śrutvā rājāthodañcane 'kṣipat /AP_2.007ab/
+
+  tatra vṛddho 'bravīdbhūpaṃ pṛthu dehi padaṃ mano //AP_2.007cd/
+
+  sarovare punaḥ kṣipto vavṛdhe tatpramāṇavān /AP_2.008ab/
+
+  ūce dehi vṛhat sthānaṃ(2) prākṣipaccāmbudhau tataḥ(3) //AP_2.008cd/
+
+  lakṣayojanavistīrṇaḥ kṣaṇamātreṇa so 'bhavat /AP_2.009ab/
+
+  matsyaṃ tamadbhutaṃ dṛṣṭvā vismitaḥ prābravīn manuḥ //AP_2.009cd/
+
+  ko bhavān nanu vai viṣṇur(4) nārāyaṇa namostute /AP_2.010ab/
+
+  māyayā mohayasi māṃ kimarthaṃ tvaṃ janārdana //AP_2.010cd/
+
+  manunokto 'bravīnmatsyo manuṃ vai pālane ratam /AP_2.011ab/
+
+  avatīrṇo bhavāyāsya jagato duṣṭanaṣṭaye //AP_2.011cd/
+
+  saptame divase tvabdhiḥ plāvayiṣyati vai jagat /AP_2.012ab/
+
+  upasthitāyāṃ nāvi tvaṃ vījādīni vidhāya ca //AP_2.012cd/
+
+  saptarṣibhiḥ parivṛto niśāṃ brāhmīṃ cariṣyasi /AP_2.013ab/
+
+  upasthitasya me śṛṅge nibadhnīhi mahāhinā //AP_2.013cd/
+
+  ityuktvāntardadhe matsyo(5) manuḥ kālapratīkṣakaḥ(6) /AP_2.014ab/
+
+  sthitaḥ samudra udvele nāvamāruruhe tadā //AP_2.014cd/
+
+  ekaśṛṅgadharo matsyo haimo niyutayojanaḥ /AP_2.015ab/
+
+  :n
+
+  1 me 'tra iti kha, cihnitapustakapāṭhaḥ
+
+  2 punaḥ sthānamiti kha, cihnitapustakapāṭhaḥ
+
+  3 ambudhau manuriti kha, gha, cihnitapustakadvayapāṭhaḥ
+
+  4 nanu viṣṇustvamiti kha, ga, gha, cihnitapustakatrayapāṭhaḥ
+
+  5 ity uktāntarhito matsya iti gha, cihnitapustakapāṭhaḥ
+
+  6 ity uktvā devamatsyātmā bṛhatkāraṇasaṅgata iti ga,
+  cihnitapustakapāṭhaḥ
+  :p 4
+
+  nāvambabandha tacchṛṅge(1) matsyākhyaṃ ca purāṇakam //AP_2.015cd/
+
+  śuśrāva matsyātpāpaghnaṃ saṃstuvan stutibhiś ca taṃ(2) /AP_2.016ab/
+
+  brahmavedaprahartāraṃ hayagrīvañca dānavaṃ //AP_2.016cd/
+
+  avadhīt, vedamatsyādyān pālayāmāsa keśavaḥ /AP_2.017ab/
+
+  prāpte kalpe 'tha vārāhe kūrmarūpo 'bhavaddhariḥ //AP_2.017cd/
+
+  :e ity ādimahāpurāṇe āgneye matsyāvatāro nāma dvitīyo 'dhyāyaḥ
+  ||
+
+  % chapter {3}
+
+  :ś atha tṛtīyo 'dhyāyaḥ
+
+  kūrmāvatāravarṇanaṃ
+
+  agnir uvāca

@@ -1,0 +1,2218 @@
+INTRODUCTION
+
+TO    THE
+
+PANCARATRA
+
+AND    THE
+
+AHIRBUDHNYA  SAMHITA
+
+BY
+
+F.    OTTO    SCHRADER,    PH.D,
+
+DIRECTOR,   ADYAR   LIBRARY
+
+ADYAR    LIBRARY,    ADYAR,    MADRAS,    S.
+1916
+
+PREFATORY  NOTE
+
+THE  book,  amall  in  awe  but  rich,  in  contents,  which  is
+herewith  placed  before  the  public,  has  been  written  by  a
+prisoner  of  war  during  his  captivity  at  Ahmednagar,
+though  some  of  the  materials  on  which  it  is  based  had,
+fortunately,  been  collected  by  him  before  the  War  broke
+out.  Only  throe  of  the  Samliita  MSS,  of  the  Adyar
+Library,  namely  those  of  nos.  8,  70  and  195  of  the
+synopsis  on  pp.  6  fil,  which  wore  acquired  recently,  have
+remained  oiitiroly  unknown  to  Dr.  Schrader.
+
+The  burden  of  seeing  the  work  through  the
+proas  has  fallen  on  the  undersigned  who,  though
+having  clone  all  in  his  power  to  acquit  himself  hon-
+ourably of  his  task,  is  fully  aware  of  its  difficulties
+and  of  the  inadequacy  of  his  knowledge  of  Sanskrit
+to  coyo  with  those  with  complete  success.  It  was
+impossible  under  such  circumstances  to  produce
+an  absolutely  faultless  work;  sbill,  a  glance  at  the
+list  of  Additions  and  Corrections  will  show  that
+the  purely  typographical  errors  found  by  the  Author  in
+the  printed  sheets  are  of  a  trifling  nature.  Two
+omissions  in  the  MS.,  however,  have  caused  a  few  words
+of  importance  to  fall  out  which  must  be  restored  at  once.
+These  omissions  are  given  in  the  Errata  for  p.  16,  1.  12
+Erom  bottom,  p.  32  1.  6  from  bottom,  and  p.  42  1,  10.  The
+reader  should  also  correct  immediately  the  erratum
+
+for  p.  24
+
+The  Author  has  undoubtedly  doubled  the  value  of  his
+monograph,  by  adding  to  it  copious  Indexes  and  a  detail-
+ed synopsis  of  the  contents.  Together  they  render  the
+
+VI
+
+whole  of  the  subject-matter  of  the  book  in  all  its
+categories  instantaneously  available  for  reference.  Thus
+the  work  may  preliminarily  serve  as  a  concise  but  encyclo-
+paedic reference  book  on  the  Paficaratra,  until  it
+shall  be  superseded  by  subsequent  more  exhaustive
+publications.  The  Numeral  Index  contains  some  items
+not  found  elsewhere  in  the  book.
+
+A  personal  word  in  conclusion.  The  publication
+of  this  little  work  coincides  with  the  severance  of  the
+connection  with  the  Adyar  Library — though  for  wholly
+different  reasons — of  both  Dr.  Schracler  and  myself,
+I  may  be  permitted  to  express  here  my  great  satisfaction '
+at  having  had  the  privilege  of  watching  over  the
+booklet  on  its  way  through  the  press,  a  last  service
+rendered  to  the  Adyar  Library  in  close  and  pleasant
+co-operation  with  Dr.  Schrader,  which  puts  a  term  to
+a  period  of  over  seven  years'  daily  collaboration  with  the
+same  aims,  in  the  same  spirit  and  in  complete  harmony,
+for  the  same  object.
+
+May  Dr.  Schrader's  last  official  work  performed  for
+the  Library  enhance  the  renown  of  that  Institution,
+and  may  it  be  judged  to  constitute  a  fit  conclusion  to
+his  eleven  years'  tenure  of  office  as  Director  of  the
+Adyar  Library.
+
+The  publication  of  this  book  also,  as  that  of  tho
+two  volumes  of  the  text  edition  of  Ahirbudhnya
+Samhita,  has  been  greatly  facilitated  by  the  courtesy  of
+the  military  censors  at  Ahmeclnagar,  to  whom  our  sincere
+thanks  are  due.
+
+ADYAB,  JOHAN  VAN  MANEN,
+
+August  1916.          Assistwut  Uireebvr,  Adya/r  Library.
+
+LIST   OF    CONTENTS
+
+PAGE
+
+INTRODUCTORY  REMARK 1
+
+I.  THE  LITERATURE  OF  THE  PA^CARATRAS     .2—26
+Inspired  and  non-inspired  literature    ....         2
+
+The  name  Samhita  and  its  synonyms  ....          2
+
+Knowledge  of  the  Pancaratra  in  the  West,  etc   .         ,         3
+Lists  of  Samhitas  ........         3
+
+Synopsis  of  fiye  lists   .......         6
+
+Samhitas  not  mentioned  in  the  lists    .          .         ,         .11
+Samhitas  present  in  Libraries      .....       12
+
+Editions  of  Samhitas  .         .          .         .         ...         .13
+
+Extent  of  Samhitil  literature.       .         .         .         .         .14
+
+Chronology.         .         .         ,         .         .         .         .         .1.4
+
+Provenience  and  diffusion   ......       16
+
+Terminus  ad  quern,  of  original  Samhitas       .         .         ,19
+Three  classes  of  Samhitas  .         .         .         .         .         .19
+
+Chronological  table  of  chief  Samhitas         ,         .         .20
+Later  additions  in  the  lists  ......       21
+
+Division  into  Padas,  Ratras,  and  Kan  das     .         .         .22
+The  name  Pancaratra.          ......       24
+
+Ten  principal  subjects.         ......       26
+
+II.  THE  PHILOSOPHY  OF  THE  Pl£TCARATRA8  27—93
+
+1.  NIGHTS  AND  DAYS  OP  NASA  TANA     .         .       .„.        27 — 29
+
+2.  HIGHER  OR  "  PURE  "  CREATION         .         .         .        29 — 59
+
+Laksmi  and  Visnu       ......       30
+
+Kriya  S'alcti  and  Bhuti  S'akti      .    *     .         .         .30
+The  six  Attributes  (G-unas)  of  God      ...       31
+Two  sets,  totality,  three  pairs  of  Attributes         .       84
+Process  of  emanation  .         .         .         .         .         .       34
+
+The  term  -vyuha ;  names  of  the  Vyuhas.       .         .       35
+
+The  S'aktis  of  the  Vyuhas 36
+
+Two  activities  of  each  Yyuha       .         .         ,         .36
+Their  creative  activities.      .         •         .         .         .       37
+
+Vlll
+
+Their  ethical  activities 38
+
+In  what  sense  they  represent  the  soul,  the.  mind,
+
+and  the  Ahamkara  ......  39
+
+Twelve  Sub-Vyuhas  descending  from  them  .         .  41
+
+Another  set  of  twelve        „           „         „     .         .  42
+
+Thirty-nine  Vibhavas  (Avataras)         .         .  -1-2
+
+Primary  and  secondary  Avataras         .         .         .  47
+
+Origin  of  the  Avataras  from  the  Vyulias     .         .  48
+
+Plants  and  inanimate  objects  as  Avataras  .         .  48
+
+Area  Avatara,  Antaryami  Avatara       ,         .         .  40
+
+Highest  Heaven  (Yaikuntha)       ....  40
+
+Withdrawn,  or  not,  "in  the  great  Dissolution         .  50
+Heavenly  ("  Pure ")   matter         ,         ,         ,         .51
+The  para  form  of  God          .         ,         ,         .         ,51
+
+Its  ornaments  and  weapons          .  52
+
+The  Para  and  the  Vyuha  Vasud(wn>     .         .         ,  5-1
+
+Saktis  (wives)  of  Visnii       .....  5'J
+
+The  angels  (Nityas  or  Ruris)       ....  5(5
+
+The  liberated       ,...,.,  57
+
+3.  INTERMEDIATE  CREATION   .  50—08
+
+The  Group-soul  or  "Ku^astha  Piiru^a   ,         ,         .  (50
+
+The  eight  Manus         .         .         .        ,        .         .  (H
+
+The  Maya    S'akti (12
+
+Beginning    of    evolution;    "deacmit"   of  tht<
+
+Manus      ....,,».  O.'J
+
+Sheath  of  Mftyft  j  Niyati (J4
+
+Kala  (Time) (15
+
+Gross,,  Subtle,  and  Highest  Time         ,        ,        ,  (HI
+
+The  Guna  Body,  and  the  Avyakta       ,        ,        ,  (17
+
+4.  LOWER  PRIMARY  CREATION       ....       08—70
+
+Matter,  Time,  and  Soul (in
+
+Origin  of  Mahat ;  its  synonyms  ,  ...  09
+Mahat  threefold  and  eightfold  ,  7()
+
+Sojourn  of  the  Manus  in  Mahat  .  ,  ,  ,7!
+What  "is  Mahat  ?.,,...  72
+The  threefold  Ahamkara,  75
+
+The  individual  Ahamkara,  and  the  Manas  ,        .70
+
+IX
+
+The  ten  elements,  and  the  ten  senses  ...       76
+
+i  Manavas,  Manavamfmavas,  Fall  of  Man       ,         .       78
+
+5.  SECONDARY  O.R  "  GROSS  "  CEEATION  .         .         .        79 — 86
+Origin  of  the  Egg  (Brahmftnda)  ....       79
+
+•  "  Intrarnundane  Vyuhas 81
+
+*  Plurality  of  Brahmfindas      ....         .81
+
+The  Pure  Group  and  the  Mixed  Group         .         .       82
+
+/  Eight  hundred  Visnus          .....       85
+
+(5,  NATURE  AND  DESTINY  oi1  THE  SOUL  ,        .        .       86 — 93
+The  souls  during  the  Great  Night        ...       86
+Liberation  and  Great  Dissolution         ...       87
+,  The  "  obscuration  "  of  the  soul,  and  the  divine
+
+grace 88
+
+(t  Atomicity "    of    the  ,  bound,    ubiqmtas    of   the
+1  liberated  soul  .         .         .         .         .         .         .90
+
+I  "  Identity "  with  the  Lord,  how  understood         .       91
+
+F  III.  THE  AHIRBUDHNYA  SAMEITA         .        .  94—146
+
+',  1,  THE  MANCJSCEII'T  MATERIAL      ....  94 — 95
+
+2.  NAME  OF  THJS  SAMHITA     .        .        .        .        ,  95 — 96
+
+'                         3.  PROVENIENCE  AND  AGE 96 — 99
+
+lj}  4.  CONTENTS  OB1  THIS  SAMHITA      ....  99 — 146
+
+I  General  description 99
+
+f  The  great  problem  (the  Sudars'ana)     .         .  .100
+
+)  Explanation  of  the  name  Sudars'ana    .         .  .     101
+
+^>  The  Sudars'ana  as  the  Kriy§,  S'akti      .         .  .102
+
+t  Involution  and  evolution 103
+
+•(  '  .
+
+L          ,  Variety  of  views  about  creation  .         .  .     104
+
+/  The  Sudars'ana  as  the  "  support "  (Sdhara)'  .  105
+
+The  Sudars'ana  as  the  "measure"  (pramana)  .  107
+
+;'  B,ationale  of  the  Avataras  .  .  .  .  108
+
+The  original  S'astra 108
+
+The  five  Siddhantas  .  .  .  .  .  .109
+
+Fallacious  systems 112
+
+The  objects  of  life 113
+
+/  Bondage  and  Liberation  .  ,  .  ,  .114
+
+What  system  to  follow  .  .  ,  ,  ,116
+
+X
+
+Castes  and  periods-of-life  ,  .  •  •  •  |J?
+Interdependence  of  the  two  higher  carte*  .  .118
+Origin  of  the  sounds  ,  .  •  •  •  ,118
+The  three  occult  alphabets ,  .  .  •  ,120
+The  S'akti  Mantra  and  great,  Rndawana  Mantra.  121
+
+121
+Initiation
+
+Kaksas  and  Yantras 12^
+
+Worship;  Yoga ^
+
+Origin  of  the  Astr as *^;*
+
+Astra  Mantras ;  description  of  the  AntwiH  .  .  120
+Story  of  Madhu  and  Kafyabha  ,  .  .  .127
+
+Description  and  worship  of  tho  Sndartfatm  Ynntw  127
+
+Worship  of  the  sixtean-arnu»d  Rudartfaim  .  .  128
+Nyasa=Bhakti  ,  ,  .  •  •  •  .128
+
+Origin  and  cure  of  diseases 1#*
+
+The  Great  Baptism 1:Jl)
+
+Origin,  etc,,  of  the  Auga  MantraH       ,         .         .  110
+
+How  to  resist  divine  weapon  t<  and  black  magic  ,  131
+
+How  to  make  the  Snclars'ana  Puruija  appear        ,  1U1
+
+The  four  (five)  forms  of  the  Siulumnia  Pnru?n  ,  JB1
+
+The  ideal  Purohita  ;  the  MahfiN'atiti  Kavmun        ,  1'IS
+
+Story  of  Manis'ekhara  (effort  of  prayer,  etc,}      .  1H2
+
+„      „  KafCiraja  (hostila  magic  until mlixod)      *  13tt
+
+„      „  S'rufakirti  „  .  i'H
+
+„      „  Kim'adhvaja  (jtrnralidfift  annihilated)     ,  1*15
+
+„      „  Muktaptda  (the  magical  ;u*at )        .        .  135
+
+,,  Vifi'Ala  (the  magical  nntr«i*-ring)    .        ,186
+
+tt  ft  *  * '
+
+„      „  Sunanda  (tho  magical  uiirror}        .         .  1UO
+
+„      „  Oitras'ekhara  (thn  magk'nl  Imitttor)        .  138
+
+„      „  Kirfcimalin  (tb  ^magical  awn  tug)  ,         ,  138
+
+Mantras  explained  from  thn»«  HhtmlpohtlM.          ,  141
+
+The  Tara[ka]  Mantra HI
+
+Explanation  of  tho  word  namOA  ,  ,  ,  ,142
+"  Gross "  and  "  subtle  "  HHIIH^,  ofchc*r  dt*MignnlionK
+
+•     of. 142
+
+The  Narasinihanu|itult)ha  Mantra          ,        .        ,
+The  Puru^a  Sukta       ,,.*«,
+
+XI
+
+Origin  of  the  theory  of  the  Vyuhas       .         .         .  144
+The  Aliirbudhnya  Samhita  briefly  characterized
+
+145,  146
+
+The  Paris'! sta 146
+
+APPENDICES 147—154
+
+1.  The  Divine  24- fold  Machinery  of  Existence         .         .     149
+
+2.  Four  kinds  of  worship 150
+
+3.  Description   of  the  four  Vyuhas  for  the  purpose  of
+
+meditation  ,         .         .         .         .         .152
+
+INDEXES 155—172
+
+1.  Subject  Index  " 157
+
+2.  Index  of  authors  and  works         ,         .         .         .         .164
+8.  Index  of  proper  names        ......     167
+
+4.  Index  of  Sanskrit  terms 168
+
+5.  Numerical  Index 17Q
+
+6.  Index  of  images  (similes)  .....     172
+
+ADDITIONS  AND  CORKECTIONS          .        .   173—178
+1.  Additions  and  Corrections  to  the  Introduction  .         .     175
+
+2,  Supplementary  list  of  errata  found  in  the  edition  of
+Aliirbudhnya  Samhita  .....
+
+178
+
+INTRODUCTION
+
+TO   THE    PANCARATRA    AND    THE
+AHIRBUDHNYA  SAMHITA
+
+INTRODUCTORY  REMARK
+
+1.H.B  publication  of  the  Ahirbudhnya  Samhita,  by  the
+
+Aclyar  Library  \  has   been  undertaken   with  a  view  to
+
+starting  investigations  in  a  branch  of  Sanskrit  literature
+
+which  was  once  cultivated  in  countries  as  far  distant
+
+from  each  other  as  Kas'rnir,  Orissa  and  Mysore,  but  is
+
+now  practically  extinct  except  in  a  very  few  places  of
+
+Southern  India  where  considerable  remnants  of  it  are
+
+still  being  preserved  and  partly  even  studied.     Some
+
+scanty   information   about  it  has,,  indeed,   reached   the
+
+West,  and  a  few  of  the    S a m h i t a s    of   the    P a fi c a-
+
+ratr as  have  been  published ;  still,  when  asked  about  the
+
+latter,    most    orientalists   will    even   now   be    likely   to
+
+confess  that  they  have  so   far  seen   only  the  "  Naracla  |
+
+Pancarfitra  ",   "  a  Tantric  work  of  little  if  any  value  "  2,
+
+while,  as  to  the  philosophy  of  the  Pa  ft  car  a  tr  a,
+
+the  theory  of  the   Avataras  in  its  common  Vaisnavite
+
+form  and  a  very  elementary  conception  of  the  doctrine  of
+
+the  Vy  till  as  (derived  from  the  commentaries  on  Brahma
+
+Sutra  II,   2,   42)   will  be  found  to  be  all  that  is  known.
+
+An   attempt   will  be  made  in  the  following  pages  to
+
+provide   the  future  student  of  this  unexplored  field  with
+
+a  provisional  foundation.
+
+1  Two  volumes,  Aclyar  Library,  Aclyar,  Madras,  S.,  1916.
+8  Au-dessous  du  mediocre,  is  the  final   judgment  of  the  Rev.  A.
+Roussel's  Jfitude  du  Pancardtra,  Melanges  de  Harlee,  p.  265.
+
+I.     THE  LITERATURE  OF  THE  PlftOARATRAS
+
+The    literature    of    the     Paucaratras,    like     other
+sectarian    literatures,     falls   into     two    broad   divisions
+comprising  respectively  works  of  inspired  or  divine  origin
+and  such  as  are  of  human  authorship.     The   latter  class,
+entirely  dependent  on  the  former,  consists  chiefly  of  what
+are   called   vidhi  and  prayoga :    digests,    commentaries,
+extracts  and  studies  on   special  subjects,  and  the  like.
+The  former  class,  with  which  alone  we  are  here  concerned,
+consists  of  the  Samhitas  or  "  compositions  "  (compendia),
+that  is,  metrical  works    dealing,  in    so  many   chapters
+(adhydya,  patala),  with  a  number  of  topics,  if  not  the
+whole,  of  the  Paficaratra  system.   The  name  Samhita,  as
+is  well  known,  is  also  applied  to  the  Law-books   ("  Mann
+Samhita",  etc.)  and  need  not,  therefore,  indicate  any
+intention  to  imitate  or  replace  the  Vedic  Sarnhitas,  which
+are  compilations  of  a  very  different  character.     Instead
+of  Samhita  the  name  Tantra  is  often  used,  evidently  in
+exactly  the  same  sense,   and  both  these  words,  as  also
+the  word  Kancla,*  are  also  applied  to  each  of  the  main
+topics  of  a  philosophical  or  religious  system.  For  instance,
+in  the  twelfth  chapter  of  Ahirbudhnya  Samhita  we  read
+of    the     Bhagavat     Samhita,    Karma    Samhita,    Vidya
+SamMta,  and  seven  other   Samhitas,  and  equally  of  the
+Pati  Tantra,  Pas'u  Tantra,  Pas-a  Tantra,  etc.,  constituting
+respectively  the  Sattvata  and  the  Pasrupata  systems.
+
+It  is  a  strange  misfortune  that  of  all  the  works  bearing
+the  name  of  the  Paficaratra  (Pancaratra)1  exactly  the  one
+
+J  Both  the  system  and  its  followers  are  usually  called  Puucara-
+tm^  bat  tor  the  system  the  name  PancanHra  and  for  its  followers
+fancardtnn  (Pancaratrilca')  are  also  used.
+
+Sarnhita  called  Jfianamrtasara  or  Naradiya  was  destined
+to  survive  in  Northern  India  in  order  to  be  published  by
+the  Asiatic  Society  of  Bengal  under  the  name  of
+"Narada  Paiicaratra  ".  For  it  was  taken  for  granted
+afterwards  that  this  production,  the  late  origin  and
+apocryphal  character  of  which  has  now  been  exposed  by
+Sir  E.  G-.  Bhandarkar  \  and  which  in  the  South  of  India
+has  ever  since  been  rejected  as  spurious,  was  a  faithful  re-
+flection of  the  real  Paficaratra;  and  thus  it  happened
+that  an  altogether  wrong  impression  of  the  latter  obtain-
+ed until  quite  recently  both  in  Europe  and,  with  the
+exception  of  the  small  Vaisnavite  circle  mentioned  above,
+even  in  India.
+
+It  was  also  unknown,  until  recently,  that  other
+Sarnhifcas  are  extant,  and  even  Sir  E.  GK  Bhaudarkar,
+in  his  article  on  "The  Paficaratra  or  Bhagavata
+system"  published  in  1.913 a,  still  speaks  of  only
+the  Sattvata  Samhifea  being  available  (besides  the
+spurious  Narada  P.),  thus  ignoring  the  paper  on  "  the
+Paficaratras  or  Bhagavat-S'astra ",  by  A,  Grovindacarya
+Svarnin,  published  in  1911  in  the  Journal  of  the  Eoyal
+Asiatic  Society  of  Great  Britain  and  Ireland.3
+
+To  obtain  a  general  view,  however  imperfect,  of  the
+material  to  be  taken  into  account,  is  evidently  the  first
+thing  required  of  anyone  approaching  an  unknown
+literature.  Now,  in  the  case  of  the  Paficaratra,  tradition
+mentions  one  hundred  and  eight  Samhitas,  and  in  a  few
+texts  about  this  number  are  actually  enumerated.  Such
+lists,  coquetting  with  the  sacred  number  108,  are,  of  course,
+open  to  suspicion.  The  fact,  however,  that  none  of  the
+
+1  JUncyc-lopedia  of  Indo- Aryan  Hesearch  III,  6,  p.  40-4.1.
+a  Z/00.  a'£.,pp,  38 — 41.
+
+"  Which  also  mentions,  on  p.   956,   our  edition  of  Ahii-budhnyti
+Samhita  (then  in  the  press).
+
+4
+
+available  lists  of  Samhitas,  including  those  which  protend
+to  give  108  names,  actually  conforms  to  this  number  but
+all  of  them  enumerate  either  more  names  or  less,  is  one
+thing  telling  in  their  favour ;  and  when,  as  is  the  case,
+it  can  further  be  shown  that  a  respectable  number  of
+the  texts  enumerated  are  still  available,  while  not  a  few
+of  the  others  are  found  to  be  quoted  or  summarised  in
+the  later  literature,  and  that  a  number  of  Samhitas  which
+are  not  included  in  any  of  the  lists,  are  either  extant  or
+quoted  —  then  the  value  of  the  latter  can  no  longer
+be  denied.  We  have,  consequently,  collated  those
+lists,  four  in  all,  and  with  them  a  fifth  list  found
+in  the  Agni  Puraua,  and  as  a  result  offer  the
+following  table  in  which  all  the  names  occurring  in  the
+lists  have  been  arranged  in  alphabetical  order.  The
+figures  added  to  the  right  of  the  names  indicate  the
+place  each  Samhita  occupies  in  the  said  lists  :  thin,  an
+will  be  seen,  is  of  some  importance  for  determining  the
+mutual  relation  of  the  lista,  etc.  The  following  abbrovia-
+tions  are  used  (in  addition  to  K.,  P.,  V.,  H.,  A.  referring
+to  the  lists  themselves) :
+
+p.    =  published  [and  preserved  in  MS.],
+
+I.     =  not  published   but  preserved  in  MS.   in  a
+
+public  library  [and  privately].
+v.     =  neither  published  nor  in  any  public  library,
+but  known  to  be  preserved  privately,  in
+some  village,  etc.
+t (Dagger  before  name)  =  quoted  in  some  work  of
+
+the  post-Saiphita  literature.
+A.L.  =  Adyar  Library.
+
+M.G.L.  =  Madras  Government  Oriental  MBS.  Library.
+
+P.E.  =  Vedautademka'H  VdnGtw&tru-raJc$dt  edition,
+
+VyaharatarMgifi!  ProBH,  Madras,   1888.
+
+Grantha    type.     Editor    and   publisher
+S'aiikh apur am  Baghaviica ry a .
+P-tL  =  Pancaratrotaavasamgraha,    MS.    of    Adyar
+
+Library.
+
+Neither  the  number  of  daggers  nor  that  of  v.'s  may  be
+said  to  be  exhaustive.  The  Kapinjala  list  (first  column)
+comprises  106  names,  the  list  of  Pfidma  Tantra  (second
+column)  112  \  that  of  Viynu  Tantra  (third  column)  141.  \
+that  of  Hayas'Irwa  Samhita  (fourth  column)  34,  and  that
+found  in  the  39th  adhyaya  of  Agni  (Agneya)  Parana
+only  25.
+
+A  still  shorter  list,  namely  that  of  the  apocryphal
+Nfiradiya  mentioned  above,  has  not  boon  taken  into
+account;  it  comprises  the  following  seven  names:
+Brahma,  S'aiva \  Kaurmira,  Vasistha,  Kapila,  Gautamlya,
+and  Naradiya.
+
+1  Govinclacarya,  loo.  ait.,  p.  954,  omits  the  four  SanihitfiK  named
+in  the  -first  half  of  s'loka  105  of  the  edition,  perhaps  because  this  line
+was  not  iu  his  MS.,  which,  however,  may  bo  a  case  of  haplogvaphy
+caused  by  the  identical  ending  (in  Vumanuhvayani)  of  this  and  the
+preceding  line.  For,  as  proved  by  our  table,  there  were  at  feuut
+two  Yamana  feanihitas,  and  the  .second  pada  of  tlie  omitted  line,
+namely  Jaiminam  VAmanahuayam,  is  found  in  nearly  the  same  form
+(Vamanam  Jaiminlydkam)  in  an  otherwise  different  s'loka  of  the
+Kapinjala  Hat.  Still,  as  it  can  be  proved  that  the  Padtna  list  is
+corrupt  in  at  least  one  place  (Karsnyam  for  Kunvam,  see  remark
+in  our  table),  it  would  not  be  surprising  to  find  that  the  first  or
+second  VdmanaTivayam  is  a  misreading  for  Vasavahvayam  (=Vagu
+Samhita).
+
+2  We  do  not  regard  padmataniram  mahatantram  in  s'loka  26  as
+the  names  of  two  Samhitas  but  supply  an  Hi  between  the  two
+words  j  cf.  the  word  mahatantram  in  the  next  three  lines.
+
+8  This  ma,y  be  the  S'iva,  S'arva,  or  Ahirbudhnya  of  our  synopsis.
+
+Synopsis  of  the  Sainhita  lists  fownd  in  Kapinjula,
+
+Pddma,  Visnu}  and  ilayas'lrsa  Sumhitds
+
+and  in  the  Agni  Pwftna.
+
+NAME  cw  SAMIIITA
+
+PLACI;  IN  LISTS
+
+BiBMAIAKH
+
+K.
+
+P.
+
+V.
+
+H.
+
+A.
+
+1.    1.
+
+t  Agastya,  Agastya
+
+84
+
+77
+
+99
+
+Three  works  oS  this  uamo
+
+arc  extant  :
+
+(1)  jr\:;<i-'!'ii:-$it!~'if>iii:i-ls".  •,.,.
+
+"••Hv,  01.  (.;.i~;  "A.  .i...}.
+
+(2)  Aganiya'N&rada-tictnt-
+
+v&da  (M.GKL.  6192)".
+
+(8)  A  work,  of  6  or  more
+
+2,
+
+Aiigira,  Angirasa  (1)
+
+»  *
+
+50
+
+90
+
+pa^alas  (M.GKL.  5191).
+At'igira,  P.  ;  AAgii'Iya,  V.
+
+3.
+
+do.            <II)
+
+84
+
+Aftgirasa.
+
+4.
+
+Acyuta
+
+...
+
+...
+
+22
+
+...
+
+5.
+
+Adliokiaja
+
+...
+
+30
+
+•  .1
+
+6.
+
+1.     7.
+
+t  Anauta,  Annrita  (I)
+do.            (J.J)
+
+67
+
+48
+
+87
+
+86
+51
+
+Auatitrikhya  (bhrougli  oufc).
+Anarafca,  K.  ;  Auan.tamu.vti,
+
+i  .  .
+
+V.  Tho  "  S'osa  Samhita  "
+
+prosorved  iu.  A.  L.'sooins
+
+too  modern  to  be  roi'orrod
+
+to  in.  tho  Padma  list.
+
+1.      8.
+
+f  Aniruddha
+
+7
+
+...
+
+6
+
+...
+
+9.
+
+Ambara
+
+•  ••
+
+92
+
+...
+
+•  ••
+
+...
+
+10.
+
+A?tak?aravidhana
+
+...
+
+...
+
+25
+
+24
+
+A.  list  roads  "  A^tanga".
+
+p.  11.
+
+f  Ahirbudhnya
+
+...
+
+98
+
+...
+
+...
+
+Of.  Is'aria  and  S'iva.
+
+12.
+
+Agneya
+
+...
+
+93
+
+72
+
+...
+
+Ayn,ij[>rokta  I'&fica.r&l.ra  P.R.
+
+(p.  14    1.  2  );  c/.    Pfwaka,
+
+VaUnika.
+
+Angi'i-asa,  see  Augira.
+
+13.
+
+Atreya
+
+99
+
+49
+
+i  *  •
+
+19
+
+19
+
+Anauta,  seo  Ananta.
+
+14.
+
+Aiian  da
+
+i.i
+
+*  .  f
+
+21
+
+21
+
+Error  for  Anaiiba  ?
+
+15.
+
+Aruna
+
+i  •  •
+
+22
+
+22
+
+16.
+
+f  Is'ivna
+
+47
+
+78
+
+...
+
+...
+
+Of.    Akirbudluiya,      fowarvu,
+
+B'iva.
+
+p.  17.
+
+f  Is'vara
+
+31
+
+36
+
+66
+
+10
+
+10
+
+18.
+
+Uttaragargya
+
+100
+
+82
+
+116
+
+Q-ftrgya,  K.
+
+19.
+
+Udaiika
+
+*•  i
+
+136
+
+1.    20.
+
+Upendra,  Aupendra
+
+*..'•
+
+45
+
+28
+
+»  *  i
+
+i  »  •
+
+M.G.L.  5209     must    bo     a
+
+later  work  than  P.  45.
+
+21.
+
+Umamahes'vara
+
+104
+
+...
+
+22.
+
+Aupagayana
+
+,  t
+
+76
+
+23.
+
+Aus'anasa
+
+78
+
+52
+
+24.
+
+Kanva,  Kanva
+
+...  |  78
+
+130
+
+,,  .
+
+1  r  I
+
+P.  od.  roadB  Ktoynya,  but
+
+;
+
+see  ibid  IV,  38.  197.
+
+p.  25.
+
+t  Kapinjala
+
+,.  '
+
+123
+
+26.
+
+KaliraghavA
+
+...  |lH
+
+...
+
+.,.
+
+1..
+
+FAME  OF  SAMFIITA
+
+PLACE  IN  LISTS
+
+REMARKS
+
+K.
+
+P.
+
+V-
+
+H.
+
+A
+
+27.
+
+Katyfiyanlya
+
+73
+
+28.
+
+t  Kfipila
+
+59
+
+67
+
+113
+
+17
+
+ir
+
+29
+
+Kama.
+
+.  .  »
+
+70
+
+...
+
+Kar?nya,  sec  Kr?na.
+
+30
+
+Kfilik!                 '    '
+
+...
+
+...
+
+138
+
+31
+
+t  K5s'yapa,-plya
+
+81
+
+85
+
+...
+
+Cf.  Kas'yapotfcara.     M.G-.L
+
+521C.
+
+32.
+
+Kfimia
+
+t  •  »
+
+...
+
+36
+
+...
+
+33.
+34.
+
+Krsna,  Kar?uya
+ELos'ava
+
+28
+13
+
+91
+
+31
+
+8
+
+Of.  remark  on  Kfmva.
+
+35.
+
+Kaubera
+
+87
+
+...
+
+82
+
+...
+
+Kaumara,  sco  Skfmda
+
+36.
+
+Kratu
+
+91
+
+37.
+
+Kraufica
+
+24
+
+...
+
+38.
+
+Khagos'vara,  BOO  Tar
+ksya  and  Viliagondra
+Ganos'a
+
+57
+
+69
+
+1
+
+Klnz(/(t})r(tfi"n.ft      cjnotod      in
+P.  U.  may  bo  tho  sn,mo.
+
+39.
+40.
+
+G-aruda,  Giiruda
+Garudaclhvaja
+
+53
+
+...
+
+69
+25
+
+Of.  Turk?ya,  Vilmgondra.
+
+41.
+v.    42.
+
+t  Gargya
+Giilava
+
+85
+
+...
+
+114
+
+7
+
+6
+
+Cf.  Uttaragfirgya.
+Pars'va  Galuvit  IT.  j  QUrc/ya
+
+43.
+
+Govinda
+
+15
+
+.11
+
+Qulava,  A.
+
+44.
+
+Grantaina,-nuya
+
+66.
+
+58
+
+98
+
+...
+
+46.
+
+Janiirclana
+
+32
+
+46.
+
+Jamadagui,  Jama-
+
+dagnya
+
+26
+
+62
+
+38
+
+47.
+
+do.  (II)
+
+106
+
+48.
+
+t  Jayfikhya
+
+30     89
+
+81
+
+49.
+
+t  Jayottara
+
+69
+
+85
+
+GO.
+
+J  fib  ala
+
+66
+
+141
+
+51.
+
+Jaimi.na,-iilyft
+
+97
+
+71
+
+J21
+
+v.    52.
+
+Jnanarnava,  JuanaRa-
+
+gara
+
+,.,
+
+61
+
+•  *  *
+
+15
+
+14
+
+63.
+
+t  Tattvasfigara
+
+...
+
+22
+
+...
+
+Tattvaaagftrnpraffnn.    P.  R.
+
+(54.
+
+Tantrasagara
+
+3
+
+(p.  23).
+Probably—  Tanlrnita  m  jfi  ifai
+
+55.
+
+Tark?ya  (I)
+do.  (11),  soo  Vilia-
+
+77
+
+,..
+
+...
+
+p.  a.  (pp.  4,  5),
+
+Of.  Visnutilaka  ?
+
+gondra.
+
+56.
+
+Tejodravina
+
+25
+
+57.
+
+Trivikrama
+
+17
+
+14
+
+58.
+
+Trailokyamoli  ana
+
+5
+
+43
+
+'2
+
+2'
+
+59.
+
+Trailokyavijayn
+
+>..
+
+87
+
+60.
+
+t  Dak?a
+
+44
+
+61.
+
+Datfcatreya
+
+105
+
+104
+
+62.
+
+DadUxca
+
+[
+
+.  .  .
+
+125
+
+63.
+
+Diimodara
+
+22
+
+19
+
+64.
+
+Durga
+
+57-
+
+65.
+
+t  Durrasas,  Daurva-
+
+aasa
+
+79
+
+>..
+
+107
+
+66.
+
+Oorala
+
+...
+
+129
+
+67.
+
+iyiinadlya
+
+9
+
+68.
+
+Dhruva
+
+...
+
+108
+
+(  \
+
+NAME  OB  SAMIIITA
+
+P
+
+nACE
+
+IN  I
+
+jIST
+
+<
+
+RKMABKM
+
+K.
+
+P,
+
+V,
+
+H.
+
+A.
+
+69.
+1.    70.
+
+t  Nala(Nala)kubara
+t  Naracla,-diya
+
+88
+62
+
+4
+8
+
+183
+
+6
+
+7*
+
+Not  idontioat  with  fcho  pul>-
+liahocl  "  Nflnula  Puflcarn-
+
+71.
+
+f  Nara(Nr)simha
+
+11
+
+81
+
+29
+
+20
+
+20
+
+tra   .
+
+72.
+
+f  Narayana,-Tilya
+
+8
+
+64
+
+t)
+
+14
+
+18
+
+73.
+
+Nairrta
+
+...
+
+74
+
+...
+
+74.
+
+Paksi
+
+58
+
+Of,  G-aruda,  Tark?yft,  Viha-
+
+gonclra.
+
+75.
+
+f  Pafioapras'na
+
+69
+
+21
+
+...
+
+4
+
+76.
+
+Padmanobha
+
+21
+
+is
+
+»•!
+
+,,,
+
+77.
+
+t  Padmodbhava
+
+29
+
+'2
+
+79
+
+29
+
+78.
+
+t  Para(Parama)-
+
+puru?a
+
+...
+
+56
+
+...
+
+...
+
+Samo  aa  Maliiiptmipt  F
+
+79.
+
+fParama
+
+1
+
+7
+
+a'
+
+84
+
+...
+
+80.
+
+P  ar  a  e  ara,  Paras'ar-
+
+ya(I)
+
+60
+
+C5
+
+95
+
+ITu'rifi'iwvii('lhn)Ufcrli()ii(^
+
+p.  81.
+
+J  '"    \    /
+
+f            do.  (II)
+
+34
+
+.,.
+
+PiuTiB'um.     Tlu«    |nil>liHh(«il
+
+l;(*xt  cannot'  l)t.t  I*.  05,  l»u(
+
+niny  ho  1C  Hi),
+
+82.
+
+Paniniya
+
+98
+
+.  *  *
+
+118
+
+p.  83.
+
+t  Padraa
+
+51
+
+1
+
+83
+
+...
+
+t  .  .
+
+1.    84.
+
+t  Parames'vara
+
+39
+
+48
+
+07
+
+...
+
+...
+
+85.
+
+Paravata
+
+54
+
+•  •
+
+Parasarya,  see  Para-
+
+s'ara.
+
+86.
+
+Parisada
+
+101
+
+t  M
+
+...
+
+.  »  1
+
+87.
+
+Pavaka
+
+82
+
+nr    x              \'  i    -I
+
+88.
+
+Pippala
+
+117
+
+UJ  .    A-p^n(tyflvj  VltntnKU.
+
+89.
+
+Pundarlkaksa
+
+*  *  •
+
+27
+
+90.
+
+Parana
+
+...
+
+...
+
+80
+
+91.
+
+Pura§ottama
+
+106
+
+19
+
+21
+
+'"
+
+Pulastya,  see  Paulas-
+
+tya.
+Pulaha,  see  Paulaha.
+
+Pasti,  see  Bhumi.
+
+92
+
+Paingala
+
+86
+
+93
+
+Paulastya
+
+82
+
+59
+
+88
+
+94
+
+Paulaha
+
+83
+
+...
+
+90
+
+95
+
+t  Pauskara
+
+2
+
+11
+
+4
+
+4
+
+96
+
+f  Pradyunma
+
+6
+
+109
+
+5
+
+Pras'na,    see    Pailca-
+
+pras'na     and      S'ri-
+
+pras'na..
+
+97.
+
+t  Prahlada
+
+...
+
+...
+
+134
+
+6
+
+5
+
+98.
+
+Praoetasa
+
+112
+
+99.
+
+Balabhadra
+
+40
+
+100.
+
+Barhaspatya
+
+70'
+
+...
+
+'"
+
+101.
+102.
+1.  103.
+
+Bphadraghava
+Bodhayana
+t  Brahma,  Brahma
+
+27
+86
+9
+
+79
+
+64
+
+28
+33
+
+23
+
+Of.  'Raghavn.
+
+104.
+
+Brahmanarada
+
+102
+
+[  Samo  P
+
+105.
+
+Bhagavata
+
+38
+
+...
+
+26
+
+*  *
+
+)
+
+p.  106.
+
+t  Bharadvaja
+
+65
+
+80
+
+fob
+
+•M
+
+NAME  ay  SAMIUTA
+
+PLACE  IN  LISTS
+
+REMARKS
+
+K,
+
+P.
+
+Y
+
+I-I
+
+A.
+
+107.
+
+t  BliFu'gava,-viya
+
+63
+
+55
+
+87
+
+108.
+
+Bhumij  Pu?|'i
+
+55
+
+41
+
+66
+
+109.
+
+MadlxuBitdana
+
+16
+
+13
+
+11.0.
+
+Mab,apuru§a
+
+36
+
+•  »  i
+
+33
+
+.  t  .
+
+111.
+
+MahFiprFijna
+
+90
+
+112.
+
+MahFvlaksmi
+
+50
+
+Clf    I  nksint
+
+1.  113.
+
+t  MaliFisanatkumFuu
+
+95
+
+•,
+
+114.
+
+Malnpras'na
+
+18
+
+•  •  •
+
+•  *  i
+
+Malioudra,  aoo
+
+i      MFilioixdra.                j
+
+.1  15.
+
+MFifcsya                             23
+
+35
+
+116.
+
+MFidhavji                        14
+
+10
+
+m.
+
+MFmava
+
+116
+
+118.
+
+M'Firid                            •   ,.,
+
+43
+
+...
+
+,,,
+
+119.
+.120.
+
+MiiyFi
+t  M'Fiyavaibhava             35
+
+'3
+
+137
+
+...
+
+]  Saiuo  H
+
+121.
+
+t  JVlFu'lciinduya  (I)          73
+
+94
+
+111
+
+~\  Doubt  us  to  vvlnclx  of  tho
+
+v'  122.
+
+do.   "     (11)
+
+100
+
+>     two    ia  px'oscn'vod  and
+
+j     quoted.
+
+123.
+
+MFilxendra,  Mahojidra   41
+
+20
+
+71
+
+124.
+
+Mtlla                                89
+
+40
+
+...
+
+125.
+
+Modinfpati                      105
+
+.  .  .
+
+50
+
+,,.
+
+126.
+
+Maifcreyn                        75
+
+128
+
+127.
+
+t  Maucigala                   j   ,.,
+
+.,.
+
+112
+
+128.
+
+Yajfiamfu'ti
+
+49
+
+...
+
+Of.  Varahu.
+
+129.
+
+YIUUII,  YTunya                43
+
+OS
+
+73
+
+tl
+
+v.?l80.
+
+YFijuavalkya                   72
+
+57
+
+109
+
+,,
+
+Possibly-™  Ynj'fitivulki/d
+
+Vijaytt  prosojL'Vod  in    S'rT-
+
+rangam.
+
+131.
+132.
+
+Yoga                              103
+Yogahpduya
+
+88
+40
+
+...
+
+...
+
+Cf.  Viijnuyogii.
+
+133.
+
+Eaghav(i,-vTya
+
+25
+
+99
+
+39
+
+p.  134.
+135.
+
+t  Laktfmi
+LatojmTuurayana
+
+...
+
+54
+41
+
+••
+
+Of.  MahFilak^rnF.
+
+136.
+
+LakginTjmti
+
+104
+
+45
+
+,%
+
+137.
+
+LFuigala
+
+...
+
+103
+
+fi
+
+...
+
+Varaha,  soo  VfirFilw.
+
+138.
+
+Varahamihira
+
+...     107
+
+...
+
+139.
+
+Vasu
+
+136
+
+Vahni,  soo  Vohnika.
+
+•
+
+140.
+
+Vagle'a
+
+23
+
+,..
+
+Of,  H.ayas'Ir?a.
+
+141.
+
+Vfimadeva
+
+74
+
+24
+
+v.  142.
+
+t  VFunarxa  (I)
+
+18
+
+72
+
+16
+
+r  .  .       .
+
+^  Doubt  as  to  wliiclj  of  die
+
+143.
+144.
+145.
+
+do.      (II)
+do.     (Ill)
+Yayu,  Vayavya,  Vaya-
+
+06
+
+110
+68
+
+'  '  '
+
+>      t-hrco  is  proaoryod  and
+J     quoted.               j
+
+vlya
+
+45
+
+89

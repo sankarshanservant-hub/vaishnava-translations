@@ -1,0 +1,125 @@
+hds : 3.11.1-2, 3.11.41-42, 5.12.9
+
+|| 2.2.12 ||[13]
+
+kim anyad asamañjasaṁ ? tatrāha—
+
+ubhayathāpi na karmātas tad-abhāvaḥ ||
+
+paramāṇu-kriyā-janya-tat-saṁyoga-pūrvaka-dvyaṇukādi-krameṇa tārkikair jagad-utpattir iṣyate | tatra paramāṇu-kriyā kiṁ paramāṇu-gatād dṛṣṭa-janyā kiṁ vātma-gatādṛṣṭa-janyeti | nādyaḥ ātma-puṇyāpuṇya-janyādṛṣṭasya paramāṇu-gatatvāsambhavāt | nāpy antyaḥ ātma-gatena tena paramāṇu-gata-kriyotpatty-asambhavāt | na ca saṁyukta-samavāya-sambandhāt sambhaviṣyati niravayavānāṁ paramāṇūnāṁ niravayavenātmanā saṁyogānupapatteḥ | tad evam anubhyathāpi nādya-kriyā-janakam adṛṣṭam | jāḍyāc ca na hy acetanaṁ cetanānadhiṣṭhitaṁ svataḥ pravartate pravartayati ceti parīkṣitaṁ prāk | na cātmā vā tat-pravartakaḥ | tadānutatpanna (sic)-caitanyasya tasyāpi tattvāt | na cādṛṣṭānusārīśvarecchā tat-kriyā-hetuḥ tasyā nityatvena nityaṁ tat-prasaṅgāt | na cādṛṣṭodbodhābhāvāt pratisarge tad-abhāvaḥ tasyāpi sāmagrī-sattve’nāvaśyakatvāt | tataś ca niyatasya kasyacit kriyā-hetor abhāvān na sā | paramāṇuṣu tad-abhāvān na tat-saṁyogaḥ | tad-abhāvāc ca na dvyaṇukādikam ity atas tad-abhāvaḥ sargābhāvaḥ syāt ||12||
+
+rpc : 6.16.32.
+
+hds : 6.16.26.
+
+|| 2.2.13 ||
+
+samavāyābhyupagamāc ca sāmyād anavasthiteḥ ||
+
+samavāya-svīkārāc cāsamañjasaṁ tan-matam | kutaḥ ? sāmyād iti | paramāṇūnāṁ dvyaṇukaiḥ saha samavāyaḥ sambandhas tārkikair aṅgīkṛtaḥ | sa khalu na sambhavati | tasyāpi sambandhitva-sāmyāt | tatrāpi samavāyāpekṣāyām anavasthāpatteḥ | tathā hi guṇa-kriyā-jāti-viśiṣṭa-buddhiṁ janayan samavāyas taiḥ sambandha eva janayed anyathāti-prasaṅgāt | tathā ca samavāyāntarāṅgīkāre’navasthā | svarūpam eva tatra sambandha iti cet, tarhy anyatrāpi sa evāstu, kiṁ tena ? na ca yuktaḥ so’bhyupagantum | tasya svarūpa-mātratayā sarvatra sarva-dharma-prāpteḥ |
+
+kiṁ ca, samavāya-vādināṁ vāyau gandhaḥ, pṛthivyāṁ śabdaḥ, ātmani rūpaṁ, tejasi buddhir ity āpadyeta | samavāyasyaikatvena tat-tat-samavāyasya tatra sattvāt | na ca tan nirūpitaḥ sa nāstīti bodhyam, tat-tan-nirūpitatvasyāpi svarūpa-mātratvena tasyāpi tattvāt | atiriktasya ca niyata-padārtha-vāde’sambhavāt | tasmād viruddhas tarka-samayaḥ ||13||
+
+rpc : —-
+
+hds : 5.12.9
+
+|| 2.2.14 ||
+
+nityam eva ca bhāvāt ||
+
+samavāyasya nityatva-svīkārāt tat-sambandhino’pi jagato nityatva-prasaṅgād asamañjasaṁ tan-matam ||14||
+
+rpc : —-
+
+hds : 5.12.10
+
+|| 2.2.15 ||
+
+rūpādimatvāc ca viparyayo darśanāt ||
+
+pārthivāpy ataijasa-vāyavīyānāṁ paramāṇūnāṁ rūpa-rasa-gandha-sparśavatvāṅgīkārāt teṣu nityatva-niravayavatva-viparyayo’nityatva-sāvayavatva-prāptiḥ syāt, rūpādimati ghaṭādau tathā-darśanād iti svīkāra-parityāgād asamañjasaṁ tan-matam ||15||
+
+rpc : 5.12.9-10
+
+hds : 5.12.8.
+
+|| 2.2.16 ||
+
+ubhayathā ca doṣāt ||
+
+paramāṇūnāṁ rūpādy-anaṅgīkāre sthūla-pṛthivyāder api tad-abhāvāptiḥ | tat-parijihīrṣayā rūpādy-ajñīkāre tu prāk-ukta-doṣaḥ ity ubhayathā kṣodākṣamatvād asamañjasaṁ tan-matam ||16||
+
+rpc : —-
+
+hds : 5.12.9.
+
+|| 2.2.17 ||
+
+aparigrahāc cātyantam anapekṣā ||
+
+kapilādi-matānāṁ kenacid aṁśena śiṣṭair manv-ādibhiḥ parigrahāt kathañcid apekṣā syāt | asya tu paramāṇu-kāraṇa-vādasya veda-viruddhasya taiḥ kenāpy aṁśenāparigrahād asaṅgateś ca nātra śreyo’rthinām apekṣā syād iti ||17||
+
+rpc : 10.87.21
+
+hds : 6.16.10
+
+—o)0(o—
+
+3. samudāyādhikaraṇam
+
+|| 2.2.18 ||
+
+idānīṁ buddha-mataṁ nirākriyate | tatra buddha-muner vaibhāṣika-sautrāntika-yogācāra-mādhyamikākhyāś catvāraḥ śiṣyāḥ | teṣu bāhyaḥ sarvo’py arthaḥ pratyakṣa iti vaibhāṣikaḥ | buddhi-vaicitryād artho’numeya iti sautrāntikaḥ | artha-śūnyaṁ vijñānam eva paramārthasat bāhyārthas tu svāpna-tulya iti yogācāraḥ | sarvaṁ śūnyam iti mādhyamikaḥ | ity evaṁ te matāni dadhruḥ | bhāva-padārthaḥ sarvatra kṣaṇikaḥ | tatrādyau bhūta-bhautikaś citta-caittyaś ceti samudāya-dvayaṁ manyete | tathā hi rūpa-vijñāna-vedanā-saṁjñā-saṁskārākhyāḥ pañca skandhāḥ bhavanti | teṣu khara-snehoṣṇa-calana-svabhāvāḥ pārthivādayaś caturvidhāḥ paramāṇavaḥ pṛthivādi-bhūta-catuṣṭaya-rūpeṇa saṁhanyante | tac catuṣṭayaṁca dehendriya-viṣaya-rūpeṇeti sa eṣa bhūta-bhautikātmā rūpa-skandho bāhya-samudāyaḥ | ahaṁ-pratyayam ārūḍho jñāna-santāno vijñāna-skandhaḥ | sa eṣa kartā bhoktā cātmā | sukha-vedanā duḥkha-vedanā ca vedanā-skandhaḥ | devadattādi-nāmadheyaṁ saṁjñā-skandhaḥ | rāga-dveṣa-mohādiś caitasiko dharmaḥ saṁskāra-skandhaḥ | te ete catvāra-skandhāś citta-caittikāḥ kathyante | sarva-vyavahārāspadatvena cāntaḥ saṁhanyante | tad ayam āntaraḥ samudāyaś catuḥ-skandhī-rūpaḥ | idam eva samudāya-dvayam aśeṣaṁ jagat | etad anyad ākāśādikam avastu-bhūtam iti |
+
+atra saṁśayaḥ | eṣā samudāya-dvaya-kalpanā yuktā na veti | etenaiva jagad-vyavahāropapatter yukteti prāpte pratividhatte—
+
+samudāya ubhaya-hetuke’pi tad-aprāptiḥ ||
+
+yo’yam ubhaya-saṁghāta-hetuka ubhaya-vidhaḥ samudāyo nirūpitas tasmin svīkṛte’pi tad-aprāptir jagad-ātmaka-samudāyāsiddhiḥ | samudāyinām acetanatvāt, anyasya ca saṁhantuḥ sthira-cetanasyābhāvāt | tasya ca bhāva-kṣaṇikatvāṅīkārāt | svataḥ-pravṛtty-urīkṛtau tat sātatya-prasaṅgaḥ | tasmād ayuktā tat-kalpanā ||18||
+
+rpc: 10.87.22, 25.
+
+hds: 6.16.9, 6.16.6, 6.16.8.
+
+|| 2.2.19 ||
+
+nanu saugata-samaye’vidyādayo mitho hetu-phala-bhāvam āpannāḥ svīkriyante apratyākhyeyāś ca te sarveṣām | teṣu ca mithas tathā-bhāvena ghaṭīyantravat santatam āvartamāneṣv arthākṣiptaḥ saṅghātas tam antareṇaiṣām asiddheḥ | e cāvidyā saṁskāro vijñānaṁ nāma rūpaṁ ṣaḍ-āyatanaṁ sparśo vedanā tṛṣṇopādānaṁ bhavo jātir jarā maraṇaṁ śokaḥ parivedanā duḥkhaṁ durmanas tā ceti, tatrāha—
+
+itaretara-pratyayatvād iti cen notpatti-mātra-nimittatvāt ||[14]
+
+pratyaya-śabdo hetu-vācī | avidyādīnāṁ paraspara-hetutvād upapannaḥ saṁghātaḥ iti yad uktaṁ tan na | kutaḥ ? utpattīti | teṣāṁ pūrva-pūrvam uttarottarasyotpatti-mātraṁ prati nimittaṁ syān na tu saṅghātaṁ prati kiñcit tad astīti | kiṁ ca bhogārthaṁ saṅghātaḥ | na ca kṣaṇikeṣv ātmasu bhogaḥ sambhavati | tad-dhetor dharmādharmādes taiḥ pūrvam asampādanāt | na ca tat-santānena sa sampāditaḥ | tasya sthāyitve sarva-kṣaṇikatva-pratijñā-vyākopāt | kṣaṇikatve prāg-ukta-doṣānativṛtteḥ | tasmād asaṅgataḥ saugata-samayaḥ ||19||
+
+rpc: 2.9.32.
+
+hds: 11.22.37.
+
+|| 2.2.20 ||
+
+idānīm avidyādīnāṁ mitho hetutvaṁ dūṣayati—
+
+uttarotpāde ca pūrva-nirodhāt ||
+
+nety anuvartate | kṣaṇa-bhaṅga-vādino manyante uttarasmin kṣaṇe utpadyamāne pūrvaḥ kṣaṇo nirudhyeta iti | uttara-kṣaṇa-vartini kārye jāyamāne sati pūrva-kṣaṇa-varti kāraṇaṁ vinaśyatīti tad-arthaḥ | na caivam urīkurvatāvidyādīnāṁ mitho hetu-hetumad-bhāvaḥ śakyo vidhātuṁ niruddhasya pūrva-kṣaṇa-vartino nirupākhyatvenottara-kṣaṇa-varti-hetutānupapatteḥ | kāraṇaṁ hi kāryānsyūtaṁ dṛṣṭam ||20||
+
+rpc: —-
+
+hds: 6.16.9.
+
+|| 2.2.21 ||
+
+asataḥ sad-utpattiṁ te manyante | nānupamardaya prādurbhāvād iti | tāṁ dūṣayati—
+
+asati pratijñoparodho yaugapadyam anyathā ||
+
+asaty upādāne cet kāryaṁ tadā skandha-hetukā samudāyotpattir iti pratjñā-bhaṅgaḥ | sarvadā sarvatra sarvaṁ cotpadyeta utpannaṁ cāsat, anyathopādānāc cet kāryaṁ, tarhi yaugapadyaṁ kārya-kāraṇayoḥ sahāvasthitiḥ syāt kāryānusyūtasyopādānatvāt | tathā ca bhāva-kṣaṇikatva-mata-bhaṅgaḥ | tasmān nāsataḥ sad-utpattiḥ ||21||
+
+rpc: —-
+
+hds: 11.16.11.
+
+|| 2.2.22 ||
+
+dīpsayaiva ghaṭāder niranvayaṁ vināśaṁ manyante | taṁ dūṣayati—
+
+pratisaṅkhyāpratisaṅkhyā-nirodhā prāptir avicchedāt ||

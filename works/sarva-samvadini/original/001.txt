@@ -1,0 +1,147 @@
+[ggm_title_bw]
+
+ṣaṭ-sandarbha-nāmaka-
+
+śrī-bhāgavata-sandarbhe prathamaḥ
+
+tattva-sandarbhaḥ
+
+Edition 3.00 2016.06.23
+
+Edition 3.01 2020.06.15
+
+The following printed editions were used in making this text:
+
+-   (ed.) Sitanath Goswami, Jadavpur University, 1967. (only mula and Baladeva)
+
+-   (ed.) Haridas Shastri. Vrindavan, 1983. (mula and all commentaries)
+
+-   (ed.) Kanailal Adhikari. (Mayapur: Gopinath Gaudiya Math, 1998) (mula, Baladeva and Sarva-samvādinī).
+
+-   Puridas edition of 1953 for Sarva-samvādinī. [This edition has been used by 2 and 3 above.]
+
+-   Another edition of Sarva-samvādinī, (ed.) Rasikamohan Sarma Vidyabhusana (Bangiya Sahitya Parisat, 1327=1921 CE).
+
+The numbering has been adjusted slightly. The old numbering system has been kept, but the following should be noted. The Tattva-sandarbha differs from the other five sandarbhas in that it is divided into two sections—the Pramāṇa-prakaraṇam and the Prameya-prakaraṇam. The first section establishes the authority of the Bhāgavatam as a source of revealed knowledge or shabda. The second enters into the content of the Bhāgavata-sandarbha. Thus the numbering system followed throughout the rest of the Bhāgavata-sandarbha only begins with the Prameya-prakaraṇam, with each section corresponding to the main Bhāgavata verse under discussion. This is apparently what Puridas followed in the numbering in his Sarva-samvādinī edition. Baladeva is the apparent source of the current numbering system, which he himself announces at the end of the commentary to the first verse.
+
+In order to facilitate the recognition of the different commentaries, the following color-code has been used:
+
+-   Jiva’s original text is in bold black. I have used the same colors here as in other editions of the Sandarbhas—violet for the main verse under discussion, blue for other quoted material. To further complicate matters, I have used green to indicate quoted commentaries by other authors, usually Sridhar Swami. These are all in bold. (The great advantage of this electronic format is that you, the reader, are free to change anything you like!)
+
+-   Sarva-samvādinī is in green.
+
+-   Baladeva Vidyabhushana in violet.
+
+-   Radha Mohan Goswami in brown. (Seems to be incomplete)
+
+-   Gaura-kishora Goswami in plum. (Seems to be incomplete)
+
+ṣaṭ-sandarbha-nāmaka-
+
+śrī-bhāgavata-sandarbhe prathamaḥ
+
+tattva-sandarbhaḥ
+
+—o)0(o—
+
+śrī-kṛṣṇo jayati |
+
+atha maṅgalācaraṇam[1]
+
+[1]
+
+  kṛṣṇa-varṇaṁ tviṣākṛṣṇaṁ sāṅgopāṅgāstra-pārṣadam |
+
+  yajñaiḥ saṅkīrtana-prāyair yajanti hi sumedhasaḥ ||1|| [bhā.pu. 11.5.32]
+
+sarva-saṁvādinī : śrī-kṛṣṇa-caitanya-candrāya namaḥ |
+
+śrī-kṛṣṇaṁ namatā nāma sarva-saṁvādinī nāma |
+
+śrī-bhāgavata-sandarbhasyānuvyākhyā viracyate ||
+
+atha śrī-bhāgavata-sandarbha-nāmānaṁ grantham ārabhamāṇo mahā-bhāgavata-koṭi-bahir-antar-dṛṣṭi-niṣṭaṅkita-bhagavad-bhaviṣyat nijāvatāra-pracāra-pracārita-sva-svarūpa-bhagavat-pada-kamalāvalambi-durlabha-prema-pīyūṣa-maya-gaṅgā-pravāha-sahasraṁ sva-sampradāya-sahasrādhidaivaṁ śrī-kṛṣṇa-caitanya-deva-nāmānaṁ śrī-bhagavantaṁ kali-yuge’smin vaiṣṇava-janopāsyatayāvatārasyārtha-viśeṣāliṅgitena śrī-bhāgavata-padya-saṁvādena stauti—kṛṣṇa-varṇam iti | ekādaśa-skandhe kali-yugopāsya-prasaṅge padyam idam | arthaś ca—tviṣā kāntyā yo’kṛṣṇo gauras taṁ kalau sumedhaso yajanti | gauratvaṁ cāsya—
+
+āsan varṇās trayo hy asya gṛhṇato’nuyugaṁ tanuḥ |
+
+śuklo raktas tathā pīta idānīṁ kṛṣṇatāṁ gataḥ || [bhā.pu. 10.8.13]
+
+ity ataḥ pāriśeṣya-pramāṇa-labdham | idānīm etad avatārāspadatvenābhikhyāte dvāpare kṛṣṇatāṁ gata ity ukteḥ śukla-raktayoḥ satya-tretā-gatatvenaikādaśa eva varṇitatvāc ca | pītasyātītatvaṁ prācīna-tad-avatārāpekṣayā | uktaṁ caikādaśe dvāparopāsyatvaṁ śrī-kṛṣṇasya śyāmatva-mahārājatva-vāsudevādi-caturmūrtitva-lakṣaṇa-tal-liṅga-kathanena—
+
+  dvāpare bhagavāñ śyāmaḥ pīta-vāsā nijāyudhaḥ |
+
+  śrīvatsādibhir aṅkaiś ca lakṣaṇair upalakṣitaḥ ||
+
+  taṁ tadā puruṣaṁ martyā mahā-rājopalakṣaṇam |
+
+  yajanti veda-tantrābhyāṁ paraṁ jijñāsavo nṛpa ||
+
+  namas te vāsudevāya namaḥ saṅkarṣaṇāya ca |
+
+  pradyumnāyāniruddhāya tubhyaṁ bhagavate namaḥ || [bhā.pu. 11.5.27-29] iti |
+
+ato viṣṇu-dharmottarādau yac ca dvāpare śuka-pakṣa-varṇatvam, kalau ca nīla-ghana-varṇatvaṁ śrūyate, tad api yadā śrī-kṛṣṇāvatāro na syāt, tad dvāpara-viṣayam eva mantavyam | evaṁ ca yad-dvāpare śrī-kṛṣṇo’vatarati, tad-anantara-kalāv eva śrī-gauro’py avataratīti svārasya-labdheḥ, sākṣāt svayaṁ śrī-kṛṣṇāvirbhāva-viśeṣa evāyaṁ śrī-gaura ity āyāti, tad-avyabhicārāt | ata eva yad viṣṇu-dharmottare nirṇītam—
+
+pratyakṣa-rūpa-dhṛg-devo dṛśyate na kalau hariḥ |
+
+  kṛtādiṣv eva tenaiva triyugaḥ paripaṭhyate ||
+
+  kaler ante ca samprāpte kalkinaṁ brahma-vādinām |
+
+  anupraviśya kurute vāsudevo jagat-sthitim || [vi.dha. 104][2] ity-ādi |
+
+tad apy amaryādaiśvarya-kṛṣṇatvenaivātikrāntam, tasya [śrī-gaurasya] kali-prathama-vyāpti-[śrī-kṛṣṇa-śrīgaurayor avataraṇe mitho’vyabhicarita-sambandha]-darśanāt |
+
+tad etad-āvirbhāvatvaṁ tasya svayam eva viśeṣaṇa-dvārā vyanakti—kṛṣṇa-varṇam | kṛṣṇety etau varṇau yatra yasmin śrī-kṛṣṇa-caitanya-deva-nāmni śrī-kṛṣṇatvābhivyañjakaṁ kṛṣṇeti varṇa-yugalaṁ prayuktam astīty arthaḥ | tṛtīye śrīmad-uddhava-vākye—samāhutāh[3][bhā.pu. 3.3.3] ity-ādi-padye, śriyaḥ savarṇena ity atra [śrīdhara-svāmi-pāda-kṛtāyāṁ] ṭīkāyām, “śriyo rukmiṇyāḥ samānaṁ varṇa-dvayaṁ vācakaṁ yasya sa śriyaḥ sa-varṇo rukmī” ity api dṛśyate |
+
+yad vā, kṛṣṇaṁ varṇayati tādṛśa-sva-paramānanda-vilāsa-smaraṇollāsa-vaśatayā svayaṁ gāyati, parama-kāruṇikatayā ca sarvebhyo’pi lokebhyas tam evopadiśati yas tam |
+
+athavā svayam akṛṣṇaṁ gauraṁ tviṣā sva-śobhā-viśeṣeṇaiva kṛṣṇa-varṇaṁ kṛṣṇopadeṣṭāraṁ ca | yad-darśanenaiva sarveṣāṁ śrī-kṛṣṇaḥ sphuratīty arthaḥ |
+
+kiṁ vā, sarva-loka-dṛṣṭāv akṛṣṇaṁ gauram api bhakta-viśeṣa-dṛṣṭau tviṣā prakāśa-viśeṣeṇa kṛṣṇa-varṇaṁ tādṛśa-śyāmasundaram eva santam ity arthaḥ | tasmāt tasmin sarvathā śrī-kṛṣṇa-rūpasyaiva prakāśāt tasyaiva sākṣād āvirbhāvaḥ svayaṁ sa iti bhāvaḥ |
+
+tasya śrī-bhagavattvam eva spaṣṭayati—sāṅgopāṅgāstra-pārṣadam, bahubhir mahānubhāvair asakṛd eva tathā dṛṣṭo’sāv iti gauḍa-varendra-baṅga-śuhmotkalādi-deśīyānāṁ mahā-prasiddhiḥ[4] | tathāṅgāni, parama-manoharatvāt | upāṅgāni bhūṣaṇādīni, mahā-prabhāvavattvāt, tāny evāstrāṇi sarvadaikānta-vāsitvāt | tāny eva pārṣadā | yad vā, atyanta-premāspadatvāt tat-tulyā eva pārṣadāḥ śrīmad-advaitācārya-mahānubhāva-caraṇa-prabhṛtayaḥ, taiḥ saha vartamānam iti cārthāntareṇa vyaktam |
+
+tam evaṁ-bhūtaṁ kair yajanti ? yajñaiḥ pūjā-sambhāraiḥ | na yatra yajñeśa-makhā mahotsavāḥ [bhā.pu. 5.19.23] ity ukteḥ | tatra ca viśeṣaṇena tam evābhidheyaṁ vyanakti—saṅkīrtanaṁ bahubhir militvā tad-gāna-sukhaṁ śrī-kṛṣṇa-gānam, tat-pradhānaiḥ | tathā saṅkīrtana-prādhānyasya tad-āśriteṣv asakṛd eva darśanāt sa evātrābhidheya iti spaṣṭam ||1||
+
+baladevaḥ : śrī-kṛṣṇo jayati |
+
+bhakty-ābhāsenāpi toṣaṁ dadhāne
+
+dharmādhyakṣe viśva-nistāri-nāmni |
+
+nityānandādvaita-caitanya-rūpe
+
+tattve tasmin nityam āstāṁ ratir naḥ ||
+
+māyāvādaṁ yas tamaḥ-stomam
+
+uccair nāśaṁ ninye veda-vāg-aṁśu-jālaiḥ |
+
+bhaktir viṣṇor darśitā yena loke
+
+jīyāt so’yaṁ bhānur ānanda-tīrthaḥ ||
+
+govindābhidham indirāśrita-padaṁ hasta-stha-ratnādivat |
+
+tattvaṁ tattva-vid uttamau kṣiti-tale yau darśayāñcakratuḥ ||
+
+māyāvāda-mahāndhakāra-paṭalī-sat-puṣpavantau sadā
+
+tau śrī-rūpa-sanātanau viracitāścaryau suvaryau stumaḥ ||
+
+yaḥ sāṅkhya-paṅkena kutarka-pāṁśunā
+
+vivarta-gartena ca lupta-dīdhitim |
+
+śuddhaṁ vyadhād vāk-sudhayā maheśvaraṁ
+
+kṛṣṇaṁ sa jīvaḥ prabhur astu no gatiḥ ||
+
+ālasyā apravṛttiḥ syāt puṁsāṁ yad grantha-vistare |
+
+ato’tra gūḍhe sandarbhe ṭippany alpā prakāśyate ||
+
+śrīmaj-jīvena ye pāṭhāḥ sandarbhe’smin pariṣkṛtāḥ |
+
+vyākhyāyante ta evāmī nānye ye tena helitāḥ ||

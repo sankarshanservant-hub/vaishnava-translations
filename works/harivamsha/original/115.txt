@@ -1,0 +1,284 @@
+  k: After the ref. before line 7, T2 G3.4 ins.: :k
+  tato niruddhaḥ svapne tu svapurāc citralekhayā |
+
+  nīto bāṇapuraṃ sadyaḥ saṃgataś coṣayā saha ||
+
+  dṛṣṭvaivaṃ svapnasaṃsargaṃ uṣayā svasya cādbhutam |
+
+  k: After line 20a of *1214, T2 G1.3 ins.: :k
+  vacanena vimohitām ||
+
+  sa tataś citralekhāṃ tām avekṣyovāca yādavaḥ |
+
+  dvārakānagarāc chīgram ānītaś citralekhayā ||
+
+  bāṇasya nagaraṃ prāpya saṃgato 'smy uṣayā rahaḥ |
+
+  evaṃ svapno mayā dṛṣṭo vicitro 'dṛṣṭapūrvakaḥ ||
+
+  ko 'yaṃ vidhir mamāyātaḥ kā tvaṃ kaiṣā ca bhāminī |
+
+  keyaṃ purī gṛhaṃ kasya tat tvam ākhyātum arhasi ||
+
+  iti bruvantaṃ taṃ dṛṣṭvā citralekhā vaco 'bravīt |
+
+  api te kuśalaṃ vīra sarvatra yadunandana |
+
+  ramamāṇāniruddhena avijñātā tu sā tadā //
+  HV_108.11
+
+  k: After 11, T1.2 G1.3-5 M G(ed.) ins.: :k
+
+  papau cāsyā mukhaṃ kāmī samāliṅgya dṛḍhaṃ yaduḥ |  *HV_108.11*1215:1
+
+  parasparaṃ samāśliṣya parasparamukhaṃ papuḥ ||  *HV_108.11*1215:2
+
+  tayodyatāṃ tato mādhvīṃ papau śiṣṭām apāyayat |  *HV_108.11*1215:3
+
+  tayor evaṃ tadā kāmo vavṛdhe janasaṃsadi ||  *HV_108.11*1215:4
+
+  citralekhā tataḥ sādhvī bhūṣayām āsa bhūṣaṇaiḥ |  *HV_108.11*1215:5
+
+  vastrair ābharaṇaiś citrair mālyaiś ca bahugandhibhiḥ ||  *HV_108.11*1215:6
+
+  rarāja yaduvīras tu rohiṇyā candramā yathā |  *HV_108.11*1215:7
+
+  saudhamārge tatas tau tu daṃpatī rematuś ciram |  *HV_108.11*1215:8
+
+  tāṃ tathā ramayām āsa yatheṣṭaṃ yadunandanaḥ |  *HV_108.11*1215:9
+
+  k: T2 G1.3 ins.: :k
+
+  parasparasya vadanaṃ papatus tau parasparam |  *HV_108.11*1215A
+
+  k: After line 6 of *1215, T2 G1.3 ins.: :k
+
+  alaṃkṛtas tayā tatra saṃgataś coṣayā rahaḥ |  *HV_108.11*1215B
+
+  k: T2 G1 cont. after line 9 of *1215: :k
+
+  papau tasya mukhaṃ sādhvī samāliṅgya yathākramam |  *HV_108.11*1216:1
+
+  netre ca cumbito devī bāṇasya duhitā sakhī |  *HV_108.11*1216:2
+
+  tasminn eva kṣaṇe prāpte yadūnām ṛṣabho hi saḥ
+
+  divramālyāmbaradharo divyasraganulepanaḥ
+
+  uṣayā saha saṃyukto vijñāto bāṇarakṣibhiḥ //
+  HV_108.12
+
+  k: After 12e T1.2 G M G(ed.) ins.: :k
+
+  damayantyā nalo yathā | *HV_108.12e*1217:1
+
+  vijahāra yathākāmaṃ ramayaṃs tām uṣāṃ śubhām ||  *HV_108.12e*1217:2
+
+  k: [Colophon] :k
+  vaiśaṃpāyanaḥ
+
+  atha tasyām avasthāyāṃ sthavirā vetrapāṇayaḥ |  *HV_108.12e*1217:3
+
+  āmuktakañcukā rājan kañcukīyāḥ samantataḥ ||  *HV_108.12e*1217:4
+
+  aniruddhaṃ tato jñātvā sārdhaṃ kanyāpure sthitam |  *HV_108.12e*1217:5
+
+  uṣayā bāṇasutayā ramayantaṃ yatheṣṭataḥ ||  *HV_108.12e*1217:6
+
+  rakṣiṇaḥ sahasā gatvā bhītā bāṇāntikaṃ tadā ||  *HV_108.12e*1217:7
+
+  atha dīptāyudhodagrā nityaṃ suparirakṣakāḥ |  *HV_108.12e*1217:8
+
+  te bhītāḥ kathayām āsur aniruddhasya ceṣṭitam ||  *HV_108.12e*1217:9
+
+  eṣa kaścin mahārāja uṣayā saha saṃgataḥ |  *HV_108.12e*1217:10
+
+  sthitaḥ kanyāpure rājan kaś cāsau kuta ity api ||  *HV_108.12e*1217:11
+
+  āyātaḥ sahasā rājan na vidmo 'sya gatiṃ vibho ||  *HV_108.12e*1217:12
+
+  śrutvaitad roṣayuktas tu balaṃ bāṇo nirīkṣya tat |  *HV_108.12e*1217:13
+
+  tatas taiś cārapuruṣair bāṇasyāveditaṃ tadā
+
+  yathādṛṣṭam aśeṣeṇa kanyāyās tadvyatikramam //
+  HV_108.13
+
+  tataḥ kiṃkarasainyaṃ tu vyādiṣṭaṃ bhīmakarmaṇā
+
+  baleḥ putreṇa bāṇena vīreṇāmitraghātinā //
+  HV_108.14
+
+  gacchadhvaṃ sahitāḥ sarve hanyatām eṣa durmatiḥ
+
+  yena naḥ kulacāritraṃ dūṣitaṃ dūṣitātmanā //
+  HV_108.15
+
+  uṣāyāṃ dharṣitāyāṃ hi kulaṃ no dharṣitaṃ mahat
+
+  asaṃpradānādyo 'smābhiḥ svayaṃgrāham adharṣayat //
+  HV_108.16
+
+  aho vīryamaho dhairyam aho dhārṣṭyaṃ ca durmateḥ
+
+  yaḥ puraṃ bhavanaṃ cedaṃ praviṣṭo naḥ subāliśaḥ //
+  HV_108.17
+
+  k: N (except Ś1 Ñ1) T4 G2.4.5 G(ed.) ins.: :k
+
+  evam uktvā punas tāṃs tu kiṃkarāṃś codayad bhṛśam ||  *HV_108.17*1218:1
+
+  te tasyājñām atho gṛhya susaṃnaddhā viniryayuḥ |  *HV_108.17*1218:2
+
+  yatrāniruddho hy abhavat tatrāgacchan mahābalāḥ |  *HV_108.17*1218:3
+
+  nānāśastrodyatakarā nānārūpadharās tu te
+
+  dānavāḥ samabhikruddhāḥ prādyumnivadhakāṅkṣiṇaḥ //
+  HV_108.18
+
+  k: N (except Ś1 Ñ1) T2.4 G1.3-5 ins.: :k
+
+  rudate tadbalaṃ dṛṣṭvā bāṣpeṇāvṛtalocanā |  *HV_108.18*1219:1
+
+  prādyumnivadhabhītā sā bāṇaputrī yaśasvinī ||  *HV_108.18*1219:2
+
+  tatas tu rudatīṃ dṛṣṭvā tām uṣāṃ mṛgalocanām |  *HV_108.18*1219:3
+
+  hā hā kānteti vepantīm aniruddho 'bhyabhāṣata ||  *HV_108.18*1219:4
+
+  abhayaṃ te 'stu saśroṇi mā bhais tvaṃ hi mayi sthite |  *HV_108.18*1219:5
+
+  saṃprāpto harṣakālas te na te 'sti bhayakāraṇam ||  *HV_108.18*1219:6
+
+  kṛtsno 'yaṃ yadi bāṇasya bhṛṭyavargo yaśasvini |  *HV_108.18*1219:7
+
+  āgaccheta na me cintā bhīru paśyādya vikramam ||  *HV_108.18*1219:8
+
+  tasya sainyasya ninadaṃ śrutvābhyāgacchatas tataḥ |  *HV_108.18*1219:9
+
+  sahasaivotthitaḥ śrīmān prādyumniḥ kim iti bruvan ||  *HV_108.18*1219:10
+
+  athāsyāpaśyata balaṃ nānāpraharaṇodyatam |  *HV_108.18*1219:11
+
+  sthitaṃ samantatas tatra parivārya gṛhaṃ mahat ||  *HV_108.18*1219:12
+
+  tato 'bhyagacchat tvarito yatra tad veṣṭitaṃ balam |  *HV_108.18*1219:13
+
+  kruddhaḥ svabalam āsthāya saṃdaśya daśanacchadam ||  *HV_108.18*1219:14
+
+  tato yuddham apoḍhānāṃ bāṇeyānāṃ niśamya tu |  *HV_108.18*1219:15
+
+  sā citralekhā sasmāra nāradaṃ devadarśanam ||  *HV_108.18*1219:16
+
+  tato nimeṣamātreṇa saṃprāpto munipuṃgavaḥ |  *HV_108.18*1219:17
+
+  smṛto 'tha citralekhāyāḥ puraṃ śoṇitasāhvayam ||  *HV_108.18*1219:18
+
+  antarikṣe sthitas tatra so 'niruddham athābravīt |  *HV_108.18*1219:19
+
+  mā bhayaṃ svasti te vīra prāpto 'smy abhimatas tava ||  *HV_108.18*1219:20
+
+  tataś ca nāradaṃ dṛṣṭvā so 'bhivādya mahābalaḥ |  *HV_108.18*1219:21
+
+  prahṛṣṭaḥ sumanā bhūtvā yuddhārtham abhyavartata |  *HV_108.18*1219:22
+
+  k: T2 G1.2.4 cont. (M4 ins. after 18): :k
+
+  vadhyatāṃ vadhyatām eṣa gṛhyatāṃ gṛhyatām ayam |  *HV_108.18*1220:1
+
+  hanyatāṃ hanyatāṃ kṣipram ity ūcur dānavās tada |  *HV_108.18*1220:2
+
+  tatas teṣāṃ svanaṃ śrutvā sarveṣām eva garjatām
+
+  sahasaivotthitaḥ śūras totrārdita iva dvipaḥ //
+  HV_108.19
+
+  k: T1.2 G1.3-5 M ins.: :k
+
+  niruddho 'pi tayā tatra bahuśo yuddhadurmadaḥ |  *HV_108.19*1221:1
+
+  bhītayā bhīta evāsau dhāvati sma tathāsurān |  *HV_108.19*1221:2
+
+  tam āpatantaṃ dṛṣṭvaiva saṃdaṣṭauṣṭhaṃ mahābhujam
+
+  prāsādāc cāvarohantaṃ bhayārtā vipradudruvuḥ //
+  HV_108.20
+
+  k: After 20c, T1.2 G1.3-5 M ins.: :k
+
+  nadantaṃ siṃhavat tadā | *HV_108.20c*1222:1
+
+  tasya nādena vai rājan | *HV_108.20c*1222:2
+
+  antaḥpuradvāragataṃ parighaṃ gṛhya cātulam
+
+  vadhāya teṣāṃ cikṣepa nānāyudhaviśāradaḥ //
+  HV_108.21
+
+  te sarve bāṇavarṣaiś ca gadābhis tomarais tathā
+
+  asibhiḥ śaktibhiḥ śūlair nijaghnū raṇagocaram //
+  HV_108.22
+
+  sa hanyamāno nārācaiḥ parighaiś ca samantataḥ
+
+  k: K1 Ñ2.3 V B Dn Ds D1.4-6 T4 G2.4.5 ins.: :k
+  dānavaiḥ samabhikruddhaiḥ prādyumniḥ śastrakovidaiḥ |
+
+  nākṣubhyat sarvabhūtātmā nadan megha ivoṣṇage //
+  HV_108.23
+
+  āvidhya parighaṃ ghoraṃ teṣāṃ madhye vyavasthitaḥ
+
+  sūryo divicaranmadhye meghānām iva sarvataḥ //
+  HV_108.24
+
+  k: K1.3.4 Ñ2.3 V B D T4 G2-5 (T2 after 25, G1 after 28) ins.: :k
+
+  daṇḍakāṣṭhājinadharo nārado hraṣṭacetanaḥ |  *HV_108.24*1224:1
+
+  sādhu sādhv iti vai tatra so 'niruddham abhāṣata |  *HV_108.24*1224:2
+
+  te hanyamānā raudreṇa parigheṇāmitaujasā
+
+  prādravanta bhayāt sarve megho vāteritā yathā //
+  HV_108.25
+
+  k: N (except Ś1) T4 G2.4 ins.: :k
+
+  vidrāvya dānavān vīraḥ parigheṇāśuvikramaḥ |  *HV_108.25*1225
+
+  aniruddho nadan hṛṣṭaḥ siṃhanādaṃ vyarocata
+
+  gharmānte toyado vyomni nadann iva mahāsvanaḥ //
+  HV_108.26
+
+  tiṣṭhadhvam iti cukrośa dānavān yuddhadurmadān
+
+  prādyumnir vyahanac cāpi sarvaśatrunibarhaṇaḥ //
+  HV_108.27
+
+  tena te samare sarve hanyamānā mahātmanā
+
+  yato bāṇas tato bhītā yayur yuddhaparāṅmukhāḥ //
+  HV_108.28
+
+  tato bāṇasamīpasthāḥ śvasanto rudhirokṣitāḥ
+
+  na śarma lebhire daityā bhayaviklavalocanāḥ //
+  HV_108.29
+
+  mā bhaiṣṭa mā bhaiṣṭa iti rājñā te tena coditāḥ
+
+  trāsaṃ visṛjya caikasthā yudhyadhvaṃ dānavarṣabhāḥ //
+  HV_108.30
+
+  k: N (except Ś1 K2 Ñ1) T4 G2.4.5 ins.: :k
+
+  tān uvāca punar bāṇo bhayavitrastalocanān |  *HV_108.30*1226
+
+  kim idaṃ lokavikhyātaṃ yaśa utsṛjya dūrataḥ
+
+  bhavanto yānti vaiklavyaṃ klībā iva vicetasaḥ //
+  HV_108.31

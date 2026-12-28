@@ -1,0 +1,354 @@
+yasmāt sarvam idaṃ prapañcaracitaṃ māyājagaj jāyate
+yasmiṃs tiṣṭhati yāti cāntasamaye kalpānukalpe punaḥ
+
+  yaṃ dhyātvā munayaḥ prapañcarahitaṃ vindanti mokṣaṃ dhruvaṃ
+taṃ vande puruṣottamākhyam amalaṃ nityaṃ vibhuṃ niścalam
+  BrP_1.1
+
+  yaṃ dhyāyanti budhāḥ samādhisamaye śuddhaṃ viyatsaṃnibham
+nityānandamayaṃ prasannam amalaṃ sarveśvaraṃ nirguṇam
+
+  vyaktāvyaktaparaṃ prapañcarahitaṃ dhyānaikagamyaṃ vibhum
+taṃ saṃsāravināśahetum ajaraṃ vande hariṃ muktidam
+  BrP_1.2
+
+  supuṇye naimiṣāraṇye pavitre sumanohare
+
+  nānāmunijanākīrṇe nānāpuṣpopaśobhite //
+  BrP_1.3
+
+  saralaiḥ karṇikāraiś ca panasair dhavakhādiraiḥ
+
+  āmrajambūkapitthaiś ca nyagrodhair devadārubhiḥ //
+  BrP_1.4
+
+  aśvatthaiḥ pārijātaiś ca candanāgurupāṭalaiḥ
+
+  bakulaiḥ saptaparṇaiś ca puṃnāgair nāgakesaraiḥ //
+  BrP_1.5
+
+  śālais tālais tamālaiś ca nārikelais tathārjunaiḥ
+
+  anyaiś ca bahubhir vṛkṣaiś campakādyaiś ca śobhite //
+  BrP_1.6
+
+  nānāpakṣigaṇākīrṇe nānāmṛgagaṇair yute
+
+  nānājalāśayaiḥ puṇyair dīrghikādyair alaṃkṛte //
+  BrP_1.7
+
+  brāhmaṇaiḥ kṣatriyair vaiśyaiḥ śūdraiś cānyaiś ca jātibhiḥ
+
+  vānaprasthair gṛhasthaiś ca yatibhir brahmacāribhiḥ //
+  BrP_1.8
+
+  saṃpannair gokulaiś caiva sarvatra samalaṃkṛte
+
+  yavagodhūmacaṇakair māṣamudgatilekṣubhiḥ //
+  BrP_1.9
+
+  cīnakādyais tathā medhyaiḥ sasyaiś cānyaiś ca śobhite
+
+  tatra dīpte hutavahe hūyamāne mahāmakhe //
+  BrP_1.10
+
+  yajatāṃ naimiṣeyāṇāṃ sattre dvādaśavārṣike
+
+  ājagmus tatra munayas tathānye 'pi dvijātayaḥ //
+  BrP_1.11
+
+  tān āgatān dvijāṃs te tu pūjāṃ cakrur yathocitām
+
+  teṣu tatropaviṣṭeṣu ṛtvigbhiḥ sahiteṣu ca //
+  BrP_1.12
+
+  tatrājagāma sūtas tu matimāṃl lomaharṣaṇaḥ
+
+  taṃ dṛṣṭvā te munivarāḥ pūjāṃ cakrur mudānvitāḥ //
+  BrP_1.13
+
+  so 'pi tān pratipūjyaiva saṃviveśa varāsane
+
+  kathāṃ cakrus tadānyonyaṃ sūtena sahitā dvijāḥ //
+  BrP_1.14
+
+  kathānte vyāsaśiṣyaṃ te papracchuḥ saṃśayaṃ mudā
+
+  ṛtvigbhiḥ sahitāḥ sarve sadasyaiḥ saha dīkṣitāḥ //
+  BrP_1.15
+
+  munaya ūcuḥ
+
+  purāṇāgamaśāstrāṇi setihāsāni sattama
+
+  jānāsi devadaityānāṃ caritaṃ janma karma ca //
+  BrP_1.16
+
+  na te 'sty aviditaṃ kiṃcid vede śāstre ca bhārate
+
+  purāṇe mokṣaśāstre ca sarvajño 'si mahāmate //
+  BrP_1.17
+
+  yathāpūrvam idaṃ sarvam utpannaṃ sacarācaram
+
+  sasurāsuragandharvaṃ sayakṣoragarākṣasam //
+  BrP_1.18
+
+  śrotum icchāmahe sūta brūhi sarvaṃ yathā jagat
+
+  babhūva bhūyaś ca yathā mahābhāga bhaviṣyati //
+  BrP_1.19
+
+  yataś caiva jagat sūta yataś caiva carācaram
+
+  līnam āsīt tathā yatra layam eṣyati yatra ca //
+  BrP_1.20
+
+  lomaharṣaṇa uvāca
+
+  avikārāya śuddhāya nityāya paramātmane
+
+  sadaikarūparūpāya viṣṇave sarvajiṣṇave //
+  BrP_1.21
+
+  namo hiraṇyagarbhāya haraye śaṅkarāya ca
+
+  vāsudevāya tārāya sargasthityantakarmaṇe //
+  BrP_1.22
+
+  ekānekasvarūpāya sthūlasūkṣmātmane namaḥ
+
+  avyaktavyaktabhūtāya viṣṇave muktihetave //
+  BrP_1.23
+
+  sargasthitivināśāya jagato yo 'jarāmaraḥ
+
+  mūlabhūto namas tasmai viṣṇave paramātmane //
+  BrP_1.24
+
+  ādhārabhūtaṃ viśvasyāpy aṇīyāṃsam aṇīyasām
+
+  praṇamya sarvabhūtastham acyutaṃ puruṣottamam //
+  BrP_1.25
+
+  jñānasvarūpam atyantaṃ nirmalaṃ paramārthataḥ
+
+  tam evārthasvarūpeṇa bhrāntidarśanataḥ sthitam //
+  BrP_1.26
+
+  viṣṇuṃ grasiṣṇuṃ viśvasya sthitau sarge tathā prabhum
+
+  sarvajñaṃ jagatām īśam ajam akṣayam avyayam //
+  BrP_1.27
+
+  ādyaṃ susūkṣmaṃ viśveśaṃ brahmādīn praṇipatya ca
+
+  itihāsapurāṇajñaṃ vedavedāṅgapāragam //
+  BrP_1.28
+
+  sarvaśāstrārthatattvajñaṃ parāśarasutaṃ prabhum
+
+  guruṃ praṇamya vakṣyāmi purāṇaṃ vedasaṃmitam //
+  BrP_1.29
+
+  kathayāmi yathā pūrvaṃ dakṣādyair munisattamaiḥ
+
+  pṛṣṭaḥ provāca bhagavān abjayoniḥ pitāmahaḥ //
+  BrP_1.30
+
+  śṛṇudhvaṃ saṃpravakṣyāmi kathāṃ pāpapraṇāśinīm
+
+  kathyamānāṃ mayā citrāṃ bahvarthāṃ śrutivistarām //
+  BrP_1.31
+
+  yas tv imāṃ dhārayen nityaṃ śṛṇuyād vāpy abhīkṣṇaśaḥ
+
+  svavaṃśadhāraṇaṃ kṛtvā svargaloke mahīyate //
+  BrP_1.32
+
+  avyaktaṃ kāraṇaṃ yat tan nityaṃ sadasadātmakam
+
+  pradhānaṃ puruṣas tasmān nirmame viśvam īśvaraḥ //
+  BrP_1.33
+
+  taṃ budhyadhvaṃ muniśreṣṭhā brahmāṇam amitaujasam
+
+  sraṣṭāraṃ sarvabhūtānāṃ nārāyaṇaparāyaṇam //
+  BrP_1.34
+
+  ahaṃkāras tu mahatas tasmād bhūtāni jajñire
+
+  bhūtabhedāś ca bhūtebhya iti sargaḥ sanātanaḥ //
+  BrP_1.35
+
+  vistarāvayavaṃ caiva yathāprajñaṃ yathāśruti
+
+  kīrtyamānaṃ śṛṇudhvaṃ vaḥ sarveṣāṃ kīrtivardhanam //
+  BrP_1.36
+
+  kīrtitaṃ sthirakīrtīnāṃ sarveṣāṃ puṇyavardhanam
+
+  tataḥ svayaṃbhūr bhagavān sisṛkṣur vividhāḥ prajāḥ //
+  BrP_1.37
+
+  apa eva sasarjādau tāsu vīryam athāsṛjat
+
+  āpo nārā iti proktā āpo vai narasūnavaḥ //
+  BrP_1.38
+
+  ayanaṃ tasya tāḥ pūrvaṃ tena nārāyaṇaḥ smṛtaḥ
+
+  hiraṇyavarṇam abhavat tad aṇḍam udakeśayam //
+  BrP_1.39
+
+  tatra jajñe svayaṃ brahmā svayaṃbhūr iti naḥ śrutam
+
+  hiraṇyavarṇo bhagavān uṣitvā parivatsaram //
+  BrP_1.40
+
+  tad aṇḍam akarod dvaidhaṃ divaṃ bhuvam athāpi ca
+
+  tayoḥ śakalayor madhya ākāśam akarot prabhuḥ //
+  BrP_1.41
+
+  apsu pāriplavāṃ pṛthvīṃ diśaś ca daśadhā dadhe
+
+  tatra kālaṃ mano vācaṃ kāmaṃ krodham atho ratim //
+  BrP_1.42
+
+  sasarja sṛṣṭiṃ tadrūpāṃ sraṣṭum icchan prajāpatīn
+
+  marīcim atryaṅgirasau pulastyaṃ pulahaṃ kratum //
+  BrP_1.43
+
+  vasiṣṭhaṃ ca mahātejāḥ so 'sṛjat sapta mānasān
+
+  sapta brahmāṇa ity ete purāṇe niścayaṃ gatāḥ //
+  BrP_1.44
+
+  nārāyaṇātmakānāṃ tu saptānāṃ brahmajanmanām
+
+  tato 'sṛjat purā brahmā rudraṃ roṣātmasaṃbhavam //
+  BrP_1.45
+
+  sanatkumāraṃ ca vibhuṃ pūrveṣām api pūrvajam
+
+  saptasv etā ajāyanta prajā rudrāś ca bho dvijāḥ //
+  BrP_1.46
+
+  skandaḥ sanatkumāraś ca tejaḥ saṃkṣipya tiṣṭhataḥ
+
+  teṣāṃ sapta mahāvaṃśā divyā devagaṇānvitāḥ //
+  BrP_1.47
+
+  kriyāvantaḥ prajāvanto maharṣibhir alaṃkṛtāḥ
+
+  vidyuto 'śanimeghāṃś ca rohitendradhanūṃṣi ca //
+  BrP_1.48
+
+  vayāṃsi ca sasarjādau parjanyaṃ ca sasarja ha
+
+  ṛco yajūṃṣi sāmāni nirmame yajñasiddhaye //
+  BrP_1.49
+
+  sādhyān ajanayad devān ity evam anusaṃjaguḥ
+
+  uccāvacāni bhūtāni gātrebhyas tasya jajñire //
+  BrP_1.50
+
+  āpavasya prajāsargaṃ sṛjato hi prajāpateḥ
+
+  sṛjyamānāḥ prajā naiva vivardhante yadā tadā //
+  BrP_1.51
+
+  dvidhā kṛtvātmano deham ardhena puruṣo 'bhavat
+
+  ardhena nārī tasyāṃ tu so 'sṛjad dvividhāḥ prajāḥ //
+  BrP_1.52
+
+  divaṃ ca pṛthivīṃ caiva mahimnā vyāpya tiṣṭhati
+
+  virājam asṛjad viṣṇuḥ so 'sṛjat puruṣaṃ virāṭ //
+  BrP_1.53
+
+  puruṣaṃ taṃ manuṃ vidyāt tasya manvantaraṃ smṛtam
+
+  dvitīyaṃ mānasasyaitan manor antaram ucyate //
+  BrP_1.54
+
+  sa vairājaḥ prajāsargaṃ sasarja puruṣaḥ prabhuḥ
+
+  nārāyaṇavisargasya prajās tasyāpy ayonijāḥ //
+  BrP_1.55
+
+  āyuṣmān kīrtimān puṇyaprajāvāṃś ca bhaven naraḥ
+
+  ādisargaṃ viditvemaṃ yatheṣṭāṃ cāpnuyād gatim //
+  BrP_1.56
+
+  lomaharṣaṇa uvāca
+
+  sa sṛṣṭvā tu prajās tv evam āpavo vai prajāpatiḥ
+
+  lebhe vai puruṣaḥ patnīṃ śatarūpām ayonijām //
+  BrP_2.1
+
+  āpavasya mahimnā tu divam āvṛtya tiṣṭhataḥ
+
+  dharmeṇaiva muniśreṣṭhāḥ śatarūpā vyajāyata //
+  BrP_2.2
+
+  sā tu varṣāyutaṃ taptvā tapaḥ paramaduścaram
+
+  bhartāraṃ dīptatapasaṃ puruṣaṃ pratyapadyata //
+  BrP_2.3
+
+  sa vai svāyaṃbhuvo viprāḥ puruṣo manur ucyate
+
+  tasyaikasaptatiyugaṃ manvantaram ihocyate //
+  BrP_2.4
+
+  vairājāt puruṣād vīraṃ śatarūpā vyajāyata
+
+  priyavratottānapādau vīrāt kāmyā vyajāyata //
+  BrP_2.5
+
+  kāmyā nāma sutā śreṣṭhā kardamasya prajāpateḥ
+
+  kāmyāputrās tu catvāraḥ samrāṭ kukṣir virāṭ prabhuḥ //
+  BrP_2.6
+
+  uttānapādaṃ jagrāha putram atriḥ prajāpatiḥ
+
+  uttānapādāc caturaḥ sūnṛtā suṣuve sutān //
+  BrP_2.7
+
+  dharmasya kanyā suśroṇī sūnṛtā nāma viśrutā
+
+  utpannā vājimedhena dhruvasya jananī śubhā //
+  BrP_2.8
+
+  dhruvaṃ ca kīrtimantaṃ ca āyuṣmantaṃ vasuṃ tathā
+
+  uttānapādo 'janayat sūnṛtāyāṃ prajāpatiḥ //
+  BrP_2.9
+
+  dhruvo varṣasahasrāṇi trīṇi divyāni bho dvijāḥ
+
+  tapas tepe mahābhāgaḥ prārthayan sumahad yaśaḥ //
+  BrP_2.10
+
+  tasmai brahmā dadau prītaḥ sthānam ātmasamaṃ prabhuḥ
+
+  acalaṃ caiva purataḥ saptarṣīṇāṃ prajāpatiḥ //
+  BrP_2.11
+
+  tasyābhimānam ṛddhiṃ ca mahimānaṃ nirīkṣya ca
+
+  devāsurāṇām ācāryaḥ ślokaṃ prāg uśanā jagau //
+  BrP_2.12
+
+  aho 'sya tapaso vīryam aho śrutam aho 'dbhutam
+
+  yam adya purataḥ kṛtvā dhruvaṃ saptarṣayaḥ sthitāḥ //
+  BrP_2.13

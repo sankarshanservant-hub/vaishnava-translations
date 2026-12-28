@@ -1,0 +1,316 @@
+The Rasārṇava-sudhākara of Siṃhabhūpāla.
+
+  Abbreviations used:
+
+  amaru. = amaru-śatakam
+  a.rā. = anargha-rāghava
+  bā.rā. = bāla-rāmāyaṇa
+  bha.nā.śā. = bharata nāṭya-śāstra
+  bhā.pra. = bhāva-prakāśikā (śaradā-tanaya)
+  ha.nā. = hanuman-nāṭakaḥ
+  karuṇākandala
+  kā.ā. = kāvyādarśa
+  ku.ā. = kuvalayāvali (siṃha-bhūpāla)
+  ku.saṃ. = kumāra-sambhava (kālidāsa)
+  kṛ.ka. = kṛṣṇa-karṇāmṛtam (līlā-śukaḥ)
+  gāthā. = gāthā-sattasāi
+  mā.mā. = mālatī-mādhava
+  mā.a.mi. = mālavikāgnimitram
+  śi.va. = śiśupāla-vadhaḥ (māgha)
+  me.dū. = meghadūta or megha-sandeśa.
+  nāgā. = nāgānanda
+  ra.ā. = ratnāvalī (śrī-harṣasya)
+  ra.vaṃ. = raghuvaṃśaḥ (kālidāsa)
+  sa.ka.ā. = sarasvatī-kaṇṭhābharaṇam (bhoja)
+  śaku. or a.śa. = abhijñāna-śakuntalam (kālidāsa)
+  u.rā.ca. = uttara-rāma-carita
+  vai.śa. = vairāgya-śatakam of bhartṛhariḥ
+  vi.u. = vikramorvaśīyaḥ
+  vi.pu. = viṣṇu-purāṇam
+  ve.saṃ. = veṇi-saṃhāraḥ of nārāyaṇa-bhaṭṭa
+
+  śrī-siṃha-bhūpāla-viracito
+  rasārṇava-sudhākaraḥ
+
+  (1)
+  prathamo vilāsaḥ
+
+  rañjakollāsaḥ
+
+  śṛṅgāra-vīra-sauhārdaṃ maugdhya-vaiyātya-saurabham |
+
+  lāsya-tāṇḍava-saujanyaṃ dāmpatyaṃ tad bhajāmahe ||SRs_1.1||
+
+  vīṇāṅkita-karāṃ vande vānīm eṇīdṛśaṃ sadā |
+
+  sadānanda-mayīṃ devīṃ sarojāsana-vallabhām ||SRs_1.2||
+
+  asti kiñcit paraṃ vastu paramānanda-kandalam |
+
+  kamalākuca-kāṭhinya-kutūhali-bhujāntaram ||SRs_1.3||
+
+  tasya pādāmbujāj jāto varṇo vigata-kalmaṣaḥ |
+
+  yasya sodaratāṃ prāptaṃ bhagīratha-tapaḥ-phalam ||SRs_1.4||
+
+  tatra recarlavaṃśābdhi-śarad-rākā-sudhākaraḥ |
+
+  kalā-nidhir udāra-śrīr āsīd dācaya-nāyakaḥ ||SRs_1.5||
+
+  yasyāsi-dhārā-mārgeṇa durgeṇāpi raṇāṅgaṇe |
+
+  pāṇḍya-rāja-gajānīkāj jaya-lakṣmīr upāgatā ||SRs_1.6||
+
+  aṅga-nārāyaṇe yasmin bhavati śrīr atisthirā |
+
+  bhūr abhūt kariṇī vaśyā duṣṭa-rāja-gajāṅkuśe ||SRs_1.7||
+
+  tasya bhāryā mahābhāgyā viṣṇoḥ śrīr iva viśrutā |
+
+  pocamāmbā guṇodārā jātā tāmarasānvayāt ||SRs_1.8||
+
+  tayor abhūvan kṣiti-kalpa-vṛkṣāḥ
+
+  putrās trayas trāsita-vairi-vīrāḥ |
+
+  siṃha-prabhur vennamanāyakaś ca
+
+  vīrāgraṇī reca-mahī-patiś ca ||SRs_1.9||
+
+  kalāv eka-pado dharmo yair ebhiś caraṇair iva |
+
+  sampūrṇa-padatāṃ prāpya nākāṅkṣati kṛtaṃ yugam ||SRs_1.10||
+
+  tatra siṃha-mahīpāle pālayaty akhilāṃ mahīm |
+
+  namatām unnatiś citraṃ rājñām anamatāṃ natiḥ ||SRs_1.11||
+
+  kṛṣṇaileśvara-saṃnidhau kṛta-mahā-sambhāra-meleśvare
+
+  vītāpāyam anekaśo vidadhatā brahma-pratiṣṭhāpanam |
+
+  ānṛṇya samapādi yena vibhunā tat-tad-guṇair ātmano
+
+  nirmāṇātiśaya-prayāsa-garima-vyāsaṅgini brahmaṇi ||SRs_1.12||
+
+  kṛtānta-jihvā-kuṭilāṃ kṛpāṇīṃ
+
+  dṛṣṭvā yadīyāṃ trasatām arīṇām |
+
+  svedodayaś cetasi saṃcitānāṃ
+
+  mānoṣmaṇām ātanute praśāntim ||SRs_1.13||
+
+  śrīmān reca-mahīpatiḥ sucarito yasyānujanmā sphuṭaṃ
+
+  prāpto vīra-guru-prathāṃ pṛthutarāṃ vīrasya mudrākarīm |
+
+  labdhvā labdha-kaṭhāri-rāya-virudaṃ rāhuttarāyāṅkitaṃ
+
+  putraṃ nāgayanāyakaṃ vasumatī-vīraika-cūḍāmaṇim ||SRs_1.14||
+
+  so' yaṃ siṃha-mahīpālo vasudeva iti sphuṭam |
+
+  ananta-mādhavau yasya tanūjau loka-rakṣakau ||SRs_1.15||
+
+  tatrānujo mādhava-nāyakendro
+
+  dig-antarāla-prathita-pratāpaḥ |
+
+  yasyābhavan vaṃśa-karā narendrās
+
+  tanūbhavā veda-girīndra-mukhyāḥ ||SRs_1.16||
+
+  tasyāgrajanmā bhuvi rāja-doṣair
+
+  aprota-bhāvād anapota-saṃjñām |
+
+  khyātāṃ dadhāti sma yathārtha-bhūtām
+
+  ananta-sajñāṃ ca mahīdharatvam ||SRs_1.17||
+
+  sodaryo balabhadra-mūrtir aniśaṃ devī priyā rukmiṇī
+
+  pradyumnas tanayo' p pautra-nivaho yasyāniruddhādayaḥ |
+
+  so' yaṃ śrīpatir annapota-nṛpatiḥ kiṃ cānanāmbhoruhe
+
+  dhatte cāru-sudarśana-śriyam asau satvātma-hastāmbuje ||SRs_1.18||
+
+  bahu-soma-sutaṃ kṛtvā bhūlokaṃ yatra rakṣati |
+
+  eka-soma-sutaṃ rakṣan svarlokaṃ lajjate hariḥ ||SRs_1.19||
+
+  somakula-paraśurāṃe
+
+  bhuja-bala-bhīme' rigāya-gobāle |
+
+  yatra ca jāgrati śāsati
+
+  jagatāṃ jāgarti nitya-kalyāṇam ||SRs_1.20||
+
+  hemādri-dānair dharaṇī-surāṇāṃ
+
+  hemācalaṃ hasta-gataṃ vidhāya |
+
+  yaś cāru-sopāna-pathena cakre
+
+  śrī-parvataṃ sarva-janāṅghri-gamyam ||SRs_1.21||
+
+  yo naikavīroddalano' py asaṅkhya-
+
+  saṅkhyo' py abhagnātma-gati-kramo' pi |
+
+  ajāti-sāṅkarya-bhavo' pi citraṃ
+
+  dadhāti somānvaya-bhārgavāṅkam ||SRs_1.22||
+
+  dhāvaṃ dhāvaṃ ripu-nṛpatayo yuddha-raṅgāpaviddhāḥ
+
+  khaḍge khaḍge phalita-vapuṣaṃ yaṃ purastād vilokya |
+
+  pratyāvṛttā api tata ito vīkṣamāṇā yadīyaṃ
+
+  saṃmanyante sphuṭam avitathaṃ khaḍga-nārāyaṇāṅkam ||SRs_1.23||
+
+  annamāmbeti vikhyātā tasyāsīd dharaṇī-pateḥ |
+
+  devī śivā śivasyeva rājamauler mahojjvalā ||SRs_1.24||
+
+  śatrughnaṃ śrutakīrtir yā subhadrā yaśasārjunam |
+
+  ānandayati bhartāraṃ śyāmā rājānam ujjvalam ||SRs_1.25||
+
+  tayor abhūtāṃ putrau dvāv ādyo veda-girīśvaraḥ |
+
+  dvitīyas tv advitīyo' sau yaśasā siṃha-bhūpatiḥ ||SRs_1.26||
+
+  atha śrī-siṃha-bhūpālo dīrghāyur vasudhām imām |
+
+  nijāṃsa-pīṭhe nirvyājaṃ kurute supratiṣṭhitām ||SRs_1.27||
+
+  ahīnajyābandhaḥ kanaka-ruciraṃ kārmuka-varaṃ
+
+  bali-dhvaṃsī bāṇaḥ para-puram anekaṃ ca viṣayaḥ |
+
+  iti prāyo lokottara-samara-saṃnāha-vidhinā
+
+  maheśo' yaṃ siṃha-kṣitipa iti yaṃ jalpati janaḥ ||SRs_1.28||
+
+  yatra ca raṇa-saṃnahini
+
+  tṛṇa-caraṇaṃ nija-purāc ca niḥsaraṇam |
+
+  vana-caraṇaṃ tac-caraṇaka-
+
+  paricaraṇaṃ vā virodhināṃ śaraṇam ||SRs_1.29||
+
+  satāṃ prītiṃ kurvan kuvalaya-vikāsaṃ viracayan
+
+  kalāḥ kāntāḥ puṣṇan dadhad api ca jaivātṛka-kathām |
+
+  nitāntaṃ yo rājā prakaṭayati mitrodayam aho
+
+  tathā cakrānandān api ca kamalollāsa-suṣamām ||SRs_1.30||
+
+  tal-labdhāni ghanāghanair atitarāṃ vārāṃ pṛṣanty ambudhau
+
+  svātyām eva hi śuktikāsu dadhate muktāni muktātmatām |
+
+  yad dānodaka-vipruṣas tu sudhiyāṃ haste patantyo' bhavan
+
+  māṇikyāni mahāmbarāṇi bahuśo dhāmāni hemāni ca ||SRs_1.31||
+
+  nayanam ayaṃ guṇam aguṇaṃ
+
+  padam apadaṃ nijam avetya ripu-bhūpāḥ |
+
+  yasya ca naya-guṇa-viduṣo
+
+  vinamanti padāravinda-pīṭhāntam ||SRs_1.32||
+
+  prāṇānāṃ parirakṣaṇāya bahuśo vṛttiṃ madīyāṃ gatās
+
+  tvat-sāmanta-mahī-bhujaḥ karuṇayā te rakṣaṇīyā iti |
+
+  karṇe varṇayituṃ nitānta-suhṛdo karṇānta-viśrāntayor
+
+  manye yasya dṛg-antayoḥ parisaraṃ sā kāma-dhenuḥ śritā ||SRs_1.33||
+
+  yuṣmābhiḥ pratigaṇḍa-bhairava-raṇe prāṇāḥ kathaṃ rakṣitā
+
+  ity antaḥ-pura-pṛcchayā yad ariṣu prāpteṣu lajjā-vaśam |
+
+  śaṃsanty uttara-mānana-vyatikara-vyāpāra-pāraṅgatā
+
+  gaṇḍāndolita-karṇa-kuṇḍala-harin-māṇikya-varṇāṅkurāḥ ||SRs_1.34||
+
+  mandāra-pārijātaka-
+
+  candana-santāna-kalpa-maṇi-sadṛśaiḥ |
+
+  anapota-dāca-vallabha-
+
+  veda-giri-svāmi-māda-dāmaya-saṃjñaiḥ ||SRs_1.35||
+
+  ātma-bhavair ativibhavair
+
+  anitara-jana-sulabha-dāna-muditair bhuvi yaḥ |
+
+  ratnākara iva rājati
+
+  rājakarāra-cita-sukamalollāsaḥ ||SRs_1.36||
+
+  yasyāḍhyaḥ prathamaḥ kumāra-tilakaḥ śrī-annapoto guṇair
+
+  ekasyāgrajam ātma-rūpa-vibhave cāpe dvayor agrajam |
+
+  ārūḍhe tritayāgrajaṃ vijayate durvāra-dor-vikrame
+
+  satyoktau caturagrajaṃ vitaraṇe kiṃ cāpi pañcāgrajam ||SRs_1.37||
+
+  yuddhe yasya kumāra-dācaya-vibhoḥ khaḍgāgra-dhārā-jale
+
+  majjanti pratipakṣa-bhūmi-patayaḥ śauryoṣma-santāpitāḥ |
+
+  citraṃ tat-pramadāḥ pranaṣṭa-tilakā vyākīrṇa-nīlālakāḥ
+
+  prabhraśyat-kuca-kuṅkumāḥ parigalan-netrānta-kālāñjanāḥ ||SRs_1.38||
+
+  paripoṣiṇi yasya putra-ratne
+
+  dayite vallabha-rāya-pūrṇa-candre |
+
+  samudeti satāṃ prabhāva-śeṣaḥ
+
+  kamalānām abhivardhanaṃ tu citram ||SRs_1.39||
+
+  etair anyaiś ca tanayaiḥ so' yaṃ siṃha-mahīpatiḥ |
+
+  ṣaḍbhiḥ pratiṣṭhām ayate svāmīvāṅgaiḥ susaṅgataiḥ ||SRs_1.40||
+
+  rājā sa rājācala-nāmadheyām
+
+  adhyāsta vaṃśa-krama-rājadhānīm |
+
+  satāṃ ca rakṣām asatāṃ ca śikṣāṃ
+
+  nyāyānurodhād anusandadhānajñāḥ ||SRs_1.41||
+
+  vindhya-śrī-śaila-madhya-kṣmā-maṇḍalaṃ pālayan sutaiḥ |
+
+  vaṃśa-pravartakair arthān bhuṅkte bhoga-purandaraḥ ||SRs_1.42||
+
+  tasmin śāsati siṃha-bhūmi-ramaṇe kṣmām annapotātmaje
+
+  kāṭhinyaṃ kuca-maṇḍale taralatā netrāñcale subhruvām |
+
+  vaiṣamyaṃ trivalīṣu manda-padatā līlālasāyāṃ gatau
+
+  kauṭilyaṃ cikureṣu kiṃ ca kṛśatā madhye paraṃ badhyate ||SRs_1.43||
+
+  so' haṃ kalyāṇa-rūpasya varṇotkarṣaika-kāraṇam |
+
+  vidvat-prasādanā-hetor vakṣye nāṭyasya lakṣaṇam ||SRs_1.44||
+
+  purā purandarādyās te praṇamya caturānanam |

@@ -1,0 +1,353 @@
+  h: HV (CE) ch. 54, transliterated and collated with ViP and BrP by Utz Podzeit, extracted
+  from the collation and edited by Peter Schreiner. version March 4, 2002. Not yet proof-read.
+  :h
+
+  vaiśaṃpāyana uvāca
+
+  tau tu vṛndāvanaṃ prāptau vasudevasutāv ubhau
+
+  ceratur vatsayūthāni cārayantau sunirvṛttau //
+  HV_54.1
+
+  pūrṇas tu gharmasamayas tayos tatra vane sukham
+
+  krīḍatoḥ saha gopālair yamunāṃ cāvagāhatoḥ //
+  HV_54.2
+
+  k: After 2, D6,T1.2,G1-3.5,M ins.: :k
+
+  gate tasmin mahāgharme rajaḥpūrais tirohitaiḥ |  *HV_54.2*664
+
+  tataḥ prāvṛd anuprāptā manasaḥ kāmadīpanī
+
+  pravavarṣur mahāghorāḥ śakracāpāṅktitodarāḥ
+
+  babhūvādarśanaḥ sūryo bhūmiś cādarśayat tṛṇam //
+  HV_54.3
+
+  patatā meghavātena navatoyānukarṣiṇā
+
+  saṃmārjitatalā bhūmir yauvanastheva lakṣyate //
+  HV_54.4
+
+  navavarṣāvasiktāni śakragopakulāni ca
+
+  naṣṭadāvāgnidhūmāni vavāni pracakāśire //
+  HV_54.5
+
+  nṛttavyāpārakālaś ca mayūrāṇāṃ kalāpinām
+
+  madaraktāḥ pravṛttāś ca kekāḥ paṭuravāḥ kṛtāḥ //
+  HV_54.6
+
+  navaprāvṛṣi kāntānāṃ ṣaṭpadāhāradāyinām
+
+  yauvanasthaṃ kadambānāṃ navābhrair bhrājate vapuḥ //
+  HV_54.7
+
+  hāsitaṃ kuṭajaiḥ phullaiḥ kadambair vāsitaṃ vanam
+
+  trāsitaṃ jaladair uṣṇaṃ toṣitā vasudhā jalaiḥ //
+  HV_54.8
+
+  saṃtaptā bhāskarajalair abhitaptā devāgnibhiḥ
+
+  jalair balāhakotsṛṣṭair ucchvasantīva parvatāḥ //
+  HV_54.9
+
+  mahāvātasamuddhūtaṃ mahāmeghagaṇārpitam
+
+  mahīmahārajaḥpūrais tulyam āpadyate nabhaḥ //
+  HV_54.10
+
+  kvacit kadambahāsāḍhyaṃ silindhrābharaṇaṃ kvacit
+
+  saṃpradīptaṃ ivābhāti phullanīpadrumaṃ vanam //
+  HV_54.11
+
+  aindreṇa payasā siktaṃ mārutena navīkṛtam
+
+  pārthivaṃ gandham āghrāya lokaḥ kṣubhitamānasaḥ //
+  HV_54.12
+
+  dṛptasāraṅganinadair dardur avyāhṛtena ca
+
+  navaiś ca śikhivikruṣṭair ekavarṇā vasuṃdharā //
+  HV_54.13
+
+  bhramattūrṇamahāvegā varṣaprāptamahārayāḥ
+
+  haryantas tīrajān vṛksān vistarāṃ yānti nimnagāḥ //
+  HV_54.14
+
+  saṃtatāsāraniryatnāḥ klinnapatrottaracchadāḥ
+
+  na tyajanty agamāgrāṇi śrāntā iva patatriṇaḥ //
+  HV_54.15
+
+  toyagambhīralambeṣu prasravatsu nadatsu ca
+
+  udareṣu navābhrāṇāṃ majjatīva divākaraḥ //
+  HV_54.16
+
+  tanūruhair utpatitaiḥ salilotpīḍasaṃkulā
+
+  anveṣyamārgā vasudhā bhāti śāḍvalamālinī //
+  HV_54.17
+
+  vajreṇevāvarugnānāṃ nagānāṃ nagaśālinām
+
+  srotobhiḥ parikṛttāni patanti śikharāṇi ca //
+  HV_54.18
+
+  patatā meghavarṣeṇa yathānimnānusāriṇā
+
+  palvalodgīrṇaraktena pūryante vanarājayaḥ //
+  HV_54.19
+
+  hastocchritamukhā vanyā meghanādānusāriṇaḥ
+
+  bhāntyātivṛṣṭyā mātaṅgā gāṃ gatā iva toyadāḥ //
+  HV_54.20
+
+  prāvṛṭpravṛttiṃ saṃdṛśya dṛṣṭvā cāmbudharān ghanān
+
+  rauhiṇeyo mithaḥ kāle kṛṣṇaṃ vacanam abravīt //
+  HV_54.21
+
+  paśya kṛṣṇa ghanān kṛṣṇān balākotpātabhūṣaṇān
+
+  gagane tava gātrāṇāṃ varṇacorān samutthitān //
+  HV_54.22
+
+  k: After 22, T3 ins.: :k
+
+  kāmināṃ hṛdayasyāśu nighnatas tān samantataḥ (sic) |  *HV_54.22*665
+
+  tava nidrākaraḥ kālas tava gātropamam nabhaḥ
+
+  tvam ivājñātavasatiṃ candro vasati vārṣikīm //
+  HV_54.23
+
+  etan nīlotpalaśyāmaṃ nīlotpaladalaprabham
+
+  k: After 24ab M2 ins.: :k
+  nīlotpaladale kāle bhāti vṛndāvanaṃ vanam |
+
+  saṃprāpte durdine kāle durdinaṃ bhāti vai nabhaḥ //
+  HV_54.24
+
+  paśya kṛṣṇa jalodagraiḥ kṛṣṇair udgrathitair ghanaiḥ
+
+  govardhano yathā ramyo bhāti govardhano giriḥ //
+  HV_54.25
+
+  patitenāmbhasā hy ete samantān madatarpitāḥ
+
+  bhrājante kṛṣṇasāraṅgāḥ kānaneṣu mudānvitāḥ //
+  HV_54.26
+
+  etāny ambuprahṛṣṭāni haritāni mṛdūni ca
+
+  tṛṇāni śatapatrākṣa patrair gūhanti medinīm //
+  HV_54.27
+
+  kṣarajjalānāṃ śailānāṃ vanānāṃ ca jalāgame
+
+  sasasyānāṃ ca sīmānāṃ na lakṣmīr vyatiricyate //
+  HV_54.28
+
+  śīghravātasamuddhūtāḥ proṣitautsukyakāriṇaḥ
+
+  dāmodaroddāmaravāḥ prāgalbhyaṃ yānti toyadāḥ //
+  HV_54.29
+
+  hare haryaśvacāpena trivarṇena trivikrama
+
+  vibāṇajyena dhanuṣā tavedaṃ madhyamaṃ padam //
+  HV_54.30
+
+  nabhasya ca nabhaś cakṣur na bhāty eṣa nabhaścaraḥ
+
+  meghaiḥ śītātapakaro viraśmir iva raśmimān //
+  HV_54.31
+
+  dyāvāpṛthivyoḥ saṃsargaḥ satataṃ vitataiḥ kṛtaḥ
+
+  avyavacchinnadhāraughaiḥ samudraughanibhair ghanaiḥ //
+  HV_54.32
+
+  nīpārjunakadambānāṃ pṛthivyāṃ cābhivṛṣtayaḥ
+
+  gandhaiḥ kolāhalā vānti vātā madanadīpanāḥ //
+  HV_54.33
+
+  saṃpravṛttamahāvarṣaṃ lambamānamahāmbudam
+
+  bhāty agādham aparyantaṃ sasāgaram ivāmbaram //
+  HV_54.34
+
+  dhārānirmalanārācaṃ vidyut kavacanirmalam
+
+  śakracāpāyudhadharaṃ yuddhasajjam ivāmbaram //
+  HV_54.35
+
+  śailānāṃ ca vanānāṃ ca drumāṇāṃ ca varānana
+
+  praticchannāni bhāsante śikharāṇi ghanair ghanaiḥ //
+  HV_54.36
+
+  gajānīkair ivākīrṇaṃ salilodgāribhir ghanaiḥ
+
+  varṇasārūpyatāṃ yāti gaganaṃ sāgarasya vai //
+  HV_54.37
+
+  samudroddhūtajanitā lolaśāḍvalakampinaḥ
+
+  śītāh sapṛṣatodgārāḥ karkaśā vānti mārutāḥ //
+  HV_54.38
+
+  niśāsu suptacandrāsu muktatoyāsu toyadaiḥ
+
+  magnasūryasya nabhaso nābhibhānti diśo daśa //
+  HV_54.39
+
+  k: After 39, K,Ñ2.3,V,B,D(except D6),T1.3.4 ins.: :k
+
+  cetanaṃ puṣkaraṃ kośaiḥ kṣudhādhmātaiḥ samantataḥ |  *HV_54.39*667:1
+
+  na ghṛṇīnāṃ na ramyāṇāṃ vivekaṃ yānti kṛṣṭayaḥ |  *HV_54.39*667:2
+
+  k: Ñ2 cont.: :k
+
+  saṃhatānāṃ dvirephānāṃ niveśaṃ yānti paṅkayaḥ |  *HV_54.39*668
+
+  gharmadoṣaparityaktaṃ meghatoyavibhūṣitam
+
+  paśya vṛndāvanaṃ kṛṣṇa vanaṃ caitrarathaṃ yathā //
+  HV_54.40
+
+  evaṃ prāvṛṅgunān sarvāñ śrīmān kṛṣṇasya pūrvajaḥ
+
+  kathayann eva balavān vrajam eva jagāma ha //
+  HV_54.41
+
+  tau rāmayantāv anyonyaṃ kṛṣṇasaṃkarṣaṇāv ubhau
+
+  tatkālaṃ jñātibhiḥ sārdhaṃ ceratus tau mahad vanam //
+  HV_54.42
+
+  k: After adhy. 54, D3.6,S ins. App12. :k
+
+  h: HV (CE) ch. 55, transliterated and collated with ViP and BrP by Utz Podzeit, extracted
+  and edited by Peter Schreiner. version March 4, 2002. Not yet proof-read. :h
+
+  vaiśaṃpāyana uvāca
+
+  kadācit tu tadā kṛṣṇo vinā saṃkarṣaṇaṃ gurum
+
+  cacāra tadvanavaraṃ kāmarūpī varānanaḥ //
+  HV_55.1
+
+  kākapakṣadharaḥ śrīmāñ śyāmaḥ padmadalekṣaṇaḥ
+
+  śrīvatsenorasā yuktaḥ śaśāṅka iva lakṣmaṇā //
+  HV_55.2
+
+  sāṅgadenāgrapādena paṅkajodbhinnavarcasā
+
+  sukumārābhitāmreṇa krāntavikrāntagāminā //
+  HV_55.3
+
+  pīte prītikare nṝṇāṃ padmakiñjalkasaprabhe
+
+  sūkṣme vasāno vasane sasaṃdhya iva toyadaḥ //
+  HV_55.4
+
+  vanyavyāpārayuktābhyāṃ vyagrābhyāṃ daṇḍarajjubhiḥ
+
+  bhujābhyāṃ sādhuvṛttābhyāṃ pūjitābhyāṃ divaukasaiḥ //
+  HV_55.5
+
+  sadṛśaṃ puṇḍarīkasya gandhena kamalasya ca
+
+  rarāja tasya tadbālye ruciroṣṭhapuṭaṃ mukham //
+  HV_55.6
+
+  śikhābhis tasya muktābhī rarāja mukhapaṅkajam
+
+  vṛttaṃ ṣaṭpadapaṅktībhir yathā syāt padmamaṇḍalam //
+  HV_55.7
+
+  tasyārjunakadambāḍhyā nīpakandalamālinī
+
+  rarāja mālā śirasi nakṣatrāṇāṃ yathā divi //
+  HV_55.8
+
+  sa tayā mālayā vīraḥ śuśubhe sarvapuṣpayā
+
+  meghakālāmbudaśyāmo nabhasya iva mūrtimān //
+  HV_55.9
+
+  ekenāmalapatreṇa kaṇṭhasūtrāvalambinā
+
+  rarāja barhipatreṇa mandamārutakampinā //
+  HV_55.10
+
+  kvacid gāyan kvacit krīḍaṃś cañcūryaṃś ca kvacit kvacit
+
+  parṇavādyaṃ śrutisukhaṃ vādayānaḥ kvacid vane //
+  HV_55.11
+
+  gopaveṇuṃ sumadhuraṃ kāmāt tam api vādayan
+
+  prahlādanārthaṃ ca gavāṃ kvacid vanagato yuvā
+
+  gokule 'mbudharaśyāmaś cacāra dyutimān prabhuḥ //
+  HV_55.12
+
+  k: After 12, Ś1 ins.: :k
+
+  govardhanasya ca gireḥ parṇavādyaṃ śruteḥ sukham |  *HV_55.12*669
+
+  reme ca tatra ramyāsu citrāsu vanarājiṣu
+
+  mayūraravaghuṣṭāsu madanoddīpanīṣu ca
+
+  meghanādaprativyūhair nāditāsu samantataḥ //
+  HV_55.13
+
+  śāḍvalacchannamārgāsu śilīndhrābharaṇāsu ca
+
+  kandalāmaladantīṣu sravantīṣu navaṃ jalam //
+  HV_55.14
+
+  kesarāṇāṃ navair gandhair madaniḥśvasitopamaiḥ
+
+  abhīkṣṇaṃ niḥśvasantīṣu yoṣitsv iva samantataḥ //
+  HV_55.15
+
+  sevyamāno navair vātair drumasaṃghātaniḥsṛtaiḥ
+
+  tāsu kṛṣṇo mudaṃ lebhe saumyāsu vanarājiṣu //
+  HV_55.16
+
+  sa kadācid vane tasmin gobhiḥ saha parivrajan
+
+  dadarśa vipulodagraṃ śākhinaṃ śākhināṃ varam //
+  HV_55.17
+
+  sthitaṃ dharaṇyāṃ meghābhaṃ nibiḍaṃ patrasaṃcayaiḥ
+
+  gaganārdhocchritākāraṃ pavanābhogakāriṇaṃ //
+  HV_55.18
+
+  nīlacitrāṅgavarṇaiś ca sevitaṃ bahubhir dvijaiḥ
+
+  phalaiḥ pravālaiś ca ghanaṃ sendracāpaghanopamam //
+  HV_55.19
+
+  bhavanākāraviṭapaṃ latāpuṣpasumaṇḍitam
+
+  viśālamūlāvatataṃ pavanāmbhodadhāriṇam //
+  HV_55.20

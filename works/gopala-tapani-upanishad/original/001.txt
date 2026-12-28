@@ -1,0 +1,185 @@
+Gopäla-täpané Upaniñad
+
+śrī-gopāla-tāpanīyopaniṣat
+
+Critically edited by Jan K. Brzezinski using a variety of printed editions.
+
+Version 1.01 January 2008
+
+gopāla-pūrva-tāpanīyopaniṣat
+
+Foreword: Normally a critical edition attempts to find as wide a range of manuscripts as possible, establishes their geographical and chronological limits, and then uses that which is common to them as historically closest to the Ur-text. In this case, we have been unable to produce a scientifically reliable critical edition, due to numerous methodological constraints. Nevertheless, since a rather large number of variant readings came to our attention in the published editions that we came across, we have decided to record these variants here in the hope that they may serve in a future, more scientific effort.
+
+The problem with using printed editions is that they are rarely true to the manuscripts that are used, as each editor cherry-picks the readings that suit him. This is not necessarily true of all the editions that we have used. Indeed, the VV readings are likely true to the manuscripts on which they were based. BY is already a critical edition, but appears to have been riddled with flaws and is so less reliable in establishing the Ur-readings.
+
+I might also be accused of cherry picking, but after studying the various readings I have opted for the following: simplicity. Although it may be argued that deliberately arcane formations and syntax may have been the original author's intent, in an effort to reproduce an ancient-sounding text, on the whole, the proliferation of particles like u, ha, and iti, which are the most frequent sources of variance, if without significance for the meaning are best left out, no matter whether they are the derivations of the original author's imagination or later scribes.
+
+Asterisks (*) indicate readings that the editor feels are clearly wrong. Not all such readings have been noted.
+
+The Editor (Jan K. Brzezinski)
+
+—o)0(o—
+
+The latest edition has been prepared with the help of Raṇachora Sharan’s commentary. It is designated R, while R1 refers to differing readings found in the commentary of the same edition. It appears that R = Jha2, though for his commentary Jha follows the edition designated Jha1.
+
+oṁ kṛṣṇāya namaḥ |1
+
+1This differs in different editions. śrī-madana-gopālo jayati (P)
+
+oṁ karṇebhiḥ iti śāntiḥ |1
+
+1Interpolated  in Jha1, 2 only. This is a reference to the Atharvopaniṣad śānti-pāṭha found at the beginning of the Muṇḍakopaniṣad. oṁ bhadraṁ karṇebhiḥ śṛṇuyāma devāḥ bhadraṁ paśyemākṣabhir yajatrāḥ. sthirair aṅgais tuṣṭuvāṁsas tanubhiḥ. vyaśema devahitaṁ yad āyuḥ. oṁ śāntiḥ śāntiḥ śāntiḥ.
+
+oṁ kṛṣir bhū-vācakaḥ śabdo ṇaś ca nirvṛti-vācakaḥ |
+
+tayor aikyaṁ paraṁ brahma kṛṣṇa ity abhidhīyate ||
+
+Only in Jha1,2. (Not in R).
+
+(1)[1]
+
+oṁ sac-cid-ānanda-rūpāya kṛṣṇāyākliṣṭa-kāriṇe |
+
+namo vedānta-vedyāya gurave buddhi-sākṣiṇe ||
+
+(2) oṁ munayo ha vai brāhmaṇam1 ūcuḥ—kaḥ paramo devaḥ ? kuto2 mṛtyur bibheti ? kasya vijñānen3ākhilaṁ vijñātaṁ4 bhavati5 ? kenedaṁ viśvaṁ saṁsarati ? iti ||
+
+1 brahmāṇaṁ, (Jha1); 2 kasmān, (P); 3jñānena, (HBV 1.160); 4vijñānaṁ, (V1, R); 5bhāti (V1, R), sambhāti (R1).
+
+(3) tad1 u hovāca brāhmaṇaḥ—2kṛṣṇo vai paramaṁ daivatam3 | govindān mṛtyur bibheti | gopī-jana-vallabha-jñānena taj jñātaṁ4 bhavati | svāhayedaṁ5 saṁsaratīti6 ||
+
+1 tān, (Jha1);  2śrī- (V1,2); 2 akhilaṁ vijñātaṁ (HBV); etad vijñātaṁ, (BY, Jha2); 3parama-daivatam, (V1); 4taj-jñānaṁ, (P); 5svāhety etenedaṁ (Jha1); svāhedaṁ (BY, Jha2). 6 iti not in HBV.
+
+(4) tad1 u hocuḥ—kaḥ kṛṣṇaḥ ? govindaś ca kaḥ ? asau2 gopī-jana-vallabhaḥ3 kaḥ ? kā svāhā ? iti ||
+
+1 tam (HBV); 2ko’sāv iti (Jha1,2, R), ko’sau (BY); 3vallabhaś ca (Jha1,2)
+
+(5) tān uvāca brāhmaṇaḥ—pāpa-karṣaṇo1, go-bhūmi-veda-vidito viditā2, gopī-janāvidyā3-kalā-prerakas4 tan-māyā ceti | sakalaṁ paraṁ brahmaiva tat5 ||
+
+1karṣako (R); 2Jha2 adds ca. veditā (HBV, Jha1); 3jana-vidyā- (Jha1); janāvidyā- (P); janā'vidyā; 4gopī-jana-vidyā-kalāpi-prerakaḥ (BY); 5HBV reads tat with next line, which makes sense.
+
+(6) 1yo dhyāyati rasayati2 bhajati so’mṛto bhavati3 ||
+
+1 etad added before yo (noted as alternative reading in R1); 2rasati (Jha1); 3so'mṛto bhavatīti repeated in V1,2, R.
+
+(7) te hocuḥ—kiṁ tad-rūpaṁ ? kiṁ rasanaṁ ? kathaṁ vāho1 tad-bhajanaṁ ? tat sarvaṁ vividiṣatām2 ākhyāhīti ||
+
+1 kim āho (BY, Jha2); kathaṁ vā (HBV), kathaṁ cāho (V1,2); 2suvividiṣatāṁ (HBV).
+
+(8) tad u hovāca hairaṇyaḥ—gopa-veśam abhrābhaṁ taruṇaṁ1 kalpa-drumāśritam ||
+
+1 taruṇaṁ not in BY, Jha2.
+
+(9) tad iha ślokā bhavanti—
+
+sat-puṇḍarīka-nayanaṁ meghābhaṁ vaidyutāmbaram |
+
+dvi-bhujaṁ jñāna1-mudrāḍhyaṁ vana-mālinam īśvaram ||
+
+1 mauna- Jha1. Alternative reading noted in P commentary.
+
+(10)         gopa-gopī-gavāvītaṁ sura-druma-talāśritam1 |
+
+divyālaṅkaraṇopetaṁ ratna-paṅkaja-madhyagam ||
+
+1-āśrayam (BY).
+
+(11)         kālindī-jala-kallola-saṅgi-māruta-sevitam |
+
+cintayaṁś1 cetasā kṛṣṇaṁ mukto bhavati saṁsṛteḥ || iti |
+
+1cintayec* (P, BY1)
+
+(12) tasya1 punā rasanam iti2 | jala-bhūmīndu-sampāta3-kāmādi-kṛṣṇāyety ekaṁ padam | govindāyeti dvitīyam | gopījaneti tṛtīyam | vallabhāyeti turīyam | svāheti pañcamam iti pañca-padīṁ japan4 pañcāṅgaṁ dyāvābhūmī sūryācandramasau sāgnī5 tad-rūpatayā brahma sampadyate brahma sampadyata iti ||
+
+1rasyaṁ (KK, P); 2iti only in BY, Jha2; 3sampātaḥ (Jha1), sampātāḥ (Jha2); 4prajapan (Jha1); 5dyāvābhūmi-sūryācandramasāgniḥ (BY).
+
+(13) tad eṣa ślokaḥ—
+
+klīm ity etad ādāv ādāya kṛṣṇāya1
+
+govindāya2 gopī-jana-vallabhāyeti3 |
+
+bṛhad-bhānavyā sakṛd uccared yo4
+
+gatis tasyāsti maṅkṣu nānyā gatiḥ syāt5 || iti |
+
+1kṛṣṇāyeti (P); Jha1 inserts yogaṁ after kṛṣṇāya; 2 govindāyeti ca (V1,P); 3-vallabhāya (V1,P); 4yo’sau (Jha2); 5no syāt (P).
+
+(14) bhaktir asya bhajanam | tad ihāmutropādhi-nairāsyena1ivāmuṣmin manaḥ-kalpanam | etad eva ca naiṣkarmyam ||
+
+1 nairāśyena (HBV,P,BY).
+
+(15)         kṛṣṇaṁ taṁ viprā bahudhā yajanti
+
+govindaṁ santaṁ bahudhārādhayanti1 |
+
+gopī-jana-vallabho bhuvanāni dadhre
+
+svāhāśrito jagad ejayat2 su-retāḥ ||
+
+1bahudhā ārādhayanti (HBV); rasanti (Jha1); 2aijat (BY,Jha1,2); aijayat (R).
+
+(16)         vāyur yathaiko bhuvanaṁ1 praviṣṭo
+
+janye janye pañca-rūpo babhūva |
+
+kṛṣṇas tathaiko’pi jagad-dhitārthaṁ
+
+śabdenāsau pañca-pado vibhāti2 || iti |
+
+1yathaivāpaghanam (HBV); 2pado'vabhāti (HBV).
+
+(17) te hocuḥ—upāsanam etasya paramātmano govindasyākhilādhāriṇo brūhīti ||
+
+(18) tān uvāca—yat tasya pīṭhaṁ hairaṇyāṣṭa-palāśām ambujaṁ tad-antarālike’nalāsra-yugaṁ tad-antar1 ādy-arṇākhila-bījaṁ kṛṣṇāya nama iti bījāḍhyaṁ sa-brahmāṇam ādhāya2, anaṅga-gāyatrīṁ yathāvad vyālikhya, bhū-maṇḍalaṁ śūla-veṣṭitaṁ kṛtvā, aṅga-vāsudevādi-rukmiṇy3-ādi-sva4-śaktīndrādi-vasudevādi-pārthādi-nidhy-āvītaṁ5 yajet sandhyāsu pratipattibhir upacāraiḥ | tenāsyākhilaṁ bhavaty akhilaṁ bhavatīti ||
+
+1antarāl- (BY); 2ādāya (BY); no rukmiṇy-ādi (P); 4kha-; 5-ādi-vītaṁ (P, R)
+
+(19) tad iha ślokā bhavanti[2] |
+
+eko vaśī sarvagaḥ kṛṣṇa īḍya
+
+eko’pi san bahudhā yo vibhāti |
+
+taṁ pīṭha-sthaṁ ye’nuyajanti1 dhīrās
+
+teṣāṁ sukhaṁ2 śāśvataṁ netareṣām ||
+
+1’nubhajanti (R1) 2siddhiḥ (R, but in commentary glosses sukham).
+
+(20)         nityo nityānāṁ cetanaś cetanānām
+
+eko bahūnāṁ yo vidadhāti kāmān |
+
+taṁ pīṭhagaṁ ye’nubhajanti dhīrās
+
+teṣāṁ siddhiḥ śāśvatī netareṣām ||
+
+(21)         etad viṣṇoḥ paramaṁ padaṁ ye
+
+nityodyuktāḥ1 saṁyajante na kāmān2 |
+
+teṣām asau gopa-rūpaḥ prayatnāt
+
+prakāśayed ātma-padaṁ tadaiva3 ||
+
+1 nitya-muktāḥ (kvacit); nitya-yuktāḥ R; taṁ yajante na kāmāt Jha2 ; na kāmāt HBV; 2 tad eva Jha2, HBV.
+
+(22)         yo brahmāṇaṁ vidadhāti pūrvaṁ
+
+yo1 vidyās tasmai gopāyati2 sma kṛṣṇaḥ |
+
+taṁ ha daivam3 ātma-buddhi-prakāśaṁ4
+
+mumukṣur vai śaraṇam anu vrajeta5 ||
+
+1 vai inserted Jha2; 2 gopayati HBV; gāpayati Jha1, S 2.8, 4.64; 3 devaṁ R, Jha1-2; 4 taṁ premātma-vṛtti-prakāśaṁ HBV, ātma-vṛtti-prakāśaṁ, Jha1 ; 5 amuṁ vrajet Jha1, S 2.8; vrajet Jha2; anuvrajet R, HBV.
+
+(23)         oṁkāreṇāntaritaṁ ye japanti
+
+govindasya pañcapadaṁ manum |
+
+teṣām asau darśayed ātma-rūpaṁ
+
+tasmān mumukṣur abhyasen nitya-śāntyai ||

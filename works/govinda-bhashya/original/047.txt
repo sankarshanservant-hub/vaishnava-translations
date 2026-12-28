@@ -1,0 +1,169 @@
+rpd : 8.17.5, 10.2.35-37, 10.14.19, 10.40.4, 10.40.10.
+
+hds : 3.24.31, 10.40.13
+
+|| 3.3.16 ||
+
+ātma-śabdāc ca ||
+
+ātmānanda-maya iti tasyātma-śabdena nirdeśād ātmanaḥ pakṣivat pucchādikam asambhavīty ataḥ saubodhyāya rūpaka-mātraṁ tad ity avagamyate ||16||
+
+rpc : 10.13.27, 10.2.23, 10.10.30, 10.14.22, 10.14.55, 10.27.11.
+
+hds : 10.14.55
+
+--o)0(o--
+
+|| 3.3.17 ||
+
+ātma-gṛhītir itaravad uttarād ||
+
+nanu, anyo’ntara ātmā vā prāṇa-mayaḥ [tai.u. 2.2] ity ādiṣu jaḍāṇu-cetaneṣv apy ātma-śabdasya prayogāt, anyo’ntara ātmānanda-mayaḥ [tai.u. 2.5] ity atra tasya vibhu-cetana-paratvaṁ kathaṁ niścitam iti ced ihocyate | tatrātma-śabdaḥ paramātmānam eva vibhu-cetanaṁ gṛhṇāti itaravat | ātmā vā idam eka evāgra āsīt [bṛ.ā.u 1.4.1] ity ādi vākye yathā | etac ca kutaḥ ? uttarāt | so’kāmayata bahu syām ity ādikānanda-mayātma-viṣayād uttarasmād vākyād ity arthaḥ | na cānanda-mayād ity arthaḥ | na cānanda-mayātmanaḥ paramātmatvābhāve tad idam abhidhyānaṁ saṅgacchate | tasya tad-asādhāraṇatvāt ||17||
+
+rpc : 10.85.22-23.
+
+hds : 10.40.3, 10.40.12
+
+--o)0(o--
+
+|| 3.3.18 ||
+
+anvayād iti cet, syād avadhāraṇāt ||
+
+nanūttara-vākyāt tatrātma-śabdena vibhu-cetano niścetuṁ na śakyate | pūrvatra prāṇa-mayādiṣu jaḍāṇu-cetaneṣv ātma-śabdānvayād iti cet syāt tatrātma-śabdena vibhu-cetanasya paramātmano niścayaḥ syād eva | kutaḥ ? aveti | pūrvaṁ tasmād vā etasmād ātmanaḥ iti tasyaiva buddhyāvadhāritatvāt | itarathānanda-maya-viṣayakam abhidhyāna-vacanaṁ pīḍyeta | prāṇa-mayādiṣv ātmasv avatīrṇāpi pūrvāvadhāritā paramātma-buddhir ānanda-maya eva viśrāmyati | tad anyasyātmano’nirūpaṇāt | tasmād arundhatī-darśana-nyāyam āśritya pūrva-pūrva-parityāgenottaratraiva tasmiṁs tad-buddheḥ paryavasitir ata uttarasmād vākyāt tasya tat-paratvaṁ niśceyam iti sarvaṁ niravadyam ||18||
+
+rpc : 10.87.13.
+
+hds : 10.84.23-24
+
+--o)0(o--
+
+|| 3.3.19 ||
+
+8. apūrvādhikaraṇam
+
+atha pitṛtvādīn dharmānupasaṁhartum ārabhate | mātā pitā bhrātā nivāsaḥ śaraṇaṁ suhṛd gatir nārāyaṇaḥ iti śrūyate | jitante-stotre’py evaṁ smaranti—
+
+pitā mātā suhṛd bandhur bhrātā putras tvam eva me |
+
+vidyā dhanaṁ ca kāmaś ca nānyat kiñcit tvayā vinā || ity ādye’dhyāye |
+
+janma-prabhṛti dāso’smi śiṣyo’smi tanayo’smi te |
+
+tvaṁ ca svāmī gurur mātā pitā ca mama mādhava || iti madhye’nte ca |
+
+tatraivaṁ saṁśayaḥ | pitṛtva-putratva-sakhitva-svāmitva-rūpaṁ dharma-jātaṁ bhagavati cintyaṁ na veti | ātmety evopāsīteti śruter na cintyam iti prāpte—
+
+kāryākhyānād apūrvam ||
+
+pūrvaṁ pūrṇānandatvādi | tat-sadṛśam apūrvaṁ pitṛtvādi | tac cintyam eva tat-tad-upāsakaiḥ | kutaḥ ? kāryākhyānāt | kāryasya tat-tad-bhāva-vaśyatā-lakṣaṇasya phalasya bhāva-grāhyam anīḍākhyam ity anenābhidhānād ity arthaḥ | āha caivaṁ śrī-bhagavān yenāhaṁ priya ātmā sutaś ca sakhā guruḥ suhṛdo daivam iṣṭaḥ iti | tasmāt pūrṇānandatvādivat pitṛtvādikam api tasmin vicintyaṁ bhāvukaiḥ | ātmety evety etat tu prāg eva samāhitam ||19||
+
+rpc : śve.u. 5.14, 3.25.35, 8.24.31, 11.8.34, 12.8.34, 7.1.29, 7.1.25, 7.9.10.
+
+hds : 3.6.38, 11.12.8
+
+--o)0(o--
+
+9. samānādhikaraṇam
+
+|| 3.3.20 ||
+
+atha vigrahatvaṁ brahmaṇy upasaṁhartum ārabhate | ātmety evopāsīta [bṛ.ā.u 1.4.7], ātmānam eva lokam upāsīta [bṛ.ā.u 1.4.15] iti kvacit paṭhyate, kvacit tu tad u hovāca hairaṇyo gopa-veśam abhrābhaṁ taruṇaṁ kalpa-drumāśritaṁ tad iha ślokā bhavanti sat-puṇḍarīkaṁ [go.tā.u. 1.8-9] ity ādi, cintyayaṁś cetasā kṛṣṇaṁ mukto bhavati saṁsṛteḥ [go.tā.u. 1.11] ity antam |
+
+iha saṁśayaḥ—ātma-mātratvenātma-vigrahatvena vopāsanayā muktir iti | kiṁ prāptam ? ātma-mātratvenopāsanayeti, tasyaivaikarasyāt | eka-rasātmopāsanayā khalu muktir uktā | vigrahasya tu mitho vilakṣaṇa-cakṣur-ādi-vaiśiṣṭyenānaikarasyān nāsau tad-upāsanayety evaṁ prāpte—
+
+samāna evaṁ cābhedāt ||
+
+apy-arthe ca-śabdaḥ | evam api cakṣur-ādīnāṁ vailakṣaṇyena bhāne’pi samāna eka-rasaḥ sa eva hiraṇya-pratimādivad bhagavān bodhyaḥ | kutaḥ ? abhedāt | cakṣur-ādīnām ātmānatirekād ity arthaḥ | tasmād vigraha-bhūtātmopāsanayaiva mokṣaḥ | evaṁ ca cintayaṁś cetasā ety ādi-vākya-vyākopaḥ | satya-jñānānantānanda-mātraika-rasa-mūrtayaḥ [bhā.pu. 10.13.54] iti smṛtis tu vaicitryā vibhātasya tad-vigrahasyaikarasyam āha | arūpavad ity anena cintitam apy etad-vidhāntareṇa cintitam | kṛpālur ācāryo duṣpraveśam artham asakṛd vimṛśati supraveśatvāya ||20||
+
+rpc: 10.13.54, 10.14.21-22
+
+hds :
+
+|| 3.3.21 ||
+
+tad evaṁ sākṣād-rūpeṣu bhagavad-āvirbhāveṣu tat-tad-guṇopasaṁhṛtir uktā | atha jīva-bhūteṣv āveśāvatāreṣu sā vimṛśyate | adhīhi bhagava iti hopasasāda sanatkumāraṁ nāradas taṁ hovāca [chā.u. 7.1.1] iti | taṁ māṁ bhagavān śokasya pāraṁ tārayatu [chā.u. 7.1.3] iti caivam-ādi chāndogyādau paṭhitam | atra bhagavato jñāna-śaktyādi-nija-dharmair āviṣṭāḥ kumārādayo jīvās tasyāveśo bhavantīti bhagavac-chabdāt pratīyate | teṣu tad-bhaktair nikhila-bhagavad-dharmā upasaṁhāryā na veti saṁśaye vikalpaṁ sthāpayati | tatrādau vidhi-pakṣam āha—
+
+sambandhād evam anyatrāpi
+
+anyatra bhagavad-āviṣṭeṣu kumārādiṣv evaṁ nikhila-tad-dharmopasaṁhāro bhavati | kutaḥ ? sambandhāt | ayaḥ piṇḍeṣu vahner iva teṣu tasyāveśāt ||21||
+
+rpd : 6.7.24, 11.17.22, 11.29.6, 11.27.9.
+
+hds : 10.10.34
+
+|| 3.3.22 ||
+
+atha niṣedha-pakṣam āha—
+
+na vā viśeṣāt ||
+
+na teṣu nikhila-bhagavad-dharmopasaṁhāro bhavati | kutaḥ ? aviśeṣāt | saty api tad-āveśe jīvatva-lakṣaṇe dharme viśeṣābhāvāt | vā-śabdāt tat-preṣṭhatvādinā tatrādara-viśeṣāt ||22||
+
+rpd : 1.3.26, 1.3.28, 7.5.24-25, 5.12.12, 11.26.27-29.
+
+hds : 10.87.28
+
+|| 3.3.23 ||
+
+darśayati ca ||
+
+taṁ māṁ bhagavān ity ādyā śrutis tad-āviṣṭasyāpi śrī-nāradasya jijñāsutāṁ darśayati | ato na tatra sarva-dharmopasaṁhāraḥ ||23||
+
+rpd : 11.2.37-38.
+
+hds : 2.5.1-2, 2.5.8
+
+|| 3.3.24 ||
+
+sambhṛti-dyu-vyâpty api cātaḥ ||
+
+sambhṛtiś ca dyu-vyāptiś ca tayoḥ samāhāras tathā | etac ca teṣu nopasaṁhāryam | iha pūrvoktaṁ hetum atidiśati—ata iti | jīvatvād evety arthaḥ | ayam arthaḥ—eṇāyanīyānāṁ khileṣu paṭhyate | brahma-jyeṣṭhā vīryā sambhṛtāni brahmāgre jyeṣṭhaṁ divam ātatāna | brahma-bhūtānāṁ prathamaṁ tu jajñe | tenārhati brahmaṇā spardhituṁ kaḥ iti | atra vīrya-sambhṛt-dyu-vyāpti-pramukho brahma-mahimā prakīrtitaḥ | na sa teṣu jīveṣūpasaṁhāryas tasya pareśa-sādhāraṇatvād iti ||24||
+
+rpd : 2.7.39.
+
+hds : 7.9.20, 7.9.8
+
+|| 3.3.25 ||
+
+anupasaṁhāre hetv-antaram āha—
+
+puruṣa-vidyāyām iva cetareṣām anāmnāt ||
+
+kumārādy-upākhyāneṣv itareṣāṁ sarva-bhūtopādānatva-sarva-niyāmakatvādīnāṁ dharmāṇām anāmnānāc ca na teṣu sarva-tad-dharmopasaṁhāraḥ | vyatirekī dṛṣṭāntaḥ puruṣeti | puruṣa-sūkteṣu ca-śabdāt gopāla-tāpiny-ādiṣu yathā te nirūpyate na tathā tad-upākhyāneṣv ity arthaḥ | idam atra niṣkṛṣṭam | īśāviṣṭeṣu taptāyaḥ-piṇḍavad-aṁśa-dvayam asti | ye vahny-aṁśam iveśāṁśaṁ paśyanti te nikhila-tad-dharmās teṣu bhāvayanti | ye khalv ayo’ṁśam iva jīvāṁśaṁ te tu na, kintu tat-preṣṭhatvādīn dharmās teṣu cintayanti | īśas tu sva-preṣṭhānuvṛtti-parituṣṭas tān svīkaroti | śrī-bhagavatādibhir api śāstrais teṣu bhagavad-ādi-śabdāḥ prayujyante | jīva-dharmāś ca daityābhidhānena prakāśyante | tatrāpy evam eva saṅgatir iti ||25||
+
+rpd : 10.40.2, 10.40.10, 10.40.13, 10.40.29, 3.15.49.
+
+hds : 8.12.4-5
+
+--o)0(o--
+
+10. vedhādy-dhikaraṇam
+
+|| 3.3.26 ||[54]
+
+sva-śākhokta-guṇa-viśiṣṭaṁ brahmopāsyam ity uktam | atha tad-uktā api kecid guṇā mumukṣuṇā nopāsāyā ity ucyate | agne tvaṁ yātudhānasya bhinda taṁ pratyañcam arciṣā vidhya marma iti śrutam atharvaṇi | iha vedhādi-guṇa-jātam upāsyaṁ na veti saṁśaye duṣṭa-nigrahasyāpekṣatvād upāsyam iti prāpte—
+
+vedhādy-artha-bhedāt ||
+
+nety anuvartate | vedhādikaṁ tenopāsyaṁ na | kutaḥ ? artha-bhedāt | arthaḥ phalam | hiṁsātmake tasmin nivṛttādhikārād ity arthaḥ | yad uktaṁ—śrī-bhagavatā | amānitvam adambhitvam ahiṁsā kṣāntir ārjavam iti | nivṛttaṁ karma seveta pravṛttaṁ mat-paras tyajet iti ca ||26||
+
+rpd : gītā 13.8, bhā. 11.10.4.
+
+hds : 11.10.4, 11.11.32, 11.11.39
+
+--o)0(o--
+
+11. hāny-adhikaraṇam
+
+|| 3.3.27 ||
+
+śvetāśvatarāḥ paṭhanti—
+
+jñātvā devaṁ sarva-pāśāpahāniḥ
+
+kṣīṇaiḥ kleśair janma-mṛtyu-prahāṇiḥ |
+
+tasyābhidhyānāt tṛtīyaṁ deha-bhede
+
+viśvaiśvaryaṁ kevala āpta-kāmaḥ || [śve.u. 1.11] iti |

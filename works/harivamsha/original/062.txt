@@ -1,0 +1,346 @@
+  h: HV (CE) ch. 58, transliterated and collated with ViP and BrP by Utz Podzeit, extracted
+  from the collation and edited by Peter Schreiner; March 4, 2002. Not yet proof-read.
+  :h
+
+  vaiśaṃpāyana uvāca
+
+  atha tau jātaharṣau tu vasudevasutāv ubhau
+
+  tattālavanam utsṛjya bhūyo bhāṇḍīraṃ āgatau //
+  HV_58.1
+
+  cārayantau vivṛddhāni godhanāni śubhānanau
+
+  sphītasasyaprarūḍhāni vīkṣamāṇau vanāni ca //
+  HV_58.2
+
+  kṣvedayantau pragāyantau pracinvantau ca pādapān
+
+  nāmabhir vyāharantau ca savatsā gāḥ paraṃtapau //
+  HV_58.3
+
+  niryogapāśair āsaktau skandhābhyām śubhalakṣaṇau
+
+  vanamālākṛtoraskau bālaśṛṅgāv ivarṣabhau //
+  HV_58.4
+
+  suvarṇāñjanavarṇābhāv anyonyasadṛśāmbarau
+
+  mahendrāyudhasaṃsaktau śuklakṛṣṇāv ivāmbudau //
+  HV_58.5
+
+  kuśāgrakusumānāṃ ca karṇapūramanoramau
+
+  vanamārgeṣu kurvāṇau vanyaveṣadharāv ubhau //
+  HV_58.6
+
+  govardhanasyānucarau vane sānucarau ca tau
+
+  ceratur lokasiddhābhiḥ krīḍābhir aparājitau //
+  HV_58.7
+
+  tāv enaṃ mānuṣīṃ dīkṣāṃ vahantau surapūjitau
+
+  tajjātiguṇayuktābhiḥ krīḍābhiś ceratur vanam //
+  HV_58.8
+
+  tau tu bhāṇḍīram ucite kāle krīḍānuvartinau
+
+  prāptau paramaśākhāḍhyaṃ nyagrodhaṃ śākhināṃ varam //
+  HV_58.9
+
+  tatra spandolikābhiś ca yuddhamārgaiś ca daṃśitau
+
+  aśmabhiḥ kṣepaṇīyaiś ca tau vyāyāmam akurvatām //
+  HV_58.10
+
+  yuddhamārgaiś ca vividhair gopālaiḥ sahitāv ubhau
+
+  muditau siṃhavikrāntau yathākāmaṃ viceratuḥ //
+  HV_58.11
+
+  tayo ramayator evaṃ tallipsur asurottamaḥ
+
+  pralambo 'bhyāgamat teṣāṃ chidrānveṣī tayos tadā //
+  HV_58.12
+
+  gopālaveṣam āsthāya vanyapuṣpavibhūṣitaḥ
+
+  lobhayānaḥ sa tau vīrau hāsyaiḥ krīḍanakais tathā //
+  HV_58.13
+
+  so 'vagāhata niḥśaṅkas teṣāṃ madhyam amānuṣaḥ
+
+  mānuṣaṃ vapur āsthāya pralambo dānavottamaḥ //
+  HV_58.14
+
+  prakrīḍitāś ca te sarve saha tenāmarāriṇā
+
+  gopālavapuṣaṃ gopā manyamānāḥ svabāndhavam //
+  HV_58.15
+
+  sa tu chidrāntaraprepsuḥ pralambo gopatāṃ gataḥ
+
+  dṛṣṭiṃ paridadhe kṛṣṇe rauhiṇeye ca dāruṇām //
+  HV_58.16
+
+  aviṣahyaṃ tato matvā kṛṣṇam adbhutavikramamḥ
+
+  rauhiṇeyavadhe yatnam akarod dānavottamaḥ //
+  HV_58.17
+
+  hariṇākrīḍanaṃ nāma bālakrīḍanakaṃ tataḥ
+
+  prakrīḍitāś ca te sarve dvau dvau yugapad utpatan //
+  HV_58.18
+
+  kṛṣṇaḥ śrīdāmasahitaḥ pupluve gopasūnunā
+
+  saṃkarṣaṇas tu plutavān pralambena sahānaghaḥ //
+  HV_58.19
+
+  gopālās tv apare dvaṃdvaṃ gopālair aparaiḥ saha
+
+  pradrutā laṅghayanto vai te 'nyonyaṃ laghuvikramāḥ //
+  HV_58.20
+
+  śrīdāmam ajayat kṛṣṇaḥ pralambaṃ rohiṇīsutaḥ
+
+  gopālaiḥ kṛṣṇapakṣīyair gopālās tv apare jitāḥ //
+  HV_58.21
+
+  te vāhayantas tv anyonyam saṃharṣāt sahasā drutāḥ
+
+  bhāṇḍīraskandham uddiśya maryādāṃ punar āgaman //
+  HV_58.22
+
+  saṃkarṣaṇaṃ tu skandhena śīghram utkṣipya dānavaḥ
+
+  drutaṃ jagāma vimukhaḥ sacandra iva toyadaḥ //
+  HV_58.23
+
+  k: After 23, K4 ins.: :k
+
+  aviṣahyaṃ manyamānaḥ kṛṣṇaṃ dānavapuṃgavaḥ |  *HV_58.23*685:1
+
+  vahan drutataraṃ prāgād avarohaṇataḥ param |  *HV_58.23*685:2
+
+  sa bhāram asahaṃs tasya rauhiṇeyasya dhīmataḥ
+
+  vavṛdhe sumahākāyaś candrākrānta ivāmbudaḥ //
+  HV_58.24
+
+  sa bhāṇḍīravaṭaprakhyaṃ dagdhāñjanagiriprabham
+
+  svaṃ vapur darśayām āsa pralambo dānavottamaḥ //
+  HV_58.25
+
+  pañcastabakayuktena mukuṭenārkavarcasā
+
+  dīpyamānānano daityaḥ sūryākrānta ivāmbudaḥ //
+  HV_58.26
+
+  mahānano mahāgrīvaḥ umahān antakopamaḥ
+
+  raudraḥ śakaṭacakrākṣo nāmayaṃs caraṇaiḥ kṣitim //
+  HV_58.27
+
+  sragdāmalambābharaṇaḥ pralambāmbarabhūṣaṇaḥ
+
+  dhīraḥ pralambaḥ prayayau toyalamba ivāmbudaḥ //
+  HV_58.28
+
+  sa jahāraiva vegena rauhiṇeyaṃ mahāsuraḥ
+
+  sāgaropaplavagataṃ kṛtsnaṃ lokam ivāntakaḥ //
+  HV_58.29
+
+  hriyamāṇaḥ pralambena sa tu saṃkarṣaṇo yuvā
+
+  uhyamāna ivaikena kālameghena candramāḥ //
+  HV_58.30
+
+  sa saṃdigdham ivātmānaṃ mene saṃkarṣaṇas tadā
+
+  daityaskandhagataḥ śrīmān kṛṣṇaṃ cedam uvāca ha //
+  HV_58.31
+
+  hriye 'haṃ kṛṣṇa daityena parvatodagravarcasā
+
+  pradarśayitvā mahatīm māyāṃ mānuṣarūpiṇīm //
+  HV_58.32
+
+  katham asya mayā kāryaṃ śāsanaṃ duṣṭacetasaḥ
+
+  pralambasya pravṛddhasya darpād dviguṇavarcasaḥ //
+  HV_58.33
+
+  tam āha sasmitaṃ kṛṣṇaḥ sāmnā harṣakalena vai
+
+  abhijño rauhiṇeyasya vṛttasya ca balasya ca //
+  HV_58.34
+
+  aho 'yaṃ mānuṣo bhāvo vyaktam evānugṛhyate
+
+  yas tvaṃ jaganmayaṃ guhyaṃ guhyād guhyataraṃ gataḥ //
+  HV_58.35
+
+  smarārya tanum ātmānam lokānāṃ tvaṃ viparyaye
+
+  avagacchātmanātmānam samudrāṇāṃ samāgame //
+  HV_58.36
+
+  purātanānāṃ devānāṃ brahmaṇaḥ salilasya ca
+
+  ātmavṛttapravṛttāni saṃsmarādyaṃ ca vai vapuḥ //
+  HV_58.37
+
+  śiraḥ khaṃ te jalaṃ mūrtiḥ kṣamā bhūr dahano mukham
+
+  vāyur lokāyur ucchvāso manaḥsraṣṭā manus tava //
+  HV_58.38
+
+  sahasrāsyaḥ sahasrāṅgaḥ sahasracaraṇekṣaṇaḥ
+
+  k: After 39ab Ś1 ins.: :k
+  sahasraśīrṣo viśvātmā śatajihvaḥ śatodaraḥ |
+
+  sahasrapatranābhas tvaṃ sahasrāṃśudharo 'rihā //
+  HV_58.39
+
+  yat tvayā darśitaṃ loke tat paśyanti divaukasaḥ
+
+  yat tvayā noktapūrvaṃ hi kas tad anveṣṭum arhati //
+  HV_58.40
+
+  yad veditavyaṃ loke 'smiṃs tat tvayā samudāhṛtam
+
+  viditaṃ yat tavaikasya devā api na tad viduḥ //
+  HV_58.41
+
+  ātmajaṃ te vapur vyomni na paśyanty ātmasaṃbhavam
+
+  yat tu te kṛtrimaṃ rūpaṃ tad arcanti divaukasaḥ //
+  HV_58.42
+
+  k: For 42cd T3 subst.: :k
+
+  yasya caivaṃvidhaṃ rūpaṃ paśyanti tridivaukasaḥ |  *HV_58.42*687
+
+  davair na dṛṣṭaś cāntas te tenānanta iti smṛta
+
+  tvaṃ hi sūkṣmo mahān ekaḥ sūkṣmair api durāsadaḥ //
+  HV_58.43
+
+  tvayy eva parvatastambhā śāśvatī jagatī sthitā
+
+  acalā prāṇināṃ yonir dhārayaty akhilaṃ jagat //
+  HV_58.44
+
+  catuḥsāgarabhogas tvaṃ cāturvarṇyavibhāgavit
+
+  caturyugeśo lokānāṃ cāturhotraphalāśanaḥ //
+  HV_58.45
+
+  yathā tvam asi lokānāṃ tathāhaṃ tac ca me matam
+
+  ubhāv ekaśarīrau svo jagadarthe dvidhā kṛtau //
+  HV_58.46
+
+  k: After 46 Ñ2.3,V2.3,BDs,D4 ins.: :k
+
+  ahaṃ vā śāśvataḥ kṛṣṇas tvaṃ vā śeṣaḥ purātanaḥ |  *HV_58.46*688
+
+  lokānāṃ śāśvato devas tvaṃ hi śeṣaḥ sanātanaḥ
+
+  āvayor dehamātreṇa dvidhedaṃ dhāryate jagat //
+  HV_58.47
+
+  ahaṃ yaḥ sa bhavān eva yas tvaṃ so 'haṃ sanātanaḥ
+
+  dvāv eva vihitau hy āvām ekadehau mahābalau //
+  HV_58.48
+
+  tadāsse mūḍhavat kiṃ tvaṃ prāg enaṃ jahi dānavam
+
+  mūrdhni devaripuṃ deva vajrakalpena muṣṭinā //
+  HV_58.49
+
+  saṃsmāritaḥ sa kṛṣṇena rauhiṇeyaḥ purātanam
+
+  sa balena tadā pūrṇas trailokyāntaracāriṇā //
+  HV_58.50
+
+  k: For 50cd, T3 subst.: :k
+
+  balenāyujyata tadā mahatānyena dīptimān |  *HV_58.50*689
+
+  tataḥ pralambaṃ durvṛttaṃ subaddhena mahābhujaḥ
+
+  muṣṭinā vajrakalpena mūrdhni vīraḥ samāhanat //
+  HV_58.51
+
+  tasyottamāṅgaṃ sve kāye vikapālaṃ viveśa ha
+
+  k: For 52ab, T3 subst.: :k
+  tena muṣṭiprahāreṇa kapālaṃ tad dvidhābhavat |
+
+  jānudbhyāṃ jagatīṃ caiva gatāsuḥ sa jagāma ha //
+  HV_58.52
+
+  jagatyāṃ vinikīrṇasya tasya rūpam abhūt tadā
+
+  pralambasyāmbarasthasya meghasyeva vidīryataḥ //
+  HV_58.53
+
+  tasya bhagnottamāṅgasya dehāt susrāva śoṇitam
+
+  bahugairikasaṃyuktaṃ śailaśṛṅgād ivodakam //
+  HV_58.54
+
+  sa nihatya pralambaṃ tu saṃhṛtya balam ātmanaḥ
+
+  paryaṣvajata kṛṣṇaṃ vai rauhiṇeyaḥ pratāpavān //
+  HV_58.55
+
+  taṃ tu kṛṣṇaś ca gopāś ca divisthāś ca divaukasaḥ
+
+  tuṣṭuvur nihate daitye jayāśīrbhir mahābalam //
+  HV_58.56
+
+  balenāyaṃ hato daityo bālenākliṣṭakarmaṇā
+
+  k: After 57ab Ś1 K1.3 Ñ2 V2 Dn Ds1 (marg.) Ds2 D4.5 (marg.) ins.: :k
+  vicaranty aśarīriṇyo vācaḥ surasamīritāḥ |
+
+  baladeveti nāmasya devaiś coktaṃ divi sthitaiḥ //
+  HV_58.57
+
+  balaṃ tu baladevasya tadā bhuvi janā viduḥ
+
+  karmajaṃ nihate daitye devair api durāsade //
+  HV_58
+
+  h: HV (CE) ch. 59, transliterated and collated with ViP and BrP by Utz Podzeit, extracted
+  from the collation and edited by Peter Schreiner; March 4, 2002. Not yet proof-read.
+  :h
+
+  tayoḥ pravṛttayor evaṃ kṛṣṇasya ca balasya ca
+
+  vane vicarator māsau vyatiyātau sma vārṣikau //
+  HV_59.1
+
+  vrajam ājagmatus tau tu vraje śuśruvatus tadā
+
+  prāptaṃ śakramahaṃ vīrau gopāṃś cotsavalālasān //
+  HV_59.2
+
+  kautūhalād idaṃ vākyaṃ kṛṣṇaḥ provāca tatra vai
+
+  ko 'yaṃ śakramaho nāma yena vo harṣa āgataḥ //
+  HV_59.3
+
+  tatra vṛddhatamas tv eko gopo vākyam uvāca ha
+
+  śrūyatāṃ tāta śakrasya yadarthaṃ maha iṣyate //
+  HV_59.4

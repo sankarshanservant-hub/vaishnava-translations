@@ -1,0 +1,127 @@
+dehāntarāptau prāṇānāṁ gatiḥ śrūyate bṛhad-āraṇyake—tam utkrāmantaṁ prāṇo’nūtkrāmati prāṇam anūtkrāmantaṁ sarve prāṇā anūtkrāmanti [bṛ.ā.u. 4.4.2] ity ādinā | sā khalu nirāśrayā na sambhaved atas tad-āśraya-bhūtānāṁ bhūtānāṁ gatiḥ svīkāryety arthaḥ ||3||
+
+rpc: ---
+
+hds: 11.15.24.
+
+|| 3.1.4 ||
+
+agny-ādi-gati-śruter iti cen, na, bhāktatvāt ||
+
+nanu,
+
+yatrāsya puruṣasya mṛtasyāgniṁ vāg apy eti, vātaṁ prāṇaś, cakṣur ādityaṁ, manaś candraṁ, diśaḥ śrotraṁ, pṛthivī śarīram, ākāśam ātmauṣadhīr lomāni, vanaspatīn keśā, apsu lohitaṁ ca retaś ca nidhīyate [bṛ.ā.u. 3.2.13] iti |
+
+tatraiva vāg-ādīnām agny-ādīn prati gati-śruter na teṣāṁ jīvena saha gatiḥ | ata ukta-śrutir anyathaiva neyā, iti cet, na | kutaḥ ? bhāktatvāt | auṣadhīr lomani vanaspatīn keśā ity ādinā śrutāyā lomādi-gateḥ pratyakṣeṇa bādhāt bhākteyam agny-ādi-gati-śrutiḥ | tat-sahapāṭhāt na svārtha-parety arthaḥ | na hi lomāny utplutyauṣadhīr gacchantīty ādi dṛṣṭam | tataś ca mṛti-kāle vāg-ādīnām upakāra-nivṛtti-mātrāpekṣayā tathoktir gater api śrutatvāt ||4||
+
+rpc: 7.12.24-26
+
+hds: 4.23.13, 4.23.15.
+
+|| 3.1.5 ||
+
+prathame’śravaṇād iti cen na tā eva hy upapatteḥ ||
+
+nanu yady āpaḥ pañcāpy āhutayaḥ syus tadā pañcamyām iti vākyād adbhiḥ pariṣvakto yātīti śakyaṁ vaditum | na ca tathāsti prathame’gnau tāsām ahutitvāśravaṇāt | tatra hi śraddhaivāhutir uktā | tasminn agnau devāḥ śraddhāṁ juhvati [chā.u. 5.4.2] iti tasyā mano-vṛtti-rūpatvena prasiddher nāptvaṁ sambhavati | somādīnāṁ ca kathañcit sambhavet, ato nāsmād vākyād bhūta-pariṣvaṅgo gacchato mṛtasyeti cen, na | hi yataḥ prathame’py agnau tā evāpaḥ śraddhā-śabdenocyate | kutaḥ ? upapatteḥ praśnottarayor iti śeṣaḥ | vettha yatheti praśne pañcasv agniṣv āpo homyā vivakṣitāḥ | tasyottarārambhe prathame’gnau śraddhā homyoktā | tatra śraddhā-śabdena cen nāpo vācyās tadā tayor vairūpyāpattir ity arthaḥ | apāṁ pañcama-homa-sambandho hītara-homa-catuṣṭaya-sambandha evopapadyate | śraddhā-kāryaṁ ca soma-vṛṣṭy-ādi syūlībhavad-ab-bahulaṁ vīkṣyate | kāraṇānurūpaṁ ca kāryam iti śraddhāyā aptve yuktiś ca | tasmāt tatra śraddhā-śabdenāpo grāhyāḥ | śraddhā vā āpa [kṛ.ya.ve. 1.1.6.8][30] iti śruteś ca | mano-vṛttis tu na syāt, manaso niṣkṛṣya tasyā homānupapatteḥ | tasmād adbhiḥ pariṣvakto yātīti ||5||
+
+rpc: ---
+
+hds: 1.15.39.
+
+|| 3.1.6 ||
+
+nanv āpo gaccheyuḥ śrutatvāt na tu tad-yukto jīvaḥ aśrutatvād ity āśaṅkya pariharati—
+
+aśrutatvād iti cen na iṣṭādi-kāriṇāṁ pratīteḥ ||
+
+aśrutatvam asiddham | tatraiva chāndogye candraṁ pratīṣṭādi-kṛtāṁ gati-pratyayāt | atha ya ime grāma iṣṭā-pūrte dattam ity upāsate te dhūmam abhisambhavanti [chā.u. 5.10.3] ity ādinā, ākāśāc candramasam eṣā somo rājā [chā.u. 5.10.4] ity antena | tatreṣṭādi-kāriṇāṁ candraṁ prāpya soma-rājākhyā bhavantīty avagamyate | tathā dyu-lokāgnau devāḥ śraddhāṁ juhvati | tasyāḥ āhuteḥ somo rājā sambhavati ity atrāpi tadaikārthyāt śraddhā-śarīra-yuktaḥ soma-śarīra-yukto bhavatīti avasīyate | śarīrasya jīvaikāśrayatva-svābhāvyāt tad-vācakasya śabdasya jīve paryavasānam iti tat-pariṣvakto’sau yātīti sthiram ||6||
+
+rpc: 3.32.1-4, 7.15.40, 11.11.46, 7.15.29.
+
+hds: 3.32.2-3.
+
+|| 3.1.7 ||
+
+nanu, eṣa somo rājā devānām annaṁ taṁ devā bhakṣayanti [chā.u. 5.10.4] iti soma-rāja-śabditasya deva-bhakṣyatva-śravaṇāt na sa jīvaḥ śakyo vaktum | tasya bhakṣayitum aśakyatvād iti cet, tatrāha—
+
+bhāktaṁ vānātmavittvāt, tathā hi darśayati ||
+
+veti śaṅkā-hānau | soma-rāja-śabditasya jīvasya devānnatvaṁ bhāktam | annavat tad-bhoga-hetutvād upacaritam ity arthaḥ | tad-dhetutvaṁ tat-sevakatvāt | tac cānātmavittvāt | śrutir apy anātmajñasya deva-sevakatāṁ darśayati | atha yo’nyāṁ devatām upāste anyo’sāv anyo’ham asmīti na sa veda, yathā paśur eva sa devānām [bṛ.ā.u. 1.4.10] iti bṛhad-āraṇyake | ayaṁ bhāvaḥ—annavad-bhakṣaṇa-sambhavāt tadvad bhoga-sādhanatvāc ca jīvasya devānnatvaṁ tatropacaryate | viśo’nnaṁ rājñāṁ paśavo’nnaṁ viśām ity aupacārika-prayoga-darśanāc ca | mukhyatve tu jyotiṣṭomādi-vidhi-vaiyarthyāpattiḥ | devāś cec candraloka-gataṁ bhakṣayeyuḥ kim-arthaṁ janas tatra gacchet, kim-arthaṁ vā tat-prāpakaṁ jyotiṣṭomādi-prayāsaṁ kuryād iti | tasmād adbhiḥ pariṣvakto yātīti siddham ||7||
+
+rpc: 11.10.22, 11.10.25-28, 11.25.20-21, 11.25.29, 11.10.31-32.
+
+hds: 4.29.48, 4.29.31.
+
+--o)0(o--
+
+2. kṛtātyayādhikaraṇam
+
+|| 3.1.8 ||
+
+ayaṁ ya ime grāma ity ādinā kevala-karmiṇāṁ dhūmādi-mārgeṇa svarga-prāptim abhidhāya tad-ante punar-āvṛttiḥ paṭhyate tatraiva chāndogye— tasmin yavāt saṁpātam uṣitvāthaitam evādhvānaṁ punar nivartante [chā.u. 5.10.5] iti | tatra saṁśayaḥ—svargād avarohan niranuśayaḥ sānuśayo veti | yāvat sampātam uṣitvety ukteḥ—prāpyāntaṁ karmaṇas tasya ity ādy-ukteś ca niranuśayo’varohatīti | sampātaḥ karma sampatanty anena svargam iti vyutpatteḥ | anuśayo bhukta-śiṣṭaṁ karma | anuśete kartāraṁ phala-bhogāyeti vyutpatteḥ | tac ca kṛtsna-phala-bhoge sati nāvaśiṣyate | evaṁ prāpte paṭhati—
+
+kṛtātyaye’nuśayavān dṛṣṭa-smṛtibhyām ||[31]
+
+candra-loke sukha-bhogāya yat karma kṛtaṁ tasyeṣṭādes tatra bhogenātyaye kṣaye sati tad-bhoga-kṣaya-jāta-śokānala-vilīna-bhoga-deho’nuśayavān avarohati | kutaḥ ? dṛṣṭeti |
+
+tad ya iha ramaṇīya-caraṇā abhyāśo ha yat te ramaṇīyāṁ yonim āpadyeran brāhmaṇa-yoniṁ vā kṣatriya-yoniṁ vā vaiśya-yoniṁ vātha ya iha kapūya-caraṇā abhyāśo ha yat te kapūyāṁ yonim āpadyerañ śva-yoniṁ vā sūkara-yoniṁ vā cāṇḍāla-yoniṁ vā [chā.u. 5.10.7] iti tatraiva darśanāt |
+
+ramaṇīya-caraṇā ramaṇīya-karmāṇaḥ | bhukta-śiṣṭa-pakva-sukṛtavanta ity arthaḥ | abhyāso’bhyāgantāraḥ abhyāpūrvādaseḥ kvipi rūpam | ha sphuṭam | yad yadā | tadety arthāt | iha punar bhave te ubhaya-śeṣābhyāṁ niviśanti iti smṛteś ca | tasmāt sānuśayo’varohati yāvat sampātam ity ādi vākyaṁ tu phalārpaṇa-pravṛtta-karma-viśeṣa-param ity avirodhaḥ ||8||
+
+rpc: 10.87.50, 11.25.29-31, nārāyaṇopaniṣad 34.
+
+hds: 4.29.27-28.
+
+|| 3.1.9 ||
+
+avarohe prakāra-viśeṣaṁ darśayati—
+
+yathetam anevaṁ ca ||
+
+candrād avarohann anuśāyī yathetam avarohaty anevaṁ ca | yathetaṁ yathā-gatam | aneyvaṁ tad-viparyayeṇa | dhūmākāśayor avarohe’pi saṅkīrtanād yathetam iti pratīyate | rātryādy-asaṅkīrtanād abhrādy-upasaṅkhyānāc cānevaṁ ceti ||9||
+
+rpc: ---
+
+hds: 11.10.26.
+
+|| 3.1.10 ||
+
+caraṇād iti cen na tad-upalakṣaṇārtheti kārṣṇājiniḥ ||
+
+nanu svargāt pracyuto’nuśayād yoniṁ prāpnotīti na yujyate | ramaṇīya-caraṇā ity ādi śrutyā caraṇāt tadāpatty-abhidhānāt | na cānuśaya-caraṇa-śabdayor aikārthyam | yathākārī yathācārī tathā bhavati iti bṛhad-āraṇyake tayor bhinnārthatvokteḥ | karma-śeṣo’nuśayaś caraṇaṁ tv ācāra iti cen nāyaṁ doṣaḥ | yato’nuśayopalakṣaṇārthaiṣā caraṇa-śrutir iti kārṣṇājinir manyate | karmaṇaḥ sarvārtha-hetutayā śāstrārtha-prasiddher iti bhāvaḥ ||10||
+
+rpc: 3.30.32-33
+
+hds: 4.29.74-75, 4.29.78
+
+|| 3.1.11 ||
+
+ānarthakyam iti cen na tad-apekṣatvāt ||
+
+nanu karmaṇaḥ sarvārtha-hetutve vaiphalyam ācārasya tataś ca tad-vidhir vyartha iti cen, na | kutaḥ ? karmaṇo’py ācāra-sāpekṣatvāt | na hi sad-ācāra-vihīnaḥ karmaṇy adhikriyate | sandhyā-hīno’śucir nityam anarhaḥ sarva-karmasu[32] ity ādi smṛteḥ | tathā ca sācārasya karmaṇaḥ phala-hetutvāt tayā karmopalakṣyate iti kārṣṇājiner matam ||11||
+
+rpc: 11.18.42-43, 11.18.45.
+
+hds: 3.31.32
+
+|| 3.1.12 ||
+
+sukṛta-duṣkṛte eveti tu bādariḥ ||
+
+tu-śabdaḥ pūrva-mata-nirāsāya | caraṇa-śabdena sukṛta-duṣkṛta eva vācye iti bādarir manyate | puṇyaṁ karmācaratīty ādau karmaṇi carateḥ prayogāt | mukhye sambhavati lakṣaṇā na yuktā | caraṇam anuṣṭhānaṁ karmeti anarthāntaram | ācāro’pi karma-viśeṣa eva | tathāpi bhedoktiḥ kuru-pāṇḍava-nyāyena | idaṁ sva-matam ity eva-śabdaḥ | tathā ca caraṇa-śabdena karma-viśeṣokteḥ sānuśayo’varohatīti siddham ||12||
+
+rpc: 11.10.22
+
+hds: 3.31.42-43
+
+|| 3.1.13 ||[33]
+
+iṣṭādi-kāriṇaś candraṁ gatvā sānuśayās tasmād avarohantīty uktam | idānīm aniṣṭādi-kāriṇāṁ pāpinām ārohāvarohau parīkṣyete |
+
+asūryā[34] nāma te lokā andhena tamasāvṛtāḥ |
+
+tāṁs te pretyābhigacchanti ye ke cātma-hano janāḥ || [īśo. 3]
+
+itīśāvāsye paṭhyate | agra pāpinaś candra-lokaṁ gacchanty uta yama-lokam iti sandehe pūrva-pakṣaṁ sūtrayati—
+
+aniṣṭādi-kāriṇām api ca śrutam ||
