@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { pull } from './pull.mjs';
 import { checkMarks, splitMarks } from './rules.mjs';
-import { checkText, doneParts, ranges, scan, send, statusText, task } from './work.mjs';
+import { checkText, doneParts, ranges, scan, send, statusText, task, todo } from './work.mjs';
 
 function repo(files) {
   const root = mkdtempSync(join(tmpdir(), 'tr-'));
@@ -91,10 +91,12 @@ test('отправка: с кодом — на сайт; без кода, без
   for (const x of [await send(root, 'a-b', '2', ''), await send(root, 'a-b', '2', 'k', async () => { throw new Error('нет сети'); }), await send(root, 'a-b', '2', 'k', via({ error: 'bad_code', say: 'Устарел.' }))]) assert.match(x.text, /a-b-002\.md[^]*Прислать перевод/);
   assert.equal(splitMarks(readFileSync(join(root, 'a-b-002.md'), 'utf8')).marks.length > 50, true); await assert.rejects(send(root, 'a-b', '3', 'k'), /Нет перевода/); await assert.rejects(send(root, '../x', '1', 'k'), /Нет сочинения/);
 });
-test('принятое куратором кладётся само: чужого имени, лишней части и плохого файла не берём, готовое не трогаем', async () => {
-  const root = repo({ ...TEXT, 'works/a-b/ru/001.md': 'уже есть' }), store = { 1: { w: 'a-b', n: 1, text: 'другое' }, 2: { w: 'a-b', n: 2, text: RU, marks: M(U()), name: 'Анна\n# x', how: 'Модель', orig: 'вторая!' }, 3: { w: 'a-b', n: 9, text: RU }, 4: { w: '../../evil', n: 1, text: RU }, 5: { w: 'a-b', n: 3, text: '<script>' }, 6: { w: 'a-b', n: '3/../x', text: RU } };
-  const get = async (id) => (id ? { ok: true, id, ...store[id] } : { ok: true, items: Object.entries(store).map(([i, x]) => ({ id: Number(i), w: x.w, n: x.n })) });
-  const r = await pull(root, get); assert.deepEqual(r.added, ['Книга: часть 2, с разметкой, оригинал исправлен']); assert.equal(r.skipped.length, 4);
-  const f = readFileSync(join(root, 'works/a-b/ru/002.md'), 'utf8'); assert.match(f, /^# Книга\n\n- Сочинение: a-b\n- Часть: 2 из 3\n- Прислал: Анна # x\n- Чем переведено: Модель\n/); assert.equal(readFileSync(join(root, 'works/a-b/ru/001.md'), 'utf8'), 'уже есть');
-  const s = scan(root); assert.deepEqual(s.errors, []); assert.ok(!s.notes.join().includes('002')); assert.deepEqual((await pull(root, get)).added, []);
+test('присланное кладётся само; непонятное — на разбор; готовое не трогаем, забранное второй раз не берём', async () => {
+  const root = repo({ ...TEXT, 'works/a-b/ru/001.md': '- Проверка: Claude, 29.12.2026\n\nуже есть' }), store = { 1: { w: 'a-b', n: 1, text: 'другое' }, 2: { w: 'a-b', n: 2, text: RU, marks: M(U()), name: 'Анна\n# x', how: 'Модель', orig: 'вторая!' }, 3: { w: 'a-b', n: 9, text: RU }, 4: { w: '../../evil', n: 1, text: RU }, 5: { w: 'a-b', n: 3, text: '<script>' }, 6: { w: 'a-b', n: '3/../x', text: RU }, 7: { w: 'a-b', n: 0, part: 'Стихи 1–5', text: RU, marks: M(U()) } };
+  const get = async (id) => (id ? { ok: true, id, ...store[id] } : { ok: true, items: Object.entries(store).map(([i, x]) => ({ id: Number(i), w: x.w, n: x.n, part: x.part })) });
+  const r = await pull(root, get), at = (f) => readFileSync(join(root, 'works/a-b', f), 'utf8'); assert.equal(r.added.length, 5); assert.ok(r.added.includes('Книга: часть 2, с разметкой, оригинал исправлен')); assert.equal(r.skipped.length, 2);
+  assert.match(at('ru/002.md'), /^# Книга\n\n- Сочинение: a-b\n- Часть: 2 из 3\n- Прислал: Анна # x\n- Чем переведено: Модель\n/); assert.match(at('ru/001.md'), /уже есть/);
+  assert.match(at('inbox/7.md'), /не понять, какая часть[^]*Стихи 1–5[^]*## Разметка/); assert.match(at('inbox/1.md'), /уже есть[^]*другое/);
+  const s = scan(root); assert.deepEqual(s.errors, []); assert.deepEqual(todo(root), { parts: ['works/a-b/ru/002.md'], inbox: ['1', '3', '5', '7'].map((n) => `works/a-b/inbox/${n}.md`) });
+  rmSync(join(root, 'works/a-b/inbox'), { recursive: true }); rmSync(join(root, 'works/a-b/ru/002.md')); assert.deepEqual((await pull(root, get)).added, []);
 });

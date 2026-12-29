@@ -1,4 +1,4 @@
-# Раз в час: забрать с портала переводы, которые принял куратор, проверить и положить в works/. Ключей не нужно.
+# Раз в час: забрать с портала присланные переводы, проверить и положить в works/. Ключей не нужно.
 name: Принятые переводы
 on:
   schedule:
@@ -28,7 +28,7 @@ jobs:
           node scripts/work.mjs status
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- works status.json
+          git add -- works status.json received.json
           node scripts/check-secrets.mjs --no-dist --allow=scripts/secrets-allow.json
           git commit -F .pull-message
           git pull --rebase origin main

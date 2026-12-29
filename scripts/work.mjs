@@ -1,6 +1,7 @@
 // Тексты и переводы: задание для нейросети, проверка файлов, сводка для портала. Без зависимостей.
 //   node scripts/work.mjs task <id> [часть]  — напечатать задание вместе с текстом части (без номера — первая непереведённая; у журнала можно "№ 7")
 //   node scripts/work.mjs check [id]         — проверить все файлы в works/ или одно сочинение
+//   node scripts/work.mjs todo               — что ещё не сверено с оригиналом и что лежит на разбор
 //   node scripts/work.mjs send <id> <часть> [--code КОД] — отправить перевод и разметку на сайт; не вышло — сложить в один файл для человека
 //   node scripts/work.mjs status             — собрать status.json (в main это делает GitHub Actions)
 import { execFileSync } from 'node:child_process';
@@ -74,7 +75,7 @@ export function scan(root) {
         const is = src.issues, last = files(join(at, 'original')).length;
         if (is !== undefined && !(Array.isArray(is) && is.length && is[0]?.[1] === 1 && is.every((x, i) => Array.isArray(x) && typeof x[0] === 'string' && x[0].length <= 80 && Number.isInteger(x[1]) && x[1] <= last && (!i || x[1] > is[i - 1][1])))) e(f, 'issues — номера журнала по порядку: [["№ 1", 1], ["№ 2", 9]], второе число — первая часть номера');
         if (!['typed', 'ocr'].includes(src.kind)) e(f, 'kind — typed (набран) или ocr (распознан со снимков)');
-      } else if (!['ru', 'marks', 'original', 'en'].includes(f)) e(f, 'здесь ждём папки original, en, ru, marks и файлы source.json, work.json');
+      } else if (!['ru', 'marks', 'original', 'en', 'inbox'].includes(f)) e(f, 'здесь ждём папки original, en, ru, marks и файлы source.json, work.json');
     }
     for (const sub of ['original', 'en']) files(join(at, sub)).forEach((f, i) => {
       const p = join(at, sub, f), st = lstatSync(p);
@@ -102,6 +103,8 @@ export function scan(root) {
       for (const b of m.errors) (b.startsWith('места не находятся') && m.marks ? (t) => notes.push(`works/${id}/marks/${f}: ${t}`) : (t) => e(`marks/${f}`, t))(b);
       for (const b of m.notes) notes.push(`works/${id}/marks/${f}: ${b}`);
     }
+    // inbox/<номер>.md — присланное, которое ещё не разобрали (scripts/pull.mjs): внутри может быть что угодно, проверяем только имя
+    for (const f of files(join(at, 'inbox'))) { const st = lstatSync(join(at, 'inbox', f)); if (!st.isFile() || !/^\d{1,12}\.md$/.test(f) || st.size > 2 * MAX) e(`inbox/${f}`, 'сюда кладёт присланное только scripts/pull.mjs'); }
     const done = doneParts(names), total = of || meta.parts || 0, s = STATUSES.includes(meta.status) ? meta.status : 'draft';
     if (of && done.some((n) => n > of)) e('ru', `в оригинале ${of} частей, а в переводе есть ${done.at(-1)}-я`);
     if (!names.length) { if (!of) e('', 'нет ни оригинала, ни перевода'); continue; }
@@ -112,6 +115,15 @@ export function scan(root) {
 }
 export const statusText = ({ works, texts }) => `{"works":${JSON.stringify(works)},\n"texts":${JSON.stringify(texts)}}\n`;
 
+/** Что ждёт сверки: переводы без строки «Проверка:» в шапке и папки inbox. */
+export function todo(root) {
+  const parts = [], inbox = [];
+  for (const id of files(join(root, 'works'))) {
+    for (const f of files(join(root, 'works', id, 'ru'))) if (!/^- Проверка: \S/m.test(read(join(root, 'works', id, 'ru', f)).slice(0, 3000))) parts.push(`works/${id}/ru/${f}`);
+    for (const f of files(join(root, 'works', id, 'inbox'))) inbox.push(`works/${id}/inbox/${f}`);
+  }
+  return { parts, inbox };
+}
 /** Всё готовое по части: перевод, разметка, исправленный оригинал (если его правили). */
 export function gather(root, id, part) {
   const at = join(root, 'works', id), n = Number(part), names = files(join(at, 'ru')).filter((f) => doneParts([f])[0] === n);
@@ -144,6 +156,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (cmd === 'task') { try { console.log(task(root, id, part)); } catch (e) { console.error(e.message); process.exit(1); } }
   else if (cmd === 'send') {
     const c = process.argv.indexOf('--code'); try { const r = await send(root, id, part, c > 0 ? process.argv[c + 1] : ''); console.log(r.text); if (!r.ok) process.exit(1); } catch (e) { console.error(e.message); process.exit(1); }
+  } else if (cmd === 'todo') {
+    const t = todo(root); console.log([`Не сверено: ${t.parts.length}`, ...t.parts, `На разбор: ${t.inbox.length}`, ...t.inbox].join('\n'));
   } else if (cmd === 'check' || cmd === 'status') {
     const r = scan(root); if (cmd === 'check' && id) for (const k of ['errors', 'notes']) r[k] = r[k].filter((t) => t.startsWith(`works/${id}/`) || t.startsWith(`works/${id}:`));
     for (const e of r.errors) console.error('✗ ' + e);
@@ -151,5 +165,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     if (r.errors.length) process.exit(1);
     if (cmd === 'status') writeFileSync(join(root, 'status.json'), statusText(r));
     console.log(`✓ сочинений с текстом: ${Object.keys(r.texts).length}, с переводом: ${Object.keys(r.works).length}`);
-  } else { console.error('node scripts/work.mjs task <id> [часть] | send <id> <часть> --code КОД | check [id] | status'); process.exit(1); }
+  } else { console.error('node scripts/work.mjs task <id> [часть] | send <id> <часть> --code КОД | todo | check [id] | status'); process.exit(1); }
 }
