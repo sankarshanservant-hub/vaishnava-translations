@@ -1,0 +1,35 @@
+# Раз в час: забрать с портала переводы, которые принял куратор, проверить и положить в works/. Ключей не нужно.
+name: Принятые переводы
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: status
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # записать принятые переводы и status.json
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - id: pull
+        run: node scripts/pull.mjs
+      - if: steps.pull.outputs.n != '0'
+        run: |
+          node scripts/work.mjs check
+          node scripts/work.mjs status
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- works status.json
+          node scripts/check-secrets.mjs --no-dist --allow=scripts/secrets-allow.json
+          git commit -F .pull-message
+          git pull --rebase origin main
+          git push origin HEAD:main

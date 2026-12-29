@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { checkText, doneParts, ranges, scan, statusText, task } from './work.mjs';
+import { pull } from './pull.mjs';
+import { checkMarks, splitMarks } from './rules.mjs';
+import { checkText, doneParts, ranges, scan, send, statusText, task } from './work.mjs';
 
 function repo(files) {
   const root = mkdtempSync(join(tmpdir(), 'tr-'));
@@ -64,4 +66,35 @@ test('переведённое не берём, а начатое проверк
 test('шапка перевода: чего нет — подсказка, а не ошибка', () => {
   assert.deepEqual(scan(repo({ 'works/a-b/ru/01.md': '- Сочинение: a-b\n- Чем переведено: x\n- Сверено со снимками: нет\n\nТекст.' })).notes, []);
   const r = scan(repo({ 'works/a-b/ru/01.md': 'Текст.' })); assert.deepEqual(r.errors, []); assert.match(r.notes[0], /Сверено со снимками/);
+});
+const RU = 'Господь дарует прибежище всем, кто обратился к Нему. Преданный видит в беде милость.\n';
+const U = (x = {}) => ({ id: 'u1', title: 'Прибежище', kind: 'мысль', point: 'Господь принимает каждого.', parts: [['Господь дарует прибежище', 'в беде милость']], questions: ['Примет ли меня Бог?', 'К кому идти?'], value: 'A', level: 'начинающий', attribution: 'self', ...x });
+const M = (...u) => JSON.stringify({ arc: 'О прибежище.', units: u });
+test('разметка: к каждой части свой файл; чего нет в списках — ошибка; место не нашлось после правки — подсказка', () => {
+  const at = (f) => scan(repo({ ...TEXT, 'works/a-b/ru/002.md': RU, ...f }));
+  assert.deepEqual(at({ 'works/a-b/marks/002.json': M(U()) }).errors, []); assert.match(at({ 'works/a-b/marks/003.json': M(U()) }).errors.join(), /нет перевода/); assert.match(at({ 'works/a-b/marks/x.json': '{}' }).errors.join(), /001\.json/);
+  assert.match(at({ 'works/a-b/marks/002.json': M(U({ kind: 'сказка', level: '', value: 'S' })) }).errors.join(), /сказка[^]*value[^]*level/); assert.match(at({ 'works/a-b/marks/002.json': '{' }).errors.join(), /JSON/);
+  const r = at({ 'works/a-b/marks/002.json': M(U({ parts: [['этих слов нет', 'совсем']] })) }); assert.deepEqual(r.errors, []); assert.match(r.notes.join(), /не находятся/);
+});
+test('ответ одним файлом: перевод отдельно, разметка отдельно — как бы её ни оформили', () => {
+  const m = M(U()), t = '# Книга\n\n**1.** Стих.\n\n```\nкод\n```';
+  for (const s of [`${t}\n\n## Разметка\n\n\`\`\`json\n${m}\n\`\`\`\n`, `${t}\n\n---\n\n**Разметка**\n${m}`, `${t}\n\n\`\`\`json\n${m}\n\`\`\``, `\`\`\`markdown\n${t}\n\n## Разметка\n${m}\n\`\`\``, `${t}\r\n\r\n### Разметка (JSON)\r\n${m}`]) { const x = splitMarks(s); assert.equal(x.text, t); assert.deepEqual(JSON.parse(x.marks), JSON.parse(m)); }
+  assert.deepEqual(splitMarks('Перевод.\n\n## Разметка поля\n\nКрестьянин мерил поле.'), { text: 'Перевод.\n\n## Разметка поля\n\nКрестьянин мерил поле.', marks: '' });
+  assert.equal(checkMarks(m.replaceAll('"', '”'), RU).found, 1); assert.equal(checkMarks(M(U({ parts: [['ГОСПОДЬ  дарует — прибежище', 'милость']] })), RU).found, 1);
+  const c = checkMarks(M(U({ inside: ['u1', 'u9'], x: 1, quote: 'Такой фразы нет' })), RU); assert.deepEqual(Object.keys(c.marks.units[0]).includes('x'), false); assert.equal(c.marks.units[0].quote, undefined); assert.equal(c.marks.units[0].inside, undefined);
+});
+test('отправка: с кодом — на сайт; без кода, без связи или с устаревшим кодом — один файл для человека', async () => {
+  const root = repo({ ...TEXT, 'works/a-b/ru/002.md': '- Чем переведено: Модель\n\n' + RU, 'works/a-b/marks/002.json': M(U()) }), sent = [];
+  const via = (j) => async (u, o) => { sent.push([u, JSON.parse(o.body)]); return { json: async () => j }; };
+  assert.deepEqual(await send(root, 'a-b', '2', 'k', via({ ok: true, say: 'Принято.' })), { ok: true, text: 'Принято.' }); assert.equal(sent[0][0], 'https://harekrishna.info/api/seva'); assert.deepEqual([sent[0][1].action, sent[0][1].how, JSON.parse(sent[0][1].marks).units.length], ['scripture_submit', 'Модель', 1]);
+  assert.match((await send(root, 'a-b', '2', 'k', via({ error: 'fix', say: 'Не принято.', problems: ['HTML'] }))).text, /Исправь:\n- HTML/);
+  for (const x of [await send(root, 'a-b', '2', ''), await send(root, 'a-b', '2', 'k', async () => { throw new Error('нет сети'); }), await send(root, 'a-b', '2', 'k', via({ error: 'bad_code', say: 'Устарел.' }))]) assert.match(x.text, /a-b-002\.md[^]*Прислать перевод/);
+  assert.equal(splitMarks(readFileSync(join(root, 'a-b-002.md'), 'utf8')).marks.length > 50, true); await assert.rejects(send(root, 'a-b', '3', 'k'), /Нет перевода/); await assert.rejects(send(root, '../x', '1', 'k'), /Нет сочинения/);
+});
+test('принятое куратором кладётся само: чужого имени, лишней части и плохого файла не берём, готовое не трогаем', async () => {
+  const root = repo({ ...TEXT, 'works/a-b/ru/001.md': 'уже есть' }), store = { 1: { w: 'a-b', n: 1, text: 'другое' }, 2: { w: 'a-b', n: 2, text: RU, marks: M(U()), name: 'Анна\n# x', how: 'Модель', orig: 'вторая!' }, 3: { w: 'a-b', n: 9, text: RU }, 4: { w: '../../evil', n: 1, text: RU }, 5: { w: 'a-b', n: 3, text: '<script>' }, 6: { w: 'a-b', n: '3/../x', text: RU } };
+  const get = async (id) => (id ? { ok: true, id, ...store[id] } : { ok: true, items: Object.entries(store).map(([i, x]) => ({ id: Number(i), w: x.w, n: x.n })) });
+  const r = await pull(root, get); assert.deepEqual(r.added, ['Книга: часть 2, с разметкой, оригинал исправлен']); assert.equal(r.skipped.length, 4);
+  const f = readFileSync(join(root, 'works/a-b/ru/002.md'), 'utf8'); assert.match(f, /^# Книга\n\n- Сочинение: a-b\n- Часть: 2 из 3\n- Прислал: Анна # x\n- Чем переведено: Модель\n/); assert.equal(readFileSync(join(root, 'works/a-b/ru/001.md'), 'utf8'), 'уже есть');
+  const s = scan(root); assert.deepEqual(s.errors, []); assert.ok(!s.notes.join().includes('002')); assert.deepEqual((await pull(root, get)).added, []);
 });
