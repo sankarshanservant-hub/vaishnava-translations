@@ -3,8 +3,8 @@
  "where": "archive.org",
  "edition": "1927–1928",
  "kind": "ocr",
- "portions": 154,
- "chars": 1152607,
+ "portions": 148,
+ "chars": 1104657,
  "issues": [
   [
    "№ за июнь 1927",
@@ -12,47 +12,402 @@
   ],
   [
    "№ за июль 1927",
-   20
+   14
   ],
   [
    "№ за август 1927",
-   34
+   28
   ],
   [
    "№ за сентябрь 1927",
-   46
+   40
   ],
   [
    "№ за октябрь 1927",
-   59
+   53
   ],
   [
    "№ за ноябрь 1927",
-   70
+   64
   ],
   [
    "№ за декабрь 1927",
-   83
+   77
   ],
   [
    "№ за январь 1928",
-   95
+   89
   ],
   [
    "№ за февраль 1928",
-   107
+   101
   ],
   [
    "№ за март 1928",
-   118
+   112
   ],
   [
    "№ за апрель 1928",
-   130
+   124
   ],
   [
    "№ за май 1928",
-   142
+   136
   ]
- ]
+ ],
+ "ready": {
+  "parts": "1-7,14-18,28-30,40-41,43-45,53,55-56,64-69,77-82,89,101-106,112-117,124-125,127,136-141",
+  "articles": [
+   [
+    1,
+    1,
+    "Obeisance",
+    "Молитва",
+    "/articles/molitva/"
+   ],
+   [
+    1,
+    2,
+    "Foreword",
+    "Предисловие к журналу ‘The Harmonist’ под редакцией Шрилы Бхактисиддханты Сарасвати Тхакура (на русском и английском языках)",
+    "/articles/predislovie/"
+   ],
+   [
+    2,
+    5,
+    "The Gaudiya Math: Its Message and Activities",
+    "Гаудия Матх, его послание и деятельность",
+    "/articles/gaudiya-math-ego-poslanie-i-deyatelnost/"
+   ],
+   [
+    5,
+    7,
+    "Associated-Counterpart",
+    "Второе «Я» Всевышнего",
+    "/library/zhurnaly/the_harmonist_xxv_01/vtoroe_ya_vsevyshnego/"
+   ],
+   [
+    7,
+    7,
+    "Thakur Haridas (part 1)",
+    "Тхакур Харидас (часть 1)",
+    "/articles/thakur-haridas-chast-1/"
+   ],
+   [
+    7,
+    8,
+    "Sri Kshetra and Alalnath",
+    "Шри Кшетра и Алалнатх",
+    "/library/zhurnaly/the_harmonist_xxv_01/shri_kshetra_i_alalnatkh/"
+   ],
+   [
+    14,
+    14,
+    "Thakur Bhaktivinod (part 1)",
+    "Тхакур Бхактивинод (часть 1)",
+    "/library/zhurnaly/the_harmonist_xxv_02/tkakur_bkaktivinod_chast_1/"
+   ],
+   [
+    14,
+    15,
+    "Religious Views (part 1)",
+    "Урок богословия (часть 1)",
+    "/library/zhurnaly/the_harmonist_xxv_02/urok_bogosloviya_chast_1/"
+   ],
+   [
+    15,
+    16,
+    "Religious Views (part 2)",
+    "Урок богословия (часть 2)",
+    "/articles/urok-bogosloviya-chast-2/"
+   ],
+   [
+    16,
+    16,
+    "The Chaitanya Doctrines",
+    "Учение Чайтаньи",
+    "/library/zhurnaly/the_harmonist_xxv_02/uchenie_chaytani/"
+   ],
+   [
+    16,
+    18,
+    "Khlystism",
+    "Хлыстовство",
+    "/library/zhurnaly/the_harmonist_xxv_02/hlystovstvo/"
+   ],
+   [
+    18,
+    19,
+    "Thakur Haridas (part 2)",
+    "Тхакур Харидас (часть 2)",
+    "/articles/thakur-haridas-chast-2/"
+   ],
+   [
+    28,
+    29,
+    "Vaishnavism and Hinduism",
+    "Вайшнавизм и индуизм",
+    "/library/zhurnaly/the_harmonist_xxv_03/vayshnavizm_i_induizm/"
+   ],
+   [
+    29,
+    30,
+    "An Humble Suggestion",
+    "Смиренное обращение",
+    "/library/zhurnaly/the_harmonist_xxv_03/smirennoe_obrashchenie/"
+   ],
+   [
+    32,
+    32,
+    "Religious Views (part 4)",
+    "Урок богословия (часть 2)",
+    "/library/zhurnaly/the_harmonist_xxv_03/urok_bogosloviya_chast_2/"
+   ],
+   [
+    33,
+    33,
+    "Thakur Haridas (part 3)",
+    "Тхакур Харидас (часть 3)",
+    "/library/zhurnaly/the_harmonist_xxv_03/thakur_haridas_chast_3/"
+   ],
+   [
+    40,
+    40,
+    "A Letter",
+    "Письмо",
+    "/library/zhurnaly/the_harmonist_xxv_04/pismo/"
+   ],
+   [
+    40,
+    40,
+    "Math and Mansion",
+    "Обитель или жилище",
+    "/library/zhurnaly/the_harmonist_xxv_04/obitel_ili_zhilishche/"
+   ],
+   [
+    41,
+    41,
+    "Unalloyed Devotion",
+    "Безраздельная преданность Богу",
+    "/library/zhurnaly/the_harmonist_xxv_04/bezrazdelnaya_predannost_bogu/"
+   ],
+   [
+    43,
+    45,
+    "Thakur Bhaktivinod (part 2)",
+    "Тхакур Бхактивинод (часть 2)",
+    "/articles/thakur-bhaktivinod-chast-2/"
+   ],
+   [
+    45,
+    45,
+    "Thakur Bhaktivinod (part 3)",
+    "Тхакур Бхактивинод (часть 3)",
+    "/articles/thakur-bhaktivinod-chast-3/"
+   ],
+   [
+    53,
+    54,
+    "The Birth of Krishna",
+    "Рождение Кришны",
+    "/articles/rozhdenie-krishny/"
+   ],
+   [
+    54,
+    55,
+    "Thakur Haridas (part 4)",
+    "Тхакур Харидас (часть 4)",
+    "/library/zhurnaly/the_harmonist_xxv_05/thakur_haridas_chast_4/"
+   ],
+   [
+    56,
+    57,
+    "The Holy Name (part 1)",
+    "Святое Имя Господа (часть 1)",
+    "/library/zhurnaly/the_harmonist_xxv_05/svyatoe_imya_gospoda_chast_1/"
+   ],
+   [
+    64,
+    67,
+    "The Way to God Realization",
+    "Путь богопознания",
+    "/library/zhurnaly/the_harmonist_xxv_06/put_bogopoznaniya/"
+   ],
+   [
+    67,
+    69,
+    "The Holy Name",
+    "Святое Имя Господа (часть 2)",
+    "/library/zhurnaly/the_harmonist_xxv_06/svyatoe_imya_gospoda_chast_2/"
+   ],
+   [
+    69,
+    70,
+    "Thakur Haridas (part 5)",
+    "Тхакур Харидас (часть 5)",
+    "/library/zhurnaly/the_harmonist_xxv_06/thakur_haridas_chast_5/"
+   ],
+   [
+    77,
+    80,
+    "Philanthropism",
+    "Пракрита-сахаджия-вада",
+    "/library/zhurnaly/the_harmonist_xxv_07/prakrita_sahadzhiya_vada/"
+   ],
+   [
+    80,
+    82,
+    "Humbler than a Blade of Grass (part 1)",
+    "Смиреннее придорожной травинки",
+    "/library/zhurnaly/the_harmonist_xxv_07/smirennee_pridorozhnoy_travinki/"
+   ],
+   [
+    82,
+    83,
+    "Thakur Haridas (part 6)",
+    "Тхакур Харидас (часть 6)",
+    "/articles/thakur-haridas-chast-6/"
+   ],
+   [
+    89,
+    90,
+    "Lip and Life",
+    "Слова и жизнь",
+    "/library/zhurnaly/the_harmonist_xxv_08/slova_i_zhizn/"
+   ],
+   [
+    90,
+    91,
+    "Worship and Service",
+    "Поклонение и служение",
+    "/library/zhurnaly/the_harmonist_xxv_08/poklonenie_i_sluzhenie/"
+   ],
+   [
+    91,
+    92,
+    "Thakur Haridas (part 7)",
+    "Тхакур Харидас (часть 7)",
+    "/articles/thakur-haridas-chast-7/"
+   ],
+   [
+    101,
+    102,
+    "Shree Krishna Chaitanya and How to Attain Him (part 1)",
+    "Шри Кришна Чайтанья и как Его достичь (часть 1)",
+    "/articles/shri-krishna-chaitanya-i-kak-ego-dostich-chast-1/"
+   ],
+   [
+    102,
+    102,
+    "Shree Krishna Chaitanya and How to Attain Him (part 2)",
+    "Шри Кришна Чайтанья и как Его достичь",
+    "/library/zhurnaly/the_harmonist_xxv_09/shri_krishna_chaytanya_i_kak_ego_dostich/"
+   ],
+   [
+    102,
+    103,
+    "Shree Krishna Chaitanya and How to Attain Him (part 3)",
+    "Шри Кришна Чайтанья и как Его достичь (часть 3)",
+    "/articles/shri-krishna-chaitanya-i-kak-ego-dostich-chast-3/"
+   ],
+   [
+    103,
+    106,
+    "Offering for the Worship of Shri Shri Vyasadeva (part 1)",
+    "Поклонение Шри Шри Вьясадеву (часть 1)",
+    "/articles/poklonenie-shri-shri-vyasadevu-chast-1/"
+   ],
+   [
+    106,
+    106,
+    "Thakur Haridas (part 8)",
+    "Тхакур Харидас (в Нилачале) (часть 8)",
+    "/articles/thakur-haridas-v-nilachale-chast-8/"
+   ],
+   [
+    112,
+    114,
+    "Transmigration of Souls",
+    "Переселение душ",
+    "/library/zhurnaly/the_harmonist_xxv_10/pereselenie_dush/"
+   ],
+   [
+    114,
+    116,
+    "Offering for the Worship of Shri Shri Vyasadeva (part 2)",
+    "Поклонение Шри Шри Вьясадеву (часть 2)",
+    "/library/zhurnaly/the_harmonist_xxv_10/poklonenie_shri_shri_vyasadevu_chast_2/"
+   ],
+   [
+    116,
+    117,
+    "The Special Characteristics of the Acharyya (part 1)",
+    "Особые качества Ачарьи (часть 1)",
+    "/library/zhurnaly/the_harmonist_xxv_10/osobye_kachestva_achari_chast_1/"
+   ],
+   [
+    118,
+    118,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 1)",
+    "Всевышний Шри Кришна Чайтанья (часть 1)",
+    "/library/zhurnaly/the_harmonist_xxv_10/vsevyshniy_shri_krishna_chaytanya_chast_1/"
+   ],
+   [
+    124,
+    124,
+    "Shree Radhica",
+    "Шри Радхика",
+    "/library/zhurnaly/the_harmonist_xxv_11/shri_radhika/"
+   ],
+   [
+    124,
+    126,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 2)",
+    "Всевышний Шри Кришна Чайтанья (часть 2)",
+    "/library/zhurnaly/the_harmonist_xxv_11/vsevyshniy_shri_krishna_chaytanya_chast_2/"
+   ],
+   [
+    126,
+    128,
+    "Thakur Haridas (part 9)",
+    "Тхакур Харидас (часть 9, заключительная)",
+    "/library/zhurnaly/the_harmonist_xxv_11/thakur_haridas_chast_9_zaklyuchitelnaya/"
+   ],
+   [
+    129,
+    129,
+    "To Love God",
+    "Возлюбить Бога",
+    "/library/zhurnaly/the_harmonist_xxv_11/vozlyubit_boga/"
+   ],
+   [
+    136,
+    138,
+    "Idolatry",
+    "Идолопоклонство",
+    "/library/zhurnaly/the_harmonist_xxv_12/idolopoklonstvo/"
+   ],
+   [
+    138,
+    139,
+    "Idolatry (part 3)",
+    "Идолопоклонство (часть 3)",
+    "/articles/idolopoklonstvo-chast-3/"
+   ],
+   [
+    139,
+    141,
+    "Idolatry (part 4)",
+    "Идолопоклонство (часть 4)",
+    "/articles/idolopoklonstvo-chast-4/"
+   ],
+   [
+    141,
+    142,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 3)",
+    "Всевышний Шри Кришна Чайтанья (часть 3)",
+    "/library/zhurnaly/the_harmonist_xxv_12/vsevyshniy_shri_krishna_chaytanya_chast_3/"
+   ]
+  ]
+ }
 }

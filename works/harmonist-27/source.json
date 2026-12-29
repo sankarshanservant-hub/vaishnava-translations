@@ -3,8 +3,8 @@
  "where": "archive.org",
  "edition": "1929–1930",
  "kind": "ocr",
- "portions": 170,
- "chars": 1280034,
+ "portions": 164,
+ "chars": 1234858,
  "issues": [
   [
    "№ за июнь 1929",
@@ -12,47 +12,451 @@
   ],
   [
    "№ за июль 1929",
-   20
+   14
   ],
   [
    "№ за август 1929",
-   34
+   28
   ],
   [
    "№ за сентябрь 1929",
-   47
+   41
   ],
   [
    "№ за октябрь 1929",
-   61
+   55
   ],
   [
    "№ за ноябрь 1929",
-   74
+   68
   ],
   [
    "№ за декабрь 1929",
-   87
+   81
   ],
   [
    "№ за январь 1930",
-   101
+   95
   ],
   [
    "№ за февраль 1930",
-   115
+   109
   ],
   [
    "№ за март 1930",
-   130
+   124
   ],
   [
    "№ за апрель 1930",
-   145
+   139
   ],
   [
    "№ за май 1930",
-   158
+   152
   ]
- ]
+ ],
+ "ready": {
+  "parts": "3-10,15-23,28-37,42-51,55-62,71-77,82-84,97-103,111-119,142-147",
+  "articles": [
+   [
+    2,
+    3,
+    "How to Knock",
+    "Стучите, и отворят вам",
+    "/articles/stuchite-i-otvoryat-vam/"
+   ],
+   [
+    4,
+    5,
+    "Sree Raghunath Das Goswami (part 1)",
+    "Шри Рагхунатх Дас Госвами (часть 1)",
+    "/articles/shri-raghunath-das-gosvami-chast-1/"
+   ],
+   [
+    5,
+    5,
+    "Doctrines of Sri Chaitanya (part 1)",
+    "Учение Шри Чайтаньи (часть 1)",
+    "/articles/uchenie-shri-chaitani-chast-1/"
+   ],
+   [
+    5,
+    6,
+    "Views on Creation",
+    "Творение мира",
+    "/articles/tvorenie-mira/"
+   ],
+   [
+    6,
+    7,
+    "The Author of Sri Chaitanya-Charitamrita (part 1)",
+    "Автор „Шри Чайтанья-чаритамриты“ (часть 1)",
+    "/articles/avtor-shri-chaitanya-charitamrity-chast-1/"
+   ],
+   [
+    7,
+    9,
+    "Teaching Method of Sri Chaitanya",
+    "Метод проповеди Шри Чайтаньи",
+    "/articles/metod-propovedi-shri-chaitani/"
+   ],
+   [
+    9,
+    10,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 12)",
+    "Всевышний Шри Кришна Чайтанья (часть 12)",
+    "/articles/vsevyshnii-shri-krishna-chaitanya-chast-12/"
+   ],
+   [
+    14,
+    16,
+    "Para-Brahma & Maya",
+    "Пара-Брахма и Майя",
+    "/articles/para-brahma-i-maiya/"
+   ],
+   [
+    16,
+    17,
+    "De Lai De Ram",
+    "О Рама, дай мне",
+    "/articles/o-rama-dai-mne/"
+   ],
+   [
+    17,
+    17,
+    "The Author of Sri Chaitanya-Charitamrita (part 2)",
+    "Автор „Шри Чайтанья-чаритамриты“ (часть 2)",
+    "/articles/avtor-shri-chaitanya-charitamrity-chast-2/"
+   ],
+   [
+    18,
+    21,
+    "Do Good to Others",
+    "Делать добро другим",
+    "/articles/delat-dobro-drugim/"
+   ],
+   [
+    21,
+    22,
+    "Sree Raghunath Das Goswami (part 2)",
+    "Шри Рагхунатх Дас Госвами (часть 2)",
+    "/articles/shri-raghunath-das-gosvami-chast-2/"
+   ],
+   [
+    22,
+    23,
+    "Be Kind and Serve Vaishnavas (part 1)",
+    "Проявляй доброту и служи вайшнавам (часть 1)",
+    "/articles/proyavlyai-dobrotu-i-sluzhi-vaishnavam-chast-1/"
+   ],
+   [
+    28,
+    29,
+    "Thakur Bhaktivinode",
+    "Тхакур Бхактивинод",
+    "/articles/thakur-bhaktivinod/"
+   ],
+   [
+    29,
+    31,
+    "The Divine Message of Love",
+    "Божественное послание любви",
+    "/articles/bozhestvennoe-poslanie-lyubvi/"
+   ],
+   [
+    31,
+    32,
+    "Sri Sri Adwaitacharyya",
+    "Шри Шри Адвайта Ачарья",
+    "/articles/shri-shri-advaita-acharya/"
+   ],
+   [
+    33,
+    34,
+    "Doctrines of Sri Chaitanya (part 2)",
+    "Учение Шри Чайтаньи (часть 2)",
+    "/articles/uchenie-shri-chaitani-chast-2/"
+   ],
+   [
+    34,
+    36,
+    "Swayambhoo",
+    "Сваямбху",
+    "/articles/svayambhu/"
+   ],
+   [
+    36,
+    37,
+    "The Author of Sri Chaitanya-Charitamrita (part 3)",
+    "Автор „Шри Чайтанья-чаритамриты“ (часть 3)",
+    "/articles/avtor-shri-chaitanya-charitamrity-chast-3/"
+   ],
+   [
+    37,
+    38,
+    "The Duties of a Householder-Devotee (part 1)",
+    "Обязанности преданных-домохозяев (часть 1)",
+    "/articles/obyazannosti-predannyh-domohozyaev-chast-1/"
+   ],
+   [
+    41,
+    43,
+    "Sridham Mayapur (part 1)",
+    "Шридхам Майяпур (часть 1)",
+    "/articles/shridham-maiyapur-chast-1/"
+   ],
+   [
+    43,
+    44,
+    "The World-Peace",
+    "Мир во всем мире",
+    "/articles/mir-vo-vsem-mire/"
+   ],
+   [
+    44,
+    45,
+    "Narada",
+    "Нарада",
+    "/articles/narada/"
+   ],
+   [
+    45,
+    47,
+    "Be Kind and Serve Vaishnavas (part 2)",
+    "Проявляй доброту и служи вайшнавам (часть 2)",
+    "/articles/proyavlyai-dobrotu-i-sluzhi-vaishnavam-chast-2/"
+   ],
+   [
+    47,
+    48,
+    "Jivas Enthralled and Emancipated",
+    "Порабощенные и освобожденные дживы",
+    "/articles/poraboshennye-i-osvobozhdennye-jivy/"
+   ],
+   [
+    48,
+    50,
+    "Ambarish and Durbasa",
+    "Амбариш и Дурваса",
+    "/articles/ambarish-i-durvasa/"
+   ],
+   [
+    50,
+    51,
+    "The Duties of a Householder-Devotee (part 2)",
+    "Обязанности преданных-домохозяев (часть 2)",
+    "/articles/obyazannosti-predannyh-domohozyaev-chast-2/"
+   ],
+   [
+    51,
+    51,
+    "Matters of Moment",
+    "Важное дело",
+    "/articles/vazhnoe-delo/"
+   ],
+   [
+    55,
+    56,
+    "The Spirit of Yajna",
+    "Дух жертвоприношения",
+    "/articles/dukh-zhertvoprinosheniya-harmonist/"
+   ],
+   [
+    56,
+    57,
+    "Sridham Mayapur (part 2)",
+    "Шридхам Майяпур (часть 2)",
+    "/articles/shridkham-mayyapur-2-harmonist/"
+   ],
+   [
+    57,
+    58,
+    "Daily Life",
+    "Повседневная жизнь",
+    "/articles/povsednevnaya-zhizn-harmonist/"
+   ],
+   [
+    58,
+    59,
+    "Sambhu",
+    "Шамбху",
+    "/articles/shambkhu-harmonist/"
+   ],
+   [
+    59,
+    60,
+    "Esoteric Exposition of a Christian Text",
+    "Глубинное понимание христианского изречения",
+    "/articles/glubinnoe-ponimanie-khristianskogo-izrecheniya-harmonist/"
+   ],
+   [
+    61,
+    62,
+    "Rshabha Deva",
+    "Ришабхадев",
+    "/articles/rishabkhadev-harmonist/"
+   ],
+   [
+    63,
+    63,
+    "The Author of Sri Chaitanya-Charitamrita (part 4)",
+    "Автор „Шри Чайтанья-чаритамриты“ (часть 4)",
+    "/articles/avtor-shri-chaitanya-charitamrity-chast-4/"
+   ],
+   [
+    70,
+    71,
+    "Autobiography of Kali",
+    "Автобиография Кали",
+    "/articles/avtobiografiya-kali-harmonist/"
+   ],
+   [
+    71,
+    73,
+    "Sridham Mayapur (part 3)",
+    "Шридхам Майяпур (часть 3)",
+    "/articles/shridkham-mayyapur-chast-3/"
+   ],
+   [
+    73,
+    74,
+    "Doctrines of Sri Chaitanya (part 3)",
+    "Учение Шри Чайтаньи (часть 3)",
+    "/articles/uchenie-shri-chaytani-chast-3/"
+   ],
+   [
+    74,
+    75,
+    "Sree Raghunath Das Goswami (part 3)",
+    "Шри Рагхунатх Дас Госвами (часть 3)",
+    "/articles/shri-ragkhunatkh-das-gosvami-chast-3/"
+   ],
+   [
+    75,
+    77,
+    "Be Kind and Serve Vaishnavas (part 2)",
+    "Проявляй доброту и служи вайшнавам (часть 3)",
+    "/articles/proyavlyay-dobrotu-i-sluzhi-vayshnavam-chast-3/"
+   ],
+   [
+    81,
+    84,
+    "Sridham Mayapur (part 4)",
+    "Шридхам Майяпур (часть 4)",
+    "/articles/shridkham-mayyapur-chast-4/"
+   ],
+   [
+    84,
+    85,
+    "The Service of the Transcendental Preceptor (part 1)",
+    "Служение трансцендентному учителю (часть 1)",
+    "/articles/sluzhenie-transtsendentnomu-uchitelyu-chast-1/"
+   ],
+   [
+    91,
+    92,
+    "Doctrines of Sri Chaitanya (part 4)",
+    "Учение Шри Чайтаньи (часть 4)",
+    "/articles/uchenie-shri-chaytani-chast-4/"
+   ],
+   [
+    96,
+    102,
+    "Defensive Bulwarks against Aspersions (part 2)",
+    "Развенчивание мифов о вайшнавах (часть 2)",
+    "/articles/razvenchivanie-mifov-o-vayshnavakh-chast-2/"
+   ],
+   [
+    102,
+    103,
+    "Ways of the World",
+    "Пути этого мира",
+    "/articles/puti-etogo-mira/"
+   ],
+   [
+    104,
+    105,
+    "The Author of Sri Chaitanya-Charitamrita (part 5)",
+    "Автор „Шри Чайтанья-чаритамриты“ (часть 5)",
+    "/articles/avtor-shri-chaytanya-charitamrity-chast-5/"
+   ],
+   [
+    109,
+    109,
+    "Worship of Sri Vyasadeva",
+    "Поклонение Шри Вьясадеву в Шри Чайтанья Матхе",
+    "/articles/poklonenie-shri-vyasadevu-v-shri-chaytanya-matkhe/"
+   ],
+   [
+    110,
+    111,
+    "Kumara",
+    "Кумар (один из четырех знаменитых мальчиков-святых)",
+    "/articles/kumar-odin-iz-chetyrekh-znamenitykh-malchikov-svyatykh/"
+   ],
+   [
+    111,
+    112,
+    "The Service of the Transcendental Preceptor (part 2)",
+    "Служение трансцендентному учителю (часть 2)",
+    "/articles/sluzhenie-transtsendentnomu-uchitelyu-chast-2/"
+   ],
+   [
+    113,
+    114,
+    "Sree Raghunath Das Goswami (part 4)",
+    "Шри Рагхунатх Дас Госвами (часть 4)",
+    "/articles/shri-ragkhunatkh-das-gosvami-chast-4/"
+   ],
+   [
+    114,
+    118,
+    "Sri Vyas-Puja Homage (part 1)",
+    "Подношение на Шри Вьяса-пуджу (часть 1)",
+    "/articles/podnoshenie-na-sri-vyasa-puju-1/"
+   ],
+   [
+    119,
+    120,
+    "The Author of Sri Chaitanya-Charitamrita (part 6)",
+    "Автор „Шри Чайтанья-чаритамриты“ (часть 6)",
+    "/articles/avtor-shri-chaytanya-charitamrity-chast-6/"
+   ],
+   [
+    124,
+    124,
+    "The Advent of Sree Chaitanya",
+    "Явление Шри Чайтаньи",
+    "/articles/yavlenie-shri-chaytani/"
+   ],
+   [
+    134,
+    134,
+    "The Author of Sri Chaitanya-Charitamrita (part 7)",
+    "Автор „Шри Чайтанья-чаритамриты“ (часть 7)",
+    "/articles/avtor-shri-chaytanya-charitamrity-chast-7/"
+   ],
+   [
+    141,
+    143,
+    "Be Kind and Serve Vaishnavas (part 4)",
+    "Проявляй доброту и служи вайшнавам (часть 4)",
+    "/articles/proyavlyay-dobrotu-i-sluzhi-vayshnavam-chast-4/"
+   ],
+   [
+    143,
+    146,
+    "Enlighteners Regarding Aspersions (part 3)",
+    "Развенчивание мифов о вайшнавах (часть 3)",
+    "/articles/razvenchivanie-mifov-o-vayshnavakh-3/"
+   ],
+   [
+    146,
+    148,
+    "Sri Krishna Tattwa",
+    "Шри Кришна-таттва",
+    "/articles/shri-krishna-tattva/"
+   ]
+  ]
+ }
 }

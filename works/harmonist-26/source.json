@@ -3,8 +3,8 @@
  "where": "archive.org",
  "edition": "1928–1929",
  "kind": "ocr",
- "portions": 148,
- "chars": 1105019,
+ "portions": 142,
+ "chars": 1059497,
  "issues": [
   [
    "№ за июнь 1928",
@@ -12,47 +12,381 @@
   ],
   [
    "№ за июль 1928",
-   18
+   12
   ],
   [
    "№ за август 1928",
-   30
+   24
   ],
   [
    "№ за сентябрь 1928",
-   42
+   36
   ],
   [
    "№ за октябрь 1928",
-   54
+   48
   ],
   [
    "№ за ноябрь 1928",
-   66
+   60
   ],
   [
    "№ за декабрь 1928",
-   79
+   73
   ],
   [
    "№ за январь 1929",
-   91
+   85
   ],
   [
    "№ за февраль 1929",
-   102
+   96
   ],
   [
    "№ за март 1929",
-   113
+   107
   ],
   [
    "№ за апрель 1929",
-   125
+   119
   ],
   [
    "№ за май 1929",
-   136
+   130
   ]
- ]
+ ],
+ "ready": {
+  "parts": "2,5-6,12-14,16-18,25,43-44,48-50,62-65,73-76,88,97-101,107-112,119-123,130-132",
+  "articles": [
+   [
+    1,
+    3,
+    "Thakur Bhaktivinode",
+    "Бхактивинод Тхакур",
+    "/library/zhurnaly/the_harmonist_xxvi_01/bhaktivinod_thakur/"
+   ],
+   [
+    5,
+    6,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 4)",
+    "Всевышний Шри Кришна Чайтанья (часть 4)",
+    "/library/zhurnaly/the_harmonist_xxvi_01/vsevyshniy_shri_krishna_chaytanya_chast_4/"
+   ],
+   [
+    6,
+    7,
+    "The Special Characteristics of the Acharyya (part 2)",
+    "Особые качества Ачарьи (часть 2)",
+    "/library/zhurnaly/the_harmonist_xxvi_01/osobye_kachestva_achari_chast_2/"
+   ],
+   [
+    12,
+    15,
+    "The Temple of Jagannath at Puri",
+    "Храм Господа Джаганнатха в Пури",
+    "/library/zhurnaly/the_harmonist_xxvi_02/hram_gospoda_dzhagannatha_v_puri/"
+   ],
+   [
+    15,
+    16,
+    "A Lecture in Brindaban",
+    "Лекция во Вриндаване",
+    "/articles/lekciya-vo-vrindavane/"
+   ],
+   [
+    16,
+    18,
+    "The Special Characteristics of the Acharyya (part 3)",
+    "Особые качества Ачарьи (часть 3)",
+    "/library/zhurnaly/the_harmonist_xxvi_02/osobye_kachestva_achari_chast_3/"
+   ],
+   [
+    18,
+    19,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 5)",
+    "Всевышний Шри Кришна Чайтанья (часть 5)",
+    "/articles/vsevyshnii-shri-krishna-chaitanya-chast-5/"
+   ],
+   [
+    24,
+    26,
+    "The Word of the Amnaya",
+    "Понятие «амная» как единственное основополагающее доказательство",
+    "/library/zhurnaly/the_harmonist_xxvi_03/ponyatie_amnaya_kak_edinstvennoe_osnovopolagayushchee_dokazatelstvo/"
+   ],
+   [
+    30,
+    30,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 6)",
+    "Всевышний Шри Кришна Чайтанья (часть 6)",
+    "/library/zhurnaly/the_harmonist_xxvi_03/vsevyshniy_shri_krishna_chaytanya_chast_6/"
+   ],
+   [
+    31,
+    31,
+    "Who is a brahmana?",
+    "Кто такой брахман?",
+    "/library/zhurnaly/the_harmonist_xxvi_03/kto_takoy_brahman/"
+   ],
+   [
+    38,
+    39,
+    "The Gift of Shri Chaitanya",
+    "Дар Шри Чайтаньи",
+    "/library/zhurnaly/the_harmonist_xxvi_04/dar_shri_chaytani/"
+   ],
+   [
+    42,
+    44,
+    "Shri Krishna-Chaitanya",
+    "Шри Кришна Чайтанья — это сам Всевышний",
+    "/library/zhurnaly/the_harmonist_xxvi_04/shri_krishna_chaytanya_eto_sam_vsevyshniy/"
+   ],
+   [
+    44,
+    45,
+    "The Special Characteristics of the Acharyya (part 5)",
+    "Особые качества Ачарьи (часть 5)",
+    "/library/zhurnaly/the_harmonist_xxvi_04/osobye_kachestva_achari_chast_5/"
+   ],
+   [
+    48,
+    49,
+    "Monotheism",
+    "Монотеизм",
+    "/library/zhurnaly/the_harmonist_xxvi_05/monoteizm/"
+   ],
+   [
+    49,
+    50,
+    "Shri Krishna is the Ultimate Principle",
+    "Шри Кришна как высочайшая истина (пара-таттва)",
+    "/library/zhurnaly/the_harmonist_xxvi_05/shri_krishna_kak_vysochayshaya_istina_para_tattva/"
+   ],
+   [
+    54,
+    55,
+    "The Special Characteristics of the Acharyya (part 6)",
+    "Особые качества Ачарьи (часть 6)",
+    "/library/zhurnaly/the_harmonist_xxvi_05/osobye_kachestva_achari_chast_6/"
+   ],
+   [
+    61,
+    62,
+    "The Erotic Principle and Unalloyed Devotion (part 1)",
+    "Эротический принцип и безраздельная преданность Богу (часть 1)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-1/"
+   ],
+   [
+    61,
+    62,
+    "The Erotic Principle and Unalloyed Devotion (part 2)",
+    "Эротический принцип и безраздельная преданность Богу (часть 2)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-2/"
+   ],
+   [
+    63,
+    63,
+    "The Erotic Principle and Unalloyed Devotion (part 3)",
+    "Эротический принцип и безраздельная преданность Богу (часть 3)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-3/"
+   ],
+   [
+    63,
+    63,
+    "The Erotic Principle and Unalloyed Devotion (part 4)",
+    "Эротический принцип и безраздельная преданность Богу (часть 4)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-4/"
+   ],
+   [
+    63,
+    64,
+    "The Erotic Principle and Unalloyed Devotion (part 5)",
+    "Эротический принцип и безраздельная преданность Богу (часть 5)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-5/"
+   ],
+   [
+    64,
+    64,
+    "The Erotic Principle and Unalloyed Devotion (part 6)",
+    "Эротический принцип и безраздельная преданность Богу (часть 6)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-6/"
+   ],
+   [
+    64,
+    64,
+    "The Erotic Principle and Unalloyed Devotion (part 7)",
+    "Эротический принцип и безраздельная преданность Богу (часть 7)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-7/"
+   ],
+   [
+    65,
+    65,
+    "The Erotic Principle and Unalloyed Devotion (part 8)",
+    "Эротический принцип и безраздельная преданность Богу (часть 8)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-8/"
+   ],
+   [
+    65,
+    66,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 7)",
+    "Всевышний Шри Кришна Чайтанья (часть 7)",
+    "/articles/vsevyshnii-shri-krishna-chaitanya-chast-7/"
+   ],
+   [
+    73,
+    75,
+    "Initiation into Spiritual Life",
+    "Посвящение в духовную жизнь",
+    "/library/zhurnaly/the_harmonist_xxvi_07/posvyashchenie_v_duhovnuyu_zhizn/"
+   ],
+   [
+    75,
+    75,
+    "The Erotic Principle and Unalloyed Devotion (part 10)",
+    "Эротический принцип и безраздельная преданность Богу (часть 10)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-10/"
+   ],
+   [
+    75,
+    75,
+    "The Erotic Principle and Unalloyed Devotion (part 9)",
+    "Эротический принцип и безраздельная преданность Богу (часть 9)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-9/"
+   ],
+   [
+    75,
+    76,
+    "The Erotic Principle and Unalloyed Devotion (part 11)",
+    "Эротический принцип и безраздельная преданность Богу (часть 11)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-11/"
+   ],
+   [
+    76,
+    76,
+    "The Erotic Principle and Unalloyed Devotion (part 12)",
+    "Эротический принцип и безраздельная преданность Богу (часть 12)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-12/"
+   ],
+   [
+    76,
+    76,
+    "The Erotic Principle and Unalloyed Devotion (part 13)",
+    "Эротический принцип и безраздельная преданность Богу (часть 13)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-13/"
+   ],
+   [
+    77,
+    77,
+    "The Erotic Principle and Unalloyed Devotion (part 14)",
+    "Эротический принцип и безраздельная преданность Богу (часть 14)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-14/"
+   ],
+   [
+    77,
+    77,
+    "The Erotic Principle and Unalloyed Devotion (part 15)",
+    "Эротический принцип и безраздельная преданность Богу (часть 15)",
+    "/articles/eroticheskii-princip-i-bezrazdelnaya-predannost-bogu-chast-15/"
+   ],
+   [
+    87,
+    88,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 8)",
+    "Всевышний Шри Кришна Чайтанья (часть 8)",
+    "/library/zhurnaly/the_harmonist_xxvi_08/vsevyshniy_shri_krishna_chaytanya_chast_8/"
+   ],
+   [
+    96,
+    98,
+    "The Real Acharyya and Our Duty",
+    "Истинный Ачарья и наш долг",
+    "/articles/istinnyi-acharya-i-nash-dolg/"
+   ],
+   [
+    98,
+    100,
+    "Vaishnava and Vaishnavism",
+    "Вайшнав и вайшнавизм",
+    "/articles/vaishnav-i-vaishnavizm/"
+   ],
+   [
+    100,
+    101,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 9)",
+    "Всевышний Шри Кришна Чайтанья (часть 9)",
+    "/articles/vsevyshnii-shri-krishna-chaitanya-chast-9/"
+   ],
+   [
+    107,
+    109,
+    "The 443rd Advent Anniversary",
+    "443 годовщина со дня явления Шри Кришны Чайтаньи",
+    "/articles/443-godovshina-so-dnya-yavleniya-shri-krishny-chaitani/"
+   ],
+   [
+    109,
+    111,
+    "Vaishnavism & Civilization (part 1)",
+    "Вайшнавизм и цивилизация (часть 1)",
+    "/articles/vaishnavizm-i-civilizaciya-chast-1/"
+   ],
+   [
+    111,
+    112,
+    "The Mahaprasad or ‘the Great Favour’ (part 1)",
+    "Маха-прасад, или Величайшая милость (часть 1)",
+    "/articles/maha-prasad-ili-velichaishaya-milost-chast-1/"
+   ],
+   [
+    112,
+    113,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 10)",
+    "Всевышний Шри Кришна Чайтанья (часть 10)",
+    "/articles/vsevyshnii-shri-krishna-chaitanya-chast-10/"
+   ],
+   [
+    119,
+    120,
+    "Humbler than a Blade of Grass (part 2)",
+    "Смиреннее придорожной травинки (часть 2)",
+    "/articles/smirennee-pridorozhnoi-travinki-chast-2/"
+   ],
+   [
+    121,
+    122,
+    "Vaishnavism & Civilization (part 2)",
+    "Вайшнавизм и цивилизация (часть 2)",
+    "/articles/vaishnavizm-i-civilizaciya-chast-2/"
+   ],
+   [
+    122,
+    124,
+    "The Mahaprasad or ‘the Great Favour’ (part 2)",
+    "Маха-прасад, или Величайшая милость (часть 2)",
+    "/articles/maha-prasad-ili-velichaishaya-milost-chast-2/"
+   ],
+   [
+    124,
+    124,
+    "The Supreme Lord Shri Krishna-Chaitanya (part 11)",
+    "Всевышний Шри Кришна Чайтанья (часть 11)",
+    "/articles/vsevyshnii-shri-krishna-chaitanya-chast-11/"
+   ],
+   [
+    130,
+    131,
+    "The Secret of Long Life",
+    "Секрет долгой жизни",
+    "/articles/sekret-dolgoi-zhizni/"
+   ],
+   [
+    131,
+    133,
+    "The Principle of Vaishnavism",
+    "Принцип вайшнавизма",
+    "/articles/princip-vaishnavizma/"
+   ]
+  ]
+ }
 }

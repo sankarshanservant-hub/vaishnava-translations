@@ -5,11 +5,11 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { pull, withHead } from './pull.mjs';
 import { checkMarks, splitMarks } from './rules.mjs';
-import { checkText, doneParts, ranges, scan, send, statusText, task, todo } from './work.mjs';
+import { checkText, doneParts, ranges, scan, send, statusText, task, todo, unranges } from './work.mjs';
 
 function repo(files) {
   const root = mkdtempSync(join(tmpdir(), 'tr-'));
-  const all = { 'catalog.json': JSON.stringify({ works: [{ id: 'a-b', title: 'Книга', author: 'Автор', lang: 'санскрит', originals: [{ url: 'https://x.org/1', where: 'скан' }] }] }), 'TASK.md': '{{title}} {{id}} {{part}}\n{{text}}', 'works/README.md': 'x', ...files };
+  const all = { 'catalog.json': JSON.stringify({ works: [{ id: 'a-b', title: 'Книга', author: 'Автор', lang: 'санскрит', originals: [{ url: 'https://x.org/1', where: 'скан' }] }] }), 'TASK.md': '{{title}} {{id}} {{part}}{{ready}}\n{{text}}', 'works/README.md': 'x', ...files };
   for (const [p, t] of Object.entries(all)) { mkdirSync(dirname(join(root, p)), { recursive: true }); writeFileSync(join(root, p), t); }
   return root;
 }
@@ -103,4 +103,14 @@ test('присланное кладётся само; непонятное — �
   assert.match(at('inbox/7.md'), /не понять, какая часть[^]*Стихи 1–5[^]*## Разметка/); assert.match(at('inbox/1.md'), /уже есть[^]*другое/);
   const s = scan(root); assert.deepEqual(s.errors, []); assert.deepEqual(todo(root), { parts: ['works/a-b/ru/002.md'], inbox: ['1', '3', '5', '7'].map((n) => `works/a-b/inbox/${n}.md`) });
   rmSync(join(root, 'works/a-b/inbox'), { recursive: true }); rmSync(join(root, 'works/a-b/ru/002.md')); assert.deepEqual((await pull(root, get)).added, []);
+});
+test('журнал: переведённое на портале не предлагаем, статьи называем', () => {
+  const src = (ready) => JSON.stringify({ url: 'https://x.org/1', kind: 'ocr', issues: [['№ 1', 1], ['№ 2', 3]], ready });
+  const r = repo({ ...TEXT, 'works/a-b/source.json': src({ parts: '1', articles: [[1, 2, 'Foreword', 'Предисловие', '/articles/predislovie/']] }) });
+  assert.deepEqual(scan(r).errors, []);
+  const said = 'Книга a-b Часть: 2 из 3 (журнал, № 1: части 1–2)\nУже переведено, эти статьи пропусти: «Foreword» (https://harekrishna.info/articles/predislovie/)\nвторая';
+  assert.equal(task(r, 'a-b'), said); assert.equal(task(r, 'a-b', '№ 1'), said);
+  assert.equal(task(r, 'a-b', '3'), 'Книга a-b Часть: 3 из 3 (журнал, № 2: части 3–3)\nтретья');
+  assert.deepEqual(unranges('1-3,7'), [1, 2, 3, 7]); assert.deepEqual(unranges(''), []);
+  for (const bad of [{ parts: '9', articles: [] }, { parts: '', articles: [[1, 2, 'x', 'x', 'javascript:1']] }, []]) assert.match(scan(repo({ ...TEXT, 'works/a-b/source.json': src(bad) })).errors.join(), /ready/);
 });
