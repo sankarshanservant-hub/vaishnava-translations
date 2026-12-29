@@ -3,12 +3,13 @@
 //   node scripts/work.mjs check [id]         — проверить все файлы в works/ или одно сочинение
 //   node scripts/work.mjs todo               — что ещё не сверено с оригиналом и что лежит на разбор
 //   node scripts/work.mjs send <id> <часть> [--code КОД] — отправить перевод и разметку на сайт; не вышло — сложить в один файл для человека
+//     на какие языки переводить, решает task: нет свободного английского перевода (english в catalog.json) — сразу на два; send шлёт всё новое
 //   node scripts/work.mjs status             — собрать status.json (в main это делает GitHub Actions)
 import { execFileSync } from 'node:child_process';
 import { existsSync, lstatSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkMarks, checkText } from './rules.mjs';
+import { TO, checkMarks, checkText, fill, inLang } from './rules.mjs';
 export { checkText };
 
 export const REPO = 'https://github.com/sankarshanservant-hub/vaishnava-translations';
@@ -41,27 +42,30 @@ const skipText = (list) => (list.length ? `\nУже переведено, эти
 export const unranges = (s = '') => s.split(',').filter(Boolean).flatMap((x) => { const [a, b = a] = x.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, i) => a + i); });
 const ofIssue = (is, n, of) => { const x = issueAt(is, n, of); return x ? ` (журнал, ${x.name}: части ${x.a}–${x.b})` : ''; };
 
+/** На какие языки ещё нужна часть n: русский — пока его нет, английский — если у сочинения нет свободного английского перевода. */
 export function task(root, id, part) {
   const w = loadCatalog(root).get(id); if (!w) throw new Error(`Нет сочинения «${id}» в catalog.json`);
-  if (w.done) throw new Error(`«${w.title}» переводить не нужно: ${/^http/.test(w.done) ? `перевод уже есть, ${w.done}` : w.done}. Возьми другое сочинение`);
-  const at = join(root, 'works', id), parts = files(join(at, 'original')), ru = doneParts(files(join(at, 'ru')));
+  const at = join(root, 'works', id), parts = files(join(at, 'original')), english = !!w.english && !existsSync(join(at, 'en'));
+  if (w.done && !(english && parts.length)) throw new Error(`«${w.title}» переводить не нужно: ${/^http/.test(w.done) ? `перевод уже есть, ${w.done}` : w.done}. Возьми другое сочинение`);
   const src = existsSync(join(at, 'source.json')) ? JSON.parse(read(join(at, 'source.json'))) : null;
-  const done = [...ru, ...unranges(src?.ready?.parts)];   // переведённое здесь и то, что уже на портале
+  const ru = new Set([...doneParts(files(join(at, 'ru'))), ...unranges(src?.ready?.parts)]), en = new Set(doneParts(files(join(at, TO.en.dir))));   // переведённое здесь и то, что уже на портале
+  const need = (n) => [...(w.done || ru.has(n) ? [] : ['ru']), ...(english && !en.has(n) ? ['en'] : [])], all = parts.map((_, i) => i + 1), first = (xs) => xs.find((n) => need(n).includes('ru')) || xs.find((n) => need(n).length);
   // номер журнала: «№ 7» — первая непереведённая часть этого номера
   const is = (src?.issues || []).find(([name]) => name === part), iss = is && issueAt(src.issues, is[1], parts.length);
-  const n = iss ? Array.from({ length: iss.b - iss.a + 1 }, (_, i) => iss.a + i).find((i) => !done.includes(i)) || iss.a : part ? Number(part) : parts.findIndex((_, i) => !done.includes(i + 1)) + 1 || 1;
+  const n = iss ? first(all.slice(iss.a - 1, iss.b)) || iss.a : part ? Number(part) : first(all) || 1;
   if (parts.length && !(Number.isInteger(n) && n >= 1 && n <= parts.length)) throw new Error(`Частей ${parts.length}, а просите «${part}»`);
   const text = parts.length ? read(join(at, 'original', parts[n - 1])).trim() : `Самого текста здесь пока нет. Путь 1: сделай его из снимков (SCAN.md), первые 10–20 страниц текста автора. Путь 2: попроси у человека текст или снимки страниц.${w.originals?.length ? ' Где издание:' : ''}\n` + (w.originals || []).map((o) => `- ${o.url}${o.where ? ` — ${o.where}` : ''}`).join('\n');
-  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть: ${n} из ${parts.length}${ofIssue(src?.issues, n, parts.length)}` : 'Часть: всё сочинение', ready: parts.length ? skipText(readyIn(src?.ready, n)) : '', n: String(n), file: three(n), repo: REPO, source: src?.url || 'по ссылкам в конце задания', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'его ещё нет, есть снимки страниц', text,
+  const langs = need(n).length ? need(n) : w.done ? ['en'] : ['ru'], where = langs.map((l) => `\`works/${id}/${TO[l].dir}/${three(n)}.md\`${langs.length > 1 ? ` (${l === 'ru' ? 'русский' : 'английский'})` : ''}`).join(' и '), name_en = w.original_title || w.title;
+  const v = { id, title: w.title, author: w.author, lang: w.lang, part: parts.length ? `Часть: ${n} из ${parts.length}${ofIssue(src?.issues, n, parts.length)}` : 'Часть: всё сочинение', name: langs.includes('ru') ? w.title : name_en, name_en, where, ready: parts.length && langs.includes('ru') ? skipText(readyIn(src?.ready, n)) : '', n: String(n), file: three(n), repo: REPO, source: src?.url || 'по ссылкам в конце задания', kind: src?.kind === 'ocr' ? 'распознан со снимков страниц, бывают ошибки' : src ? 'набран вручную' : 'его ещё нет, есть снимки страниц', text,
     code: 'нет (его получают на странице сочинения вместе с заданием)', send: `node scripts/work.mjs send ${id} ${n}`, markup: '## Смысловая разметка\nПравила, поля и списки — в файле MARKUP.md в корне репозитория. Прочитай его целиком.' };
-  return read(join(root, 'TASK.md')).replace(/\{\{(\w+)\}\}/g, (_, k) => v[k] ?? '');
+  return fill(read(join(root, 'TASK.md')), langs, v);
 }
 
 /** Чего нет в шапке перевода. Не ошибка: перевод из чата кураторы кладут со своей шапкой. */
 export const headLack = (text) => ['Сочинение', 'Чем переведено', 'Сверено со снимками'].filter((k) => !new RegExp(`^(?:- )?${k}:`, 'm').test(text.slice(0, 3000)));
 
 export function scan(root) {
-  const cat = loadCatalog(root), dir = join(root, 'works'), errors = [], notes = [], works = {}, texts = {};
+  const cat = loadCatalog(root), dir = join(root, 'works'), errors = [], notes = [], works = {}, english = {}, texts = {};
   for (const id of files(dir)) {
     if (id === 'README.md') continue;
     const at = join(dir, id), e = (file, text) => errors.push(`works/${id}${file ? '/' + file : ''}: ${text}`);
@@ -72,7 +76,7 @@ export function scan(root) {
     for (const f of files(at)) {
       if (f === 'work.json') {
         meta = json(f);
-        if (meta.status !== undefined && !STATUSES.includes(meta.status)) e(f, `status — одно из: ${STATUSES.join(', ')}`);
+        for (const k of ['status', 'status_en']) if (meta[k] !== undefined && !STATUSES.includes(meta[k])) e(f, `${k} — одно из: ${STATUSES.join(', ')}`);
         if (meta.parts !== undefined && !(Number.isInteger(meta.parts) && meta.parts > 0 && meta.parts < 1000)) e(f, 'parts — сколько всего частей, целое число');
         if (meta.by !== undefined && !(Array.isArray(meta.by) && meta.by.every((x) => typeof x === 'string' && x.length <= 80))) e(f, 'by — список имён в кавычках');
       } else if (f === 'source.json') {
@@ -83,7 +87,7 @@ export function scan(root) {
         const rd = src.ready;
         if (rd !== undefined && !(/^(\d+(-\d+)?(,|$))*$/.test(rd?.parts ?? 'x') && unranges(rd.parts).every((n) => n >= 1 && n <= last) && Array.isArray(rd.articles) && rd.articles.every((x) => Array.isArray(x) && x.length === 5 && x[0] >= 1 && x[0] <= x[1] && x[1] <= last && typeof x[2] === 'string' && /^\/[\w/-]+\/$/.test(x[4])))) e(f, 'ready — что уже есть на портале: {"parts":"8-14","articles":[[7,8,"Foreword","Предисловие","/articles/…/"]]}');
         if (!['typed', 'ocr'].includes(src.kind)) e(f, 'kind — typed (набран) или ocr (распознан со снимков)');
-      } else if (!['ru', 'marks', 'original', 'en', 'inbox'].includes(f)) e(f, 'здесь ждём папки original, en, ru, marks и файлы source.json, work.json');
+      } else if (!['ru', 'new-en', 'marks', 'original', 'en', 'inbox'].includes(f)) e(f, 'здесь ждём папки original, en, ru, new-en, marks и файлы source.json, work.json');
     }
     for (const sub of ['original', 'en']) files(join(at, sub)).forEach((f, i) => {
       const p = join(at, sub, f), st = lstatSync(p);
@@ -94,12 +98,12 @@ export function scan(root) {
     const of = files(join(at, 'original')).length;
     if (of && !existsSync(join(at, 'source.json'))) e('source.json', 'нужен: откуда взят текст');
     if (of) texts[id] = [of, src.kind === 'ocr' ? 1 : 0, ...(files(join(at, 'en')).length ? [1] : [])];
-    const names = [];
-    for (const f of files(join(at, 'ru'))) {
-      const p = join(at, 'ru', f), st = lstatSync(p);
-      if (!st.isFile() || !/^\d{2,3}(-[a-z0-9-]+)?\.md$/.test(f)) { e(`ru/${f}`, 'имя файла — 001.md, 002.md или 001-nachalo.md'); continue; }
-      if (st.size > MAX) { e(`ru/${f}`, 'больше 1 МБ, разделите на части'); continue; }
-      const t = read(p), lack = headLack(t); names.push(f); for (const b of checkText(t)) e(`ru/${f}`, b); if (lack.length) notes.push(`works/${id}/ru/${f}: в шапке нет «${lack.join('», «')}»`);
+    const names = [], namesEn = [];
+    for (const [to, sub, list] of [['ru', 'ru', names], ['en', TO.en.dir, namesEn]]) for (const f of files(join(at, sub))) {
+      const p = join(at, sub, f), st = lstatSync(p);
+      if (!st.isFile() || !/^\d{2,3}(-[a-z0-9-]+)?\.md$/.test(f)) { e(`${sub}/${f}`, 'имя файла — 001.md, 002.md или 001-nachalo.md'); continue; }
+      if (st.size > MAX) { e(`${sub}/${f}`, 'больше 1 МБ, разделите на части'); continue; }
+      const t = read(p), lack = headLack(t); list.push(f); for (const b of checkText(t)) e(`${sub}/${f}`, b); if (to === 'en' && !inLang(t, to)) e(`${sub}/${f}`, 'перевод должен быть на английском'); if (lack.length) notes.push(`works/${id}/${sub}/${f}: в шапке нет «${lack.join('», «')}»`);
     }
     // разметка части: marks/005.json к ru/005.md. Правка перевода может сдвинуть слова места — это подсказка, а не ошибка
     for (const f of files(join(at, 'marks'))) {
@@ -113,37 +117,42 @@ export function scan(root) {
     }
     // inbox/<номер>.md — присланное, которое ещё не разобрали (scripts/pull.mjs): внутри может быть что угодно, проверяем только имя
     for (const f of files(join(at, 'inbox'))) { const st = lstatSync(join(at, 'inbox', f)); if (!st.isFile() || !/^\d{1,12}\.md$/.test(f) || st.size > 2 * MAX) e(`inbox/${f}`, 'сюда кладёт присланное только scripts/pull.mjs'); }
-    const done = doneParts(names), total = of || meta.parts || 0, s = STATUSES.includes(meta.status) ? meta.status : 'draft';
-    if (of && done.some((n) => n > of)) e('ru', `в оригинале ${of} частей, а в переводе есть ${done.at(-1)}-я`);
-    if (!names.length) { if (!of) e('', 'нет ни оригинала, ни перевода'); continue; }
-    if (s === 'checked' && total && done.length < total) e('work.json', `checked, но готово ${done.length} из ${total}`);
-    works[id] = { s, n: done.length, ...(total ? { of: total } : {}), d: ranges(done) };
+    if (!names.length && !namesEn.length && !of) e('', 'нет ни оригинала, ни перевода');
+    for (const [sub, list, st, out] of [['ru', names, meta.status, works], [TO.en.dir, namesEn, meta.status_en, english]]) {
+      const done = doneParts(list), total = of || meta.parts || 0, s = STATUSES.includes(st) ? st : 'draft'; if (!list.length) continue;
+      if (of && done.some((n) => n > of)) e(sub, `в оригинале ${of} частей, а в переводе есть ${done.at(-1)}-я`);
+      if (s === 'checked' && total && done.length < total) e('work.json', `checked, но готово ${done.length} из ${total}`);
+      out[id] = { s, n: done.length, ...(total ? { of: total } : {}), d: ranges(done) };
+    }
   }
-  return { errors, notes, works, texts };
+  return { errors, notes, works, ...(Object.keys(english).length ? { english } : {}), texts };
 }
-export const statusText = ({ works, texts }) => `{"works":${JSON.stringify(works)},\n"texts":${JSON.stringify(texts)}}\n`;
+export const statusText = ({ works, english, texts }) => `{"works":${JSON.stringify(works)},\n${english ? `"english":${JSON.stringify(english)},\n` : ''}"texts":${JSON.stringify(texts)}}\n`;
 
 /** Что ждёт сверки: переводы без строки «Проверка:» в шапке и папки inbox. */
 export function todo(root) {
   const parts = [], inbox = [];
   for (const id of files(join(root, 'works'))) {
-    for (const f of files(join(root, 'works', id, 'ru'))) if (!/^- Проверка: \S/m.test(read(join(root, 'works', id, 'ru', f)).slice(0, 3000))) parts.push(`works/${id}/ru/${f}`);
+    for (const { dir } of Object.values(TO)) for (const f of files(join(root, 'works', id, dir))) if (!/^- Проверка: \S/m.test(read(join(root, 'works', id, dir, f)).slice(0, 3000))) parts.push(`works/${id}/${dir}/${f}`);
     for (const f of files(join(root, 'works', id, 'inbox'))) inbox.push(`works/${id}/inbox/${f}`);
   }
   return { parts, inbox };
 }
 /** Всё готовое по части: перевод, разметка, исправленный оригинал (если его правили). */
 export function gather(root, id, part) {
-  const at = join(root, 'works', id), n = Number(part), names = files(join(at, 'ru')).filter((f) => doneParts([f])[0] === n);
+  const at = join(root, 'works', id), n = Number(part);
   if (!loadCatalog(root).has(id)) throw new Error(`Нет сочинения «${id}» в catalog.json`);
-  if (!names.length) throw new Error(`Нет перевода works/${id}/ru/${three(n || 1)}.md`);
-  const text = names.map((f) => read(join(at, 'ru', f)).trim()).join('\n\n'), mp = join(at, 'marks', `${three(n)}.json`), marks = existsSync(mp) ? read(mp).trim() : '';
-  const op = join('works', id, 'original', `${three(n)}.txt`); let original = '';
-  if (existsSync(join(root, op))) { try { execFileSync('git', ['-C', root, 'diff', '--quiet', 'HEAD', '--', op], { stdio: 'ignore' }); } catch (x) { if (x.status === 1) original = read(join(root, op)).trim(); } }
-  return { text, marks, original, how: (text.match(/^(?:- )?Чем переведено:\s*(.+)$/m) || [])[1] || '' };
+  const git = (...a) => { try { execFileSync('git', ['-C', root, ...a], { stdio: 'ignore' }); return 0; } catch (x) { return x.status || -1; } };
+  const has = Object.values(TO).map(({ dir }) => files(join(at, dir)).filter((f) => doneParts([f])[0] === n).map((f) => join('works', id, dir, f)));
+  // шлём новое и исправленное: перевод, который уже лежал в репозитории, второй раз не нужен. Ничего нового (или это не git) — шлём что есть
+  const fresh = has.map((xs) => (xs.some((f) => git('ls-files', '--error-unmatch', '--', f) === 1 || git('diff', '--quiet', 'HEAD', '--', f) === 1) ? xs : [])), [ru, en] = fresh.some((xs) => xs.length) ? fresh : has;
+  if (!ru.length && !en.length) throw new Error(`Нет перевода works/${id}/ru/${three(n || 1)}.md`);
+  const all = (xs) => xs.map((f) => read(join(root, f)).trim()).join('\n\n'), text = all(ru), english = all(en), mp = join(at, 'marks', `${three(n)}.json`), marks = ru.length && existsSync(mp) ? read(mp).trim() : '';
+  const op = join('works', id, 'original', `${three(n)}.txt`), original = existsSync(join(root, op)) && git('diff', '--quiet', 'HEAD', '--', op) === 1 ? read(join(root, op)).trim() : '';
+  return { text, ...(english ? { english } : {}), marks, original, how: ((text || english).match(/^(?:- )?Чем переведено:\s*(.+)$/m) || [])[1] || '' };
 }
-/** Один файл для человека: перевод, в конце — разметка. Его принимает кнопка «Прислать перевод». */
-export const oneFile = ({ text, marks }) => text + (marks ? `\n\n## Разметка\n\n\`\`\`json\n${marks}\n\`\`\`\n` : '\n');
+/** Один файл для человека: перевод (если их два — русский, за ним английский), в конце — разметка. Его принимает кнопка «Прислать перевод». */
+export const oneFile = ({ text, english = '', marks }) => [text, english && (text ? `# English\n\n${english}` : english)].filter(Boolean).join('\n\n') + (marks ? `\n\n## Разметка\n\n\`\`\`json\n${marks}\n\`\`\`\n` : '\n');
 export async function send(root, id, part, code, fetchFn = fetch) {
   const x = gather(root, id, part), byHand = (why) => {
     const file = join(root, `${id}-${three(Number(part))}.md`); writeFileSync(file, oneFile(x));
@@ -172,6 +181,6 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     for (const n of r.notes) console.warn('! ' + n);
     if (r.errors.length) process.exit(1);
     if (cmd === 'status') writeFileSync(join(root, 'status.json'), statusText(r));
-    console.log(`✓ сочинений с текстом: ${Object.keys(r.texts).length}, с переводом: ${Object.keys(r.works).length}`);
+    console.log(`✓ сочинений с текстом: ${Object.keys(r.texts).length}, с переводом: ${Object.keys(r.works).length}${r.english ? `, на английский: ${Object.keys(r.english).length}` : ''}`);
   } else { console.error('node scripts/work.mjs task <id> [часть] | send <id> <часть> --code КОД | todo | check [id] | status'); process.exit(1); }
 }

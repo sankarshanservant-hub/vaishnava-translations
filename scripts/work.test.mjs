@@ -4,7 +4,7 @@ import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { pull, withHead } from './pull.mjs';
-import { checkMarks, splitMarks } from './rules.mjs';
+import { checkMarks, fill, inLang, splitAll, splitMarks } from './rules.mjs';
 import { checkText, doneParts, ranges, scan, send, statusText, task, todo, unranges } from './work.mjs';
 
 function repo(files) {
@@ -113,4 +113,32 @@ test('журнал: переведённое на портале не предл
   assert.equal(task(r, 'a-b', '3'), 'Книга a-b Часть: 3 из 3 (журнал, № 2: части 3–3)\nтретья');
   assert.deepEqual(unranges('1-3,7'), [1, 2, 3, 7]); assert.deepEqual(unranges(''), []);
   for (const bad of [{ parts: '9', articles: [] }, { parts: '', articles: [[1, 2, 'x', 'x', 'javascript:1']] }, []]) assert.match(scan(repo({ ...TEXT, 'works/a-b/source.json': src(bad) })).errors.join(), /ready/);
+});
+const EN = 'The Lord gives shelter to every soul who turns to Him with a simple heart, and the devotee sees His mercy in the midst of trouble.';
+const CAT = (x) => JSON.stringify({ works: [{ id: 'a-b', title: 'Книга', original_title: 'Grantha', author: 'Автор', lang: 'санскрит', english: true, ...x }] }), TPL = '{{part}} {{where}}{{#ru}} РУ{{/ru}}{{#both}} И{{/both}}{{#en}} EN{{/en}} {{name}}';
+test('нет свободного английского — задание сразу на два языка; дальше только на тот, которого не хватает', () => {
+  const t = (f, part, x) => task(repo({ ...TEXT, 'catalog.json': CAT(x), 'TASK.md': TPL, ...f }), 'a-b', part), ru = { 'works/a-b/ru/001.md': RU }, en = { 'works/a-b/new-en/001.md': EN };
+  assert.equal(t({}), 'Часть: 1 из 3 `works/a-b/ru/001.md` (русский) и `works/a-b/new-en/001.md` (английский) РУ И EN Книга');
+  assert.match(t(ru), /^Часть: 2 .* РУ И EN/); assert.equal(t(ru, '1'), 'Часть: 1 из 3 `works/a-b/new-en/001.md` EN Grantha'); assert.match(t(en, '1'), / РУ Книга$/); assert.match(t({ 'works/a-b/en/001.txt': 'text' }), / РУ Книга$/); assert.match(t({}, '', { english: false }), / РУ Книга$/);
+  assert.match(t({}, '', { done: 'https://harekrishna.info/x/' }), / EN Grantha$/); assert.throws(() => t({}, '', { done: 'https://harekrishna.info/x/', english: false }), /переводить не нужно/);
+});
+test('английский: своя папка new-en, свой счёт частей; два перевода уходят вместе', async () => {
+  const root = repo({ ...TEXT, 'works/a-b/ru/001.md': RU, 'works/a-b/ru/002.md': '- Чем переведено: Модель\n\n' + RU, 'works/a-b/marks/002.json': M(U()), 'works/a-b/new-en/002.md': EN }), s = scan(root), sent = [];
+  assert.deepEqual(s.errors, []); assert.deepEqual(s.english, { 'a-b': { s: 'draft', n: 1, of: 3, d: '2' } }); assert.equal(s.works['a-b'].d, '1-2'); assert.deepEqual(JSON.parse(statusText(s)).english, s.english); assert.ok(todo(root).parts.includes('works/a-b/new-en/002.md'));
+  assert.match(scan(repo({ ...TEXT, 'works/a-b/new-en/001.md': RU })).errors.join(), /на английском/);
+  await send(root, 'a-b', '2', 'k', async (u, o) => { sent.push(JSON.parse(o.body)); return { json: async () => ({ ok: true, say: 'Принято.' }) }; }); assert.deepEqual([sent[0].english, sent[0].how, !!sent[0].marks], [EN, 'Модель', true]);
+  await send(root, 'a-b', '2', ''); const x = splitAll(readFileSync(join(root, 'a-b-002.md'), 'utf8')); assert.match(x.ru, new RegExp(RU.slice(0, 20))); assert.deepEqual([x.en, JSON.parse(x.marks).units.length], [EN, 1]);
+  const { execFileSync } = await import('node:child_process'), git = (...a) => execFileSync('git', ['-C', root, '-c', 'user.name=t', '-c', 'user.email=t@example.com', ...a]); git('init', '-q'); git('add', '.'); git('commit', '-qm', 'x'); writeFileSync(join(root, 'works/a-b/new-en/001.md'), EN);
+  await send(root, 'a-b', '1', 'k', async (u, o) => { sent.push(JSON.parse(o.body)); return { json: async () => ({ ok: true, say: 'Принято.' }) }; }); assert.deepEqual([sent[1].text, sent[1].english], ['', EN]);   // русский уже лежал в репозитории
+});
+test('ответ одним файлом с двумя переводами: в любом порядке, с заголовком и без него', () => {
+  const m = '\n\n## Разметка\n\n```json\n' + M(U()) + '\n```', h = (t) => `# ${t}\n\n- Сочинение: a-b\n\n`, p = (s) => { const x = splitAll(s); return [x.ru.includes(RU.slice(0, 30)), x.en.includes(EN.slice(0, 30)), !!x.marks, x.ru.includes('The Lord')]; };
+  for (const s of [`${RU}\n\n# English\n\n${EN}${m}`, `${RU}${m}\n\n## English translation\n${EN}`, `# English\n\n${EN}\n\n# Русский\n\n${RU}${m}`, `${h('Книга')}${RU}\n\n${h('Grantha')}${EN}${m}`, '```markdown\n' + `${RU}\n\n# English\n\n${EN}` + '\n```' + m]) assert.deepEqual(p(s), [true, true, true, false], s.slice(0, 40));
+  assert.deepEqual(splitAll(RU), { ru: RU.trim(), en: '', marks: '' }); assert.deepEqual(splitAll(EN), { ru: '', en: EN, marks: '' }); assert.equal(splitAll(`${RU}\n\n# English\n\nещё по-русски ${RU}`).en, '');
+  assert.equal(inLang('- Сочинение: a-b\n- Прислал: Анна\n\n' + EN, 'en'), true); assert.equal(inLang('śrī-kṛṣṇa caitanya prabhu nityānanda '.repeat(9), 'en'), false); assert.equal(inLang(EN, 'ru'), false);
+});
+test('присланный английский: в new-en, рядом с русским; не английский — на разбор', async () => {
+  const root = repo({ ...TEXT, 'works/a-b/ru/001.md': RU }), store = { 1: { w: 'a-b', n: 1, lang: 'en', text: EN, marks: M(U()) }, 2: { w: 'a-b', n: 2, lang: 'en', text: RU } };
+  const r = await pull(root, async (id) => (id ? { ok: true, id, ...store[id] } : { ok: true, items: Object.entries(store).map(([i, x]) => ({ id: Number(i), w: x.w, n: x.n, lang: x.lang })) }));
+  assert.deepEqual(r.added.map((t) => t.slice(0, 40)), ['Книга: часть 1, на английский', 'Книга: на разбор, №2 (не на английском)']); assert.match(readFileSync(join(root, 'works/a-b/new-en/001.md'), 'utf8'), /The Lord/); assert.match(readFileSync(join(root, 'works/a-b/inbox/2.md'), 'utf8'), /Язык перевода: английский/); assert.deepEqual(scan(root).errors, []);
 });

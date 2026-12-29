@@ -1,11 +1,11 @@
 // Забрать с портала присланные переводы и положить в works/ (GitHub Actions, раз в час). Без ключей: принятое портал отдаёт открыто.
-// Присланному не доверяем: имя сочинения — только из catalog.json, номер — число, файлы — только ru/NNN.md, marks/NNN.json, original/NNN.txt
+// Присланному не доверяем: имя сочинения — только из catalog.json, номер — число, файлы — только ru/NNN.md, new-en/NNN.md, marks/NNN.json, original/NNN.txt
 // и inbox/<номер>.md (на разбор), всё проходит те же проверки, что и pull request. Готовые переводы не перезаписываем: здесь их могли поправить.
 // received.json — номера уже забранного. Дальше перевод сверяют с оригиналом: `node scripts/work.mjs todo` показывает, что ещё не сверено.
 import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkMarks, checkText, marksFile } from './rules.mjs';
+import { TO, checkMarks, checkText, inLang, marksFile } from './rules.mjs';
 import { SITE, doneParts, headLack, loadCatalog } from './work.mjs';
 
 const three = (n) => String(n).padStart(3, '0'), names = (p) => (existsSync(p) ? readdirSync(p).sort() : []), one = (v, n) => String(v || '').replace(/\s+/g, ' ').trim().slice(0, n);
@@ -26,19 +26,20 @@ export async function pull(root, get) {
     if (!Number.isInteger(i.id) || seen.has(i.id)) continue;   // что уже забрали, второй раз не берём, даже если файл отсюда убрали
     const w = cat.get(i.w), n = i.n; if (!w || !Number.isInteger(n) || n < 0 || n > 999) { skipped.push(`${one(i.w, 80)}: нет в списке`); continue; }
     const x = await get(i.id); if (!x.ok || typeof x.text !== 'string' || x.text.length > 500000) { skipped.push(`${i.w}, №${i.id}: текст не пришёл`); continue; }
-    const at = join(root, 'works', i.w), originals = names(join(at, 'original')), text = withHead({ ...x, w: i.w, n }, w.title, originals.length), bad = checkText(text); seen.add(i.id);
-    if (!n || bad.length || doneParts(names(join(at, 'ru'))).includes(n) || (originals.length && n > originals.length)) {
+    const at = join(root, 'works', i.w), originals = names(join(at, 'original')), to = i.lang === 'en' ? 'en' : 'ru', dir = TO[to].dir, text = withHead({ ...x, w: i.w, n }, to === 'en' ? w.original_title || w.title : w.title, originals.length), bad = checkText(text); seen.add(i.id);
+    if (to === 'en' && !inLang(text, to)) bad.push('не на английском');
+    if (!n || bad.length || doneParts(names(join(at, dir))).includes(n) || (originals.length && n > originals.length)) {
       // на разбор: не понять, какая часть, её перевод уже есть или файл не проходит проверку. Кладём как прислали, ничего не теряем
-      const why = !n ? 'не понять, какая часть' : bad.length ? bad.join('; ') : 'перевод этой части уже есть', head = [`# ${w.title}`, '', `- На разбор: ${why}`, `- Какая часть, по словам приславшего: ${one(i.part, 80) || 'не указано'}`, ...(x.name ? [`- Прислал: ${one(x.name, 80)}`] : []), `- Чем переведено: ${one(x.how, 80) || 'не указано'}`];
+      const why = !n ? 'не понять, какая часть' : bad.length ? bad.join('; ') : 'перевод этой части уже есть', head = [`# ${w.title}`, '', `- На разбор: ${why}`, ...(to === 'en' ? ['- Язык перевода: английский'] : []), `- Какая часть, по словам приславшего: ${one(i.part, 80) || 'не указано'}`, ...(x.name ? [`- Прислал: ${one(x.name, 80)}`] : []), `- Чем переведено: ${one(x.how, 80) || 'не указано'}`];
       mkdirSync(join(at, 'inbox'), { recursive: true }); writeFileSync(join(at, 'inbox', `${i.id}.md`), [...head, '', '---', '', x.text.trim(), ...(x.marks ? ['', '## Разметка', '', '```json', x.marks.trim(), '```'] : []), ''].join('\n'));
       added.push(`${w.title}: на разбор, №${i.id} (${why})`); continue;
     }
-    mkdirSync(join(at, 'ru'), { recursive: true }); writeFileSync(join(at, 'ru', `${three(n)}.md`), text);
-    const m = x.marks ? checkMarks(x.marks, text) : null; if (m?.marks) { mkdirSync(join(at, 'marks'), { recursive: true }); writeFileSync(join(at, 'marks', `${three(n)}.json`), marksFile(m.marks)); }
+    mkdirSync(join(at, dir), { recursive: true }); writeFileSync(join(at, dir, `${three(n)}.md`), text);
+    const m = x.marks && to === 'ru' ? checkMarks(x.marks, text) : null; if (m?.marks) { mkdirSync(join(at, 'marks'), { recursive: true }); writeFileSync(join(at, 'marks', `${three(n)}.json`), marksFile(m.marks)); }
     // исправленный оригинал берём, только если он похож на прежний по длине: случайный обрывок текст не затрёт
     const op = join(at, 'original', `${three(n)}.txt`); let fixed = false;
     if (x.orig && existsSync(op)) { const was = readFileSync(op, 'utf8').trim().length, now = x.orig.trim().length; if (now > was * 0.7 && now < was * 1.6 && Buffer.byteLength(x.orig) < 128 * 1024 && !x.orig.includes('\uFFFD')) { writeFileSync(op, x.orig.trim() + '\n'); fixed = true; } }
-    added.push(`${w.title}: часть ${n}${m?.marks ? ', с разметкой' : ''}${fixed ? ', оригинал исправлен' : ''}`);
+    added.push(`${w.title}: часть ${n}${to === 'en' ? ', на английский' : ''}${m?.marks ? ', с разметкой' : ''}${fixed ? ', оригинал исправлен' : ''}`);
   }
   if (seen.size > before) writeFileSync(log, JSON.stringify({ ids: [...seen].sort((p, q) => p - q) }) + '\n');
   return { added, skipped };

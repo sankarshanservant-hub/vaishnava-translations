@@ -1,4 +1,4 @@
-// Правила для присланного: файл перевода и смысловая разметка (MARKUP.md). Чистые функции, без зависимостей.
+// Правила для присланного: файл перевода и смысловая разметка (MARKUP.md), шаблон задания. Чистые функции, без зависимостей.
 // Одна копия в трёх местах: открытый репозиторий переводов (scripts/rules.mjs), HareKrishna docs/translate/open-repo/scripts/rules.mjs
 // (отсюда правила берёт страница) и avadhut-archive mirror/scripture-rules.mjs (сервер). Меняете здесь — меняйте везде.
 
@@ -7,6 +7,18 @@ export const UNIT_KINDS = ['мысль', 'стих', 'история', 'отве
 export const LEVELS = ['начинающий', 'изучающий', 'исследователь'];
 const VALUES = ['A', 'B', 'C'], WHOSE = ['self', 'other', 'mixed', 'unclear'];
 const MAX_UNITS = 200, MAX_TEXT = 700;
+
+/** Языки перевода: папка в works/<id>/ и слово. new-en, а не en: в en/ лежат чужие свободные английские переводы для сравнения. */
+export const TO = { ru: { dir: 'ru', into: 'на русском' }, en: { dir: 'new-en', into: 'на английском' } };
+/** Задание по шаблону TASK.md для языков langs (ru, en или оба): {{поле}} и куски — {{#ru}}…{{/ru}}, {{#en}}…{{/en}}, {{#both}}…{{/both}} (когда нужны оба). */
+export const fill = (tpl, langs, v) => tpl.replace(/\{\{#(ru|en|both)\}\}([^]*?)\{\{\/\1\}\}/g, (_, k, t) => ((k === 'both' ? langs.length > 1 : langs.includes(k)) ? t : '')).replace(/\{\{(\w+)\}\}/g, (_, k) => v[k] ?? '');
+/** На том ли языке перевод. Английский: кириллицы нет и есть обычные слова — санскрит латиницей не пройдёт. */
+export function inLang(text, to) {
+  const t = body(text), all = (t.match(/\p{L}/gu) || []).length, ru = (t.match(/[а-яё]/gi) || []).length;
+  if (to !== 'en') return ru > 0 && ru >= all * 0.5;
+  const w = t.toLowerCase().match(/[\p{L}']+/gu) || [], n = w.filter((x) => /^(the|of|and|to|in|is|are|who|that|with|his|her|my|your|for|by|a|i|you|he|she|it|this)$/.test(x)).length;
+  return ru <= all * 0.05 && n >= w.length * 0.12;
+}
 
 /** Ошибки одного файла перевода. */
 export function checkText(text) {
@@ -34,10 +46,22 @@ export function splitMarks(all) {
   return { text: s.slice(0, at).trim().replace(/\n*(?:-{3,}|\*{3})\s*$/, '').trim(), marks: b > a ? tail.slice(a, b + 1) : tail.slice(Math.max(a, 0)) };
 }
 
+/** Ответ одним файлом, где может быть два перевода: русский, за ним под строкой «# English» английский (или наоборот), и разметка. */
+export function splitAll(all) {
+  const s = String(all || '').replace(/\r\n?/g, '\n').replace(/^\s*```(?:markdown|md)[ \t]*\n([^]*?)\n```\s*$/i, '$1'), cuts = [];
+  for (const m of s.matchAll(/^[ \t]*#{1,3}[ \t]*\**(?:English(?: translation| version)?|Английский(?: перевод)?|Перевод на английский|Русский(?: перевод)?|Перевод на русский)\**[ \t.:]*$/gim)) cuts.push([m.index, m.index + m[0].length]);
+  const heads = [...s.matchAll(/^[ \t]*(?:- )?Сочинение:/gm)]; if (heads[1]) { const k = s.lastIndexOf('\n# ', heads[1].index); if (k > heads[0].index) cuts.push([k, k]); }   // второй перевод со своей шапкой, но без строки «# English»
+  for (const [x, y] of cuts) {
+    const one = splitMarks(s.slice(0, x)), two = splitMarks(s.slice(y)), en = inLang(one.text, 'en') ? one : inLang(two.text, 'en') ? two : null, ru = en === one ? two : one;
+    if (en && inLang(ru.text, 'ru')) return { ru: ru.text.replace(/^#{1,3}[ \t]*\**(?:Русский(?: перевод)?|Перевод на русский)\**[ \t.:]*\n+/i, ''), en: en.text, marks: ru.marks || en.marks };
+  }
+  const { text, marks } = splitMarks(s); return inLang(text, 'en') ? { ru: '', en: text, marks } : { ru: text, en: '', marks };
+}
+
 /** Текст для поиска места: без знаков, сносок и разметки, «ё» = «е». */
 export const plain = (s) => String(s || '').replace(/\[\^[^\]]+\]/g, ' ').toLowerCase().replace(/ё/g, 'е').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 /** Сам перевод без шапки («- Сочинение: …») и без пояснений к сноскам. */
-const body = (t) => String(t || '').split('\n').filter((l) => !/^\s*\[\^[^\]]+\]:/.test(l) && !/^\s*(?:- )?(?:Сочинение|Часть|Оригинал|Издание|Чем переведено|Сверено со снимками|Прислал):/.test(l)).join('\n');
+const body = (t) => String(t || '').split('\n').filter((l) => !/^\s*\[\^[^\]]+\]:/.test(l) && !/^\s*(?:- )?(?:Сочинение|Часть|Оригинал|Издание|Чем переведено|Сверено со снимками|Прислал|Проверка):/.test(l)).join('\n');
 
 const str = (v, n = MAX_TEXT) => (typeof v === 'string' || typeof v === 'number' ? String(v) : '').replace(/\s+/g, ' ').trim().slice(0, n);
 const list = (v, max, n = 160) => [...new Set((Array.isArray(v) ? v : v ? [v] : []).map((x) => str(x, n)).filter(Boolean))].slice(0, max);
