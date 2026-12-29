@@ -12,7 +12,10 @@ const three = (n) => String(n).padStart(3, '0'), names = (p) => (existsSync(p) ?
 
 /** Перевод из чата бывает без шапки — ставим свою. */
 export function withHead(x, title, of) {
-  const lack = headLack(x.text); if (!lack.includes('Сочинение')) return x.text.trim() + '\n';
+  const lack = headLack(x.text); if (!lack.includes('Сочинение')) {   // шапка уже есть: дописать только, кто прислал
+    const t = x.text.trim() + '\n'; if (!x.name || /^- Прислал:/m.test(t.slice(0, 3000))) return t;
+    return t.replace(/^(?=- Чем переведено:)/m, () => `- Прислал: ${one(x.name, 80)}\n`);
+  }
   const has = /^#\s/.test(x.text.trim()), t = x.text.trim(), first = has ? t.split('\n', 1)[0] : `# ${title}`, rest = has ? t.slice(first.length).trim() : t;
   return [first, '', `- Сочинение: ${x.w}`, `- Часть: ${x.n}${of ? ` из ${of}` : ''}`, ...(x.name ? [`- Прислал: ${one(x.name, 80)}`] : []), `- Чем переведено: ${one(x.how, 80) || 'не указано'}`, '- Сверено со снимками: не указано', '', rest, ''].join('\n');
 }

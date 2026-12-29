@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { pull } from './pull.mjs';
+import { pull, withHead } from './pull.mjs';
 import { checkMarks, splitMarks } from './rules.mjs';
 import { checkText, doneParts, ranges, scan, send, statusText, task, todo } from './work.mjs';
 
@@ -90,6 +90,10 @@ test('отправка: с кодом — на сайт; без кода, без
   assert.match((await send(root, 'a-b', '2', 'k', via({ error: 'fix', say: 'Не принято.', problems: ['HTML'] }))).text, /Исправь:\n- HTML/);
   for (const x of [await send(root, 'a-b', '2', ''), await send(root, 'a-b', '2', 'k', async () => { throw new Error('нет сети'); }), await send(root, 'a-b', '2', 'k', via({ error: 'bad_code', say: 'Устарел.' }))]) assert.match(x.text, /a-b-002\.md[^]*Прислать перевод/);
   assert.equal(splitMarks(readFileSync(join(root, 'a-b-002.md'), 'utf8')).marks.length > 50, true); await assert.rejects(send(root, 'a-b', '3', 'k'), /Нет перевода/); await assert.rejects(send(root, '../x', '1', 'k'), /Нет сочинения/);
+});
+test('готовая шапка остаётся, добавляется только, кто прислал', () => {
+  const t = '# Книга\n\n- Сочинение: a-b\n- Часть: 2 из 3\n- Чем переведено: Модель\n- Сверено со снимками: да\n\nТекст';
+  assert.match(withHead({ w: 'a-b', n: 2, name: 'Анна $& x', text: t }, 'Книга', 3), /- Часть: 2 из 3\n- Прислал: Анна \$& x\n- Чем переведено: Модель\n/); assert.equal(withHead({ w: 'a-b', n: 2, name: '', text: t }, 'Книга', 3), t + '\n');
 });
 test('присланное кладётся само; непонятное — на разбор; готовое не трогаем, забранное второй раз не берём', async () => {
   const root = repo({ ...TEXT, 'works/a-b/ru/001.md': '- Проверка: Claude, 29.12.2026\n\nуже есть' }), store = { 1: { w: 'a-b', n: 1, text: 'другое' }, 2: { w: 'a-b', n: 2, text: RU, marks: M(U()), name: 'Анна\n# x', how: 'Модель', orig: 'вторая!' }, 3: { w: 'a-b', n: 9, text: RU }, 4: { w: '../../evil', n: 1, text: RU }, 5: { w: 'a-b', n: 3, text: '<script>' }, 6: { w: 'a-b', n: '3/../x', text: RU }, 7: { w: 'a-b', n: 0, part: 'Стихи 1–5', text: RU, marks: M(U()) } };
