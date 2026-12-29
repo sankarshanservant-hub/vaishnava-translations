@@ -1,1 +1,6 @@
-{ "status": "review" }
+{
+ "status": "checked",
+ "by": [
+  "Дмитрий Тетерич"
+ ]
+}
