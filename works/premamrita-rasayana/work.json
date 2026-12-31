@@ -1,10 +1,14 @@
 {
- "status": "review",
+ "status": "checked",
  "by": [
   "Александр"
  ],
  "by_of": [
   "Александра"
  ],
- "status_en": "review"
+ "status_en": "checked",
+ "author_en": "Sri Chaitanya Mahaprabhu (attributed)",
+ "by_en": [
+  "Alexander"
+ ]
 }
