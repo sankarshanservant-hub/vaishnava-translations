@@ -117,7 +117,7 @@ export function scan(root) {
     }
     // inbox/<номер>.md — присланное, которое ещё не разобрали (scripts/pull.mjs): внутри может быть что угодно, проверяем только имя
     for (const f of files(join(at, 'inbox'))) { const st = lstatSync(join(at, 'inbox', f)); if (!st.isFile() || !/^\d{1,12}\.md$/.test(f) || st.size > 2 * MAX) e(`inbox/${f}`, 'сюда кладёт присланное только scripts/pull.mjs'); }
-    if (!names.length && !namesEn.length && !of) e('', 'нет ни оригинала, ни перевода');
+    if (!names.length && !namesEn.length && !of && !files(join(at, 'inbox')).length) e('', 'нет ни оригинала, ни перевода');   // одно присланное на разбор — не ошибка: иначе встаёт приём всех переводов
     for (const [sub, list, st, out] of [['ru', names, meta.status, works], [TO.en.dir, namesEn, meta.status_en, english]]) {
       const done = doneParts(list), total = of || meta.parts || 0, s = STATUSES.includes(st) ? st : 'draft'; if (!list.length) continue;
       if (of && done.some((n) => n > of)) e(sub, `в оригинале ${of} частей, а в переводе есть ${done.at(-1)}-я`);

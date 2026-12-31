@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { pull, withHead } from './pull.mjs';
@@ -102,6 +102,8 @@ test('присланное кладётся само; непонятное — �
   assert.match(at('ru/002.md'), /^# Книга\n\n- Сочинение: a-b\n- Часть: 2 из 3\n- Прислал: Анна # x\n- Чем переведено: Модель\n/); assert.match(at('ru/001.md'), /уже есть/);
   assert.match(at('inbox/7.md'), /не понять, какая часть[^]*Стихи 1–5[^]*## Разметка/); assert.match(at('inbox/1.md'), /уже есть[^]*другое/);
   const s = scan(root); assert.deepEqual(s.errors, []); assert.deepEqual(todo(root), { parts: ['works/a-b/ru/002.md'], inbox: ['1', '3', '5', '7'].map((n) => `works/a-b/inbox/${n}.md`) });
+  // пришло только «на разбор», ни оригинала, ни перевода ещё нет — приём остальных не встаёт (30.12.2026)
+  { const only = mkdtempSync(join(tmpdir(), 'inbox-')); cpSync(join(root, 'catalog.json'), join(only, 'catalog.json')); cpSync(join(root, 'works/a-b/inbox'), join(only, 'works/a-b/inbox'), { recursive: true }); assert.deepEqual(scan(only).errors, []); rmSync(only, { recursive: true }); }
   rmSync(join(root, 'works/a-b/inbox'), { recursive: true }); rmSync(join(root, 'works/a-b/ru/002.md')); assert.deepEqual((await pull(root, get)).added, []);
 });
 test('журнал: переведённое на портале не предлагаем, статьи называем', () => {
