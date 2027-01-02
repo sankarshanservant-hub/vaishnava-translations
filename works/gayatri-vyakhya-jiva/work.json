@@ -1,4 +1,14 @@
 {
- "status": "review",
- "status_en": "review"
+ "status": "checked",
+ "by": [
+  "Ганга Дас"
+ ],
+ "by_of": [
+  "Ганги Даса"
+ ],
+ "status_en": "checked",
+ "author_en": "Srila Jiva Goswami",
+ "by_en": [
+  "Ganga Das"
+ ]
 }

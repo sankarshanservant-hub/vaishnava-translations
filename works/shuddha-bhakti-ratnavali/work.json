@@ -1,4 +1,15 @@
 {
- "status": "review",
- "status_en": "review"
+ "status": "checked",
+ "by": [
+  "Александр"
+ ],
+ "by_of": [
+  "Александра"
+ ],
+ "author": "Шрила Шридхар Махарадж и другие",
+ "status_en": "checked",
+ "author_en": "Srila Sridhar Maharaj and others",
+ "by_en": [
+  "Alexander"
+ ]
 }
